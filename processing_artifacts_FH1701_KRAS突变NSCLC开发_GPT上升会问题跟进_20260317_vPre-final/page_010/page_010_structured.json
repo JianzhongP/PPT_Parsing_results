@@ -1,0 +1,105 @@
+{
+  "page_id": 10,
+  "layout_confidence": "high",
+  "semantic_blocks": [
+    {
+      "block_id": "group_1",
+      "block_type": "table_group",
+      "reading_order": 0,
+      "role": "primary_content",
+      "elements": {
+        "tables": [
+          {
+            "element_id": "elem_001",
+            "markdown": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+            "insight": "核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+            "key_values": {
+              "适应症人群": "2L+ KRAS非G12C非小细胞肺癌患者",
+              "获批时间": "2033年",
+              "峰值销售": "5.1亿元",
+              "如果不考虑临床风险的情况下NPV/IRR": "12,889万元 / 23%",
+              "成功率30%情况下NPV/IRR": "1,915万元 / 15%"
+            },
+            "table_title": "适应症人群、获批时间、峰值销售及临床风险对比",
+            "external_texts": [],
+            "footnotes": [
+              "成功率30%（POC阶段40%，Pivotal阶段75%）"
+            ],
+            "notes": [
+              "单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。"
+            ],
+            "internal_headers": [
+              "获批时间",
+              "2033年",
+              "峰值销售",
+              "5.1亿元",
+              "适应症人群",
+              "研发中心提供的临床成功率",
+              "NPV/IRR"
+            ],
+            "image_path": "roi_crops/elem_001_roi.png"
+          }
+        ],
+        "table_data": {
+          "markdown": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+          "insight": "核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+          "key_values": {
+            "适应症人群": "2L+ KRAS非G12C非小细胞肺癌患者",
+            "获批时间": "2033年",
+            "峰值销售": "5.1亿元",
+            "如果不考虑临床风险的情况下NPV/IRR": "12,889万元 / 23%",
+            "成功率30%情况下NPV/IRR": "1,915万元 / 15%"
+          },
+          "table_title": "适应症人群、获批时间、峰值销售及临床风险对比",
+          "external_texts": [],
+          "footnotes": [
+            "成功率30%（POC阶段40%，Pivotal阶段75%）"
+          ],
+          "notes": [
+            "单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。"
+          ],
+          "internal_headers": [
+            "获批时间",
+            "2033年",
+            "峰值销售",
+            "5.1亿元",
+            "适应症人群",
+            "研发中心提供的临床成功率",
+            "NPV/IRR"
+          ]
+        },
+        "title": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+        "image_path": "roi_crops/elem_001_roi.png",
+        "semantic_desc": "表格及其标题，展示是否考虑临床风险系数情况下的投资回报对比"
+      },
+      "bbox_union": [
+        50,
+        58,
+        637,
+        946
+      ]
+    },
+    {
+      "block_id": "group_2",
+      "block_type": "standalone_image",
+      "reading_order": 1,
+      "role": "content",
+      "elements": {
+        "text_content": "11",
+        "is_fallback": true,
+        "semantic_desc": "页面左下角的图标，可能用于装饰或补充信息"
+      },
+      "bbox_union": [
+        933,
+        15,
+        990,
+        50
+      ]
+    }
+  ],
+  "metadata": {
+    "page_title": "是否考虑临床风险系数情况下的 KRAS 非G12C NSCLC单适应症 投资回报对比",
+    "block_count": 2,
+    "generated_at": "2026-03-20 08:52:18"
+  }
+}

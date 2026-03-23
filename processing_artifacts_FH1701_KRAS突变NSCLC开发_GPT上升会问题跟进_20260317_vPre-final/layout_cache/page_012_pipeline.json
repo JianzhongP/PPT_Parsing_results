@@ -1,0 +1,31 @@
+{
+  "pending_elements": [
+    {
+      "element_id": "elem_001",
+      "type": "table",
+      "description": "",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          362,
+          61,
+          584,
+          939
+        ]
+      },
+      "medical_context": ""
+    }
+  ],
+  "element_insights": [
+    {
+      "element_id": "elem_001",
+      "element_type": "table",
+      "key_insight": "表格分析: 核心观点：在不考虑临床风险的情况下，复迈宁的投资回报表现更优，峰值销售和NPV均显著高于考虑临床风险的情况。整体结构/趋势描述：情况一（不考虑临床风险）显示更高的峰值销售额（9.67亿元）和更高的NPV（28,079万元），而情况二（考虑临床风险）则表现出较低的峰值销售额（6.28亿元）和NPV（19,586万元），同时IRR也略低（19%）。",
+      "data_evidence": "| 假设前提 | 情况一 如果不考虑临床风险 | 情况二 LGG 70%成功;AVM 60%成功;KRAS 30%成功 |\n| --- | --- | --- |\n| 峰值销售 | 9.67亿元 | 6.28亿元 |\n| NPV/IRR | IRR=20%, NPV=28,079万元 - | IRR=19%,NPV=19,586万元 |",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    }
+  ]
+}

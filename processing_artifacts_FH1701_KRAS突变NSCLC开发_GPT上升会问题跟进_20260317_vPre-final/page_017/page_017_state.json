@@ -1,0 +1,460 @@
+{
+  "page_id": 17,
+  "origin_image_path": "ppt_slides_temp/slide_017.png",
+  "global_analysis": {
+    "page_index": 17,
+    "section_title": "关键决策事项",
+    "core_summary": "本页展示了会议中需要讨论的关键决策事项，包括是否推进KRAS突变NSCLC POC研究及相关设计、时间线和预算的调整。",
+    "elements": [
+      {
+        "element_id": "table_1",
+        "type": "table",
+        "description": "包含会议产出和会议意见的表格，左侧列出关键决策事项，右侧留空以填写会议意见。"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 17,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_017.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            44,
+            57,
+            115,
+            264
+          ]
+        },
+        "ocr_text": "关键决策事项 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            198,
+            25,
+            445,
+            932
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "18 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_001",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_017/roi_crops/elem_001_roi.png",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            198,
+            25,
+            445,
+            932
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 7679,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 17,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "展示关键决策事项的标题和相关表格内容",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "关键决策事项 ",
+      "elem_001": "",
+      "elem_002": "18 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_017/som_images/page_017_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 17,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "展示关键决策事项的标题和相关表格内容",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            44,
+            57,
+            115,
+            264
+          ]
+        },
+        "ocr_text": "关键决策事项 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            198,
+            25,
+            445,
+            932
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "18 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "关键决策事项 ",
+      "elem_001": "",
+      "elem_002": "18 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 17,
+    "extractions": {
+      "elem_001": {
+        "element_id": "elem_001",
+        "element_type": "table",
+        "table_data": {
+          "markdown_table": "",
+          "json_structure": {
+            "raw": {
+              "version": "v2.0.0",
+              "duration": 141,
+              "code": 200,
+              "message": "success",
+              "result": {
+                "pages": [
+                  {
+                    "tables": [
+                      {
+                        "position": [
+                          0,
+                          0,
+                          1159,
+                          0,
+                          1159,
+                          177,
+                          0,
+                          177
+                        ],
+                        "table_rows": 0,
+                        "table_cols": 0,
+                        "height_of_rows": [],
+                        "width_of_cols": [],
+                        "table_cells": [],
+                        "lines": [
+                          {
+                            "text": "会议产出(关键决策事项)",
+                            "score": 0.999,
+                            "type": "text",
+                            "position": [
+                              183,
+                              24,
+                              463,
+                              24,
+                              463,
+                              56,
+                              183,
+                              56
+                            ],
+                            "angle": 0,
+                            "direction": 1,
+                            "handwritten": 0
+                          },
+                          {
+                            "angle": 0,
+                            "direction": 1,
+                            "handwritten": 0,
+                            "text": "会议意见",
+                            "score": 0.999,
+                            "type": "text",
+                            "position": [
+                              856,
+                              24,
+                              959,
+                              24,
+                              959,
+                              56,
+                              856,
+                              56
+                            ]
+                          },
+                          {
+                            "position": [
+                              17,
+                              99,
+                              639,
+                              99,
+                              639,
+                              125,
+                              17,
+                              125
+                            ],
+                            "angle": 0,
+                            "direction": 1,
+                            "handwritten": 0,
+                            "text": "是否同意FH1701联合安罗替尼治疗KRAS突变NSCLC POC研究继",
+                            "score": 0.999,
+                            "type": "text"
+                          },
+                          {
+                            "direction": 1,
+                            "handwritten": 0,
+                            "text": "续推进,以及研究设计、timeline和预算的变更?",
+                            "score": 0.999,
+                            "type": "text",
+                            "position": [
+                              17,
+                              137,
+                              464,
+                              137,
+                              464,
+                              164,
+                              17,
+                              164
+                            ],
+                            "angle": 0
+                          }
+                        ],
+                        "type": "plain"
+                      }
+                    ],
+                    "angle": 0,
+                    "width": 1160,
+                    "height": 178
+                  }
+                ]
+              },
+              "msg": "success",
+              "x_request_id": "ae8f5252ac37434276533b4bebd88c5f"
+            },
+            "non_table": true
+          },
+          "insight": "",
+          "key_values": {},
+          "table_title": "",
+          "external_texts": [],
+          "footnotes": [],
+          "notes": [],
+          "internal_headers": []
+        },
+        "chart_data": null,
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "关键决策事项",
+      "group_2": "18"
+    }
+  },
+  "final_json": {
+    "page_id": 17,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "table_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "tables": [
+            {
+              "element_id": "elem_001",
+              "markdown": "",
+              "insight": "",
+              "key_values": {},
+              "table_title": "",
+              "external_texts": [],
+              "footnotes": [],
+              "notes": [],
+              "internal_headers": [],
+              "image_path": "roi_crops/elem_001_roi.png"
+            }
+          ],
+          "table_data": {
+            "markdown": "",
+            "insight": "",
+            "key_values": {},
+            "table_title": "",
+            "external_texts": [],
+            "footnotes": [],
+            "notes": [],
+            "internal_headers": []
+          },
+          "title": "关键决策事项",
+          "image_path": "roi_crops/elem_001_roi.png",
+          "semantic_desc": "展示关键决策事项的标题和相关表格内容"
+        },
+        "bbox_union": [
+          44,
+          25,
+          445,
+          932
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "18",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的图标"
+        },
+        "bbox_union": [
+          933,
+          14,
+          990,
+          50
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "关键决策事项",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:54:14"
+    }
+  },
+  "final_markdown": {
+    "page_id": 17,
+    "title": "关键决策事项",
+    "markdown_content": "# 关键决策事项\n\n## 关键决策事项\n\n![table_group](roi_crops/elem_001_roi.png)\n\n---\n\n18\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_001_roi.png"
+    ],
+    "table_count": 1,
+    "chart_count": 0
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 7679,
+    "phase2_grouping": 5549,
+    "phase2_validation": 0,
+    "phase3": 846,
+    "phase4": 0,
+    "total": 14076
+  }
+}

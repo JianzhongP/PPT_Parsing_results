@@ -1,0 +1,1893 @@
+{
+  "page_id": 20,
+  "origin_image_path": "ppt_slides_temp/slide_020.png",
+  "global_analysis": {
+    "page_index": 20,
+    "section_title": "临床研究方案更新内容及原因",
+    "core_summary": "本页详细阐述了临床研究方案的更新内容及其背后的原因，主要涉及整体设计优化和目标人群调整。",
+    "elements": [
+      {
+        "element_id": "table_1",
+        "type": "table",
+        "description": "页面中央的表格，分为两列，分别列出更新内容和更新原因。"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 20,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_020.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            188,
+            53,
+            916,
+            952
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "21 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_000",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_020/roi_crops/elem_000_roi.png",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            188,
+            53,
+            916,
+            952
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 7721,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 20,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "页面中央的临床研究方案更新内容表格，包含整体设计和目标人群的详细信息。",
+        "reading_order": 0,
+        "primary_element_id": "elem_000",
+        "secondary_element_ids": []
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_001"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的编号图标，用于标记页面序号。",
+        "reading_order": 1,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "",
+      "elem_001": "21 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_020/som_images/page_020_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 20,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "页面中央的临床研究方案更新内容表格，包含整体设计和目标人群的详细信息。",
+        "reading_order": 0,
+        "primary_element_id": "elem_000",
+        "secondary_element_ids": []
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_001"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的编号图标，用于标记页面序号。",
+        "reading_order": 1,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            188,
+            53,
+            916,
+            952
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "21 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "",
+      "elem_001": "21 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 20,
+    "extractions": {
+      "elem_000": {
+        "element_id": "elem_000",
+        "element_type": "table",
+        "table_data": {
+          "markdown_table": "|  | 更新内容 | 更新原因 |\n| --- | --- | --- |\n| 整体设计 | 1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量 | 优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整 |\n| 目标人群 | 去除非G12C的限制,由KRAS非G12C突变NSCLC改 为KRAS突变NSCLC | 在POC阶段略微放宽人群限制,有助于加快入组速度及探索更 多亚型,达到快速验证的目的: ·从机制上,MEK联用RTK,对G12C与非G12C并无区别; ·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不 及预期(疾病进展快); ·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同 亚型疗效 ·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的 考量,持续跟进中 |",
+          "json_structure": {
+            "table": {
+              "table_rows": 3,
+              "table_cols": 3,
+              "height_of_rows": [
+                44,
+                215,
+                248
+              ],
+              "width_of_cols": [
+                112,
+                464,
+                556
+              ],
+              "table_cells": [
+                {
+                  "start_row": 0,
+                  "start_col": 0,
+                  "end_row": 0,
+                  "end_col": 0,
+                  "text": "",
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    8,
+                    8,
+                    120,
+                    8,
+                    120,
+                    52,
+                    8,
+                    52
+                  ],
+                  "lines": []
+                },
+                {
+                  "start_col": 1,
+                  "end_row": 0,
+                  "end_col": 1,
+                  "text": "更新内容",
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    120,
+                    8,
+                    584,
+                    8,
+                    584,
+                    52,
+                    120,
+                    52
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "更新内容",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        313,
+                        16,
+                        396,
+                        16,
+                        396,
+                        41,
+                        313,
+                        41
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 0
+                },
+                {
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    584,
+                    8,
+                    1140,
+                    8,
+                    1140,
+                    52,
+                    584,
+                    52
+                  ],
+                  "lines": [
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "更新原因",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        824,
+                        16,
+                        905,
+                        16,
+                        905,
+                        40,
+                        824,
+                        40
+                      ]
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 2,
+                  "end_row": 0,
+                  "end_col": 2,
+                  "text": "更新原因"
+                },
+                {
+                  "start_col": 0,
+                  "end_row": 1,
+                  "end_col": 0,
+                  "text": "整体设计",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    8,
+                    52,
+                    120,
+                    52,
+                    120,
+                    267,
+                    8,
+                    267
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "整体设计",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        13,
+                        152,
+                        95,
+                        152,
+                        95,
+                        177,
+                        13,
+                        177
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 1
+                },
+                {
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    120,
+                    52,
+                    584,
+                    52,
+                    584,
+                    267,
+                    120,
+                    267
+                  ],
+                  "lines": [
+                    {
+                      "text": "1.将剂量探索集中在第一阶段:去除原版本中两个阶",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        132,
+                        72,
+                        565,
+                        72,
+                        565,
+                        97,
+                        132,
+                        97
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        129,
+                        99,
+                        569,
+                        100,
+                        569,
+                        125,
+                        129,
+                        124
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "段分别对芦沃美替尼和安罗替尼的剂量进行探索的设",
+                      "score": 0.999
+                    },
+                    {
+                      "score": 0.993,
+                      "type": "text",
+                      "position": [
+                        129,
+                        127,
+                        564,
+                        127,
+                        564,
+                        152,
+                        129,
+                        152
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "计,修改为通过safety run-in阶段确定合适剂量组合,"
+                    },
+                    {
+                      "position": [
+                        129,
+                        153,
+                        557,
+                        153,
+                        557,
+                        179,
+                        129,
+                        179
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "并且在可比的剂量组合设计为平行入组以增加速度;",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "在扩展阶段重点进行初步疗效和进一步安全性观察",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        131,
+                        180,
+                        551,
+                        180,
+                        551,
+                        205,
+                        131,
+                        205
+                      ]
+                    },
+                    {
+                      "text": "2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        129,
+                        208,
+                        573,
+                        208,
+                        573,
+                        233,
+                        129,
+                        233
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "position": [
+                        131,
+                        233,
+                        353,
+                        233,
+                        353,
+                        259,
+                        131,
+                        259
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "改为8mg、10mg两个剂量",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 1,
+                  "end_row": 1,
+                  "end_col": 1,
+                  "text": "1.将剂量探索集中在第一阶段:去除原版本中两个阶\n段分别对芦沃美替尼和安罗替尼的剂量进行探索的设\n计,修改为通过safety run-in阶段确定合适剂量组合,\n并且在可比的剂量组合设计为平行入组以增加速度;\n在扩展阶段重点进行初步疗效和进一步安全性观察\n2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量\n改为8mg、10mg两个剂量"
+                },
+                {
+                  "text": "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确\n度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的\n探索上:\n·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需\n要通过本研究快速获得一定的疗效数据,用于支持后续决策\n·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂\n量进行调整",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    584,
+                    52,
+                    1140,
+                    52,
+                    1140,
+                    267,
+                    584,
+                    267
+                  ],
+                  "lines": [
+                    {
+                      "text": "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        619,
+                        72,
+                        1132,
+                        72,
+                        1132,
+                        97,
+                        619,
+                        97
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "text": "度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        100,
+                        1124,
+                        100,
+                        1124,
+                        124,
+                        593,
+                        124
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "探索上:",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        127,
+                        663,
+                        127,
+                        663,
+                        151,
+                        593,
+                        151
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        595,
+                        153,
+                        1137,
+                        153,
+                        1137,
+                        179,
+                        595,
+                        179
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需",
+                      "score": 0.999
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        623,
+                        181,
+                        1119,
+                        181,
+                        1119,
+                        205,
+                        623,
+                        205
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "要通过本研究快速获得一定的疗效数据,用于支持后续决策",
+                      "score": 0.999
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        208,
+                        1135,
+                        208,
+                        1135,
+                        232,
+                        593,
+                        232
+                      ]
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "量进行调整",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        623,
+                        235,
+                        725,
+                        235,
+                        725,
+                        259,
+                        623,
+                        259
+                      ]
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 2,
+                  "end_row": 1,
+                  "end_col": 2
+                },
+                {
+                  "position": [
+                    8,
+                    267,
+                    120,
+                    267,
+                    120,
+                    515,
+                    8,
+                    515
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "目标人群",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        25,
+                        389,
+                        105,
+                        389,
+                        105,
+                        413,
+                        25,
+                        413
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 0,
+                  "end_row": 2,
+                  "end_col": 0,
+                  "text": "目标人群",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  }
+                },
+                {
+                  "text": "去除非G12C的限制,由KRAS非G12C突变NSCLC改\n为KRAS突变NSCLC",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    120,
+                    267,
+                    584,
+                    267,
+                    584,
+                    515,
+                    120,
+                    515
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "去除非G12C的限制,由KRAS非G12C突变NSCLC改",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        131,
+                        375,
+                        580,
+                        373,
+                        580,
+                        399,
+                        131,
+                        401
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "position": [
+                        131,
+                        401,
+                        311,
+                        401,
+                        311,
+                        425,
+                        131,
+                        425
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "为KRAS突变NSCLC",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 1,
+                  "end_row": 2,
+                  "end_col": 1
+                },
+                {
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    584,
+                    267,
+                    1140,
+                    267,
+                    1140,
+                    515,
+                    584,
+                    515
+                  ],
+                  "lines": [
+                    {
+                      "type": "text",
+                      "position": [
+                        619,
+                        280,
+                        1135,
+                        280,
+                        1135,
+                        305,
+                        619,
+                        305
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "在POC阶段略微放宽人群限制,有助于加快入组速度及探索更",
+                      "score": 0.999
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        308,
+                        852,
+                        308,
+                        852,
+                        332,
+                        593,
+                        332
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "多亚型,达到快速验证的目的:"
+                    },
+                    {
+                      "text": "·从机制上,MEK联用RTK,对G12C与非G12C并无区别;",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        595,
+                        335,
+                        1095,
+                        335,
+                        1095,
+                        360,
+                        595,
+                        360
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        595,
+                        361,
+                        1129,
+                        361,
+                        1129,
+                        387,
+                        595,
+                        387
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "position": [
+                        623,
+                        389,
+                        827,
+                        389,
+                        827,
+                        415,
+                        623,
+                        415
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "及预期(疾病进展快);",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "text": "·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        415,
+                        1137,
+                        416,
+                        1137,
+                        441,
+                        593,
+                        440
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        623,
+                        441,
+                        707,
+                        441,
+                        707,
+                        465,
+                        623,
+                        465
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "亚型疗效"
+                    },
+                    {
+                      "text": "·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        593,
+                        468,
+                        1121,
+                        468,
+                        1121,
+                        493,
+                        593,
+                        493
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        623,
+                        496,
+                        780,
+                        496,
+                        780,
+                        520,
+                        623,
+                        520
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "考量,持续跟进中"
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 2,
+                  "end_row": 2,
+                  "end_col": 2,
+                  "text": "在POC阶段略微放宽人群限制,有助于加快入组速度及探索更\n多亚型,达到快速验证的目的:\n·从机制上,MEK联用RTK,对G12C与非G12C并无区别;\n·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不\n及预期(疾病进展快);\n·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同\n亚型疗效\n·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的\n考量,持续跟进中"
+                }
+              ],
+              "lines": [],
+              "type": "table_with_line",
+              "position": [
+                8,
+                8,
+                1140,
+                8,
+                1140,
+                515,
+                8,
+                515
+              ]
+            },
+            "tables": [
+              {
+                "table_rows": 3,
+                "table_cols": 3,
+                "height_of_rows": [
+                  44,
+                  215,
+                  248
+                ],
+                "width_of_cols": [
+                  112,
+                  464,
+                  556
+                ],
+                "table_cells": [
+                  {
+                    "start_row": 0,
+                    "start_col": 0,
+                    "end_row": 0,
+                    "end_col": 0,
+                    "text": "",
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      8,
+                      8,
+                      120,
+                      8,
+                      120,
+                      52,
+                      8,
+                      52
+                    ],
+                    "lines": []
+                  },
+                  {
+                    "start_col": 1,
+                    "end_row": 0,
+                    "end_col": 1,
+                    "text": "更新内容",
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      120,
+                      8,
+                      584,
+                      8,
+                      584,
+                      52,
+                      120,
+                      52
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "更新内容",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          313,
+                          16,
+                          396,
+                          16,
+                          396,
+                          41,
+                          313,
+                          41
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 0
+                  },
+                  {
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      584,
+                      8,
+                      1140,
+                      8,
+                      1140,
+                      52,
+                      584,
+                      52
+                    ],
+                    "lines": [
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "更新原因",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          824,
+                          16,
+                          905,
+                          16,
+                          905,
+                          40,
+                          824,
+                          40
+                        ]
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 2,
+                    "end_row": 0,
+                    "end_col": 2,
+                    "text": "更新原因"
+                  },
+                  {
+                    "start_col": 0,
+                    "end_row": 1,
+                    "end_col": 0,
+                    "text": "整体设计",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      8,
+                      52,
+                      120,
+                      52,
+                      120,
+                      267,
+                      8,
+                      267
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "整体设计",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          13,
+                          152,
+                          95,
+                          152,
+                          95,
+                          177,
+                          13,
+                          177
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 1
+                  },
+                  {
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      120,
+                      52,
+                      584,
+                      52,
+                      584,
+                      267,
+                      120,
+                      267
+                    ],
+                    "lines": [
+                      {
+                        "text": "1.将剂量探索集中在第一阶段:去除原版本中两个阶",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          132,
+                          72,
+                          565,
+                          72,
+                          565,
+                          97,
+                          132,
+                          97
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          129,
+                          99,
+                          569,
+                          100,
+                          569,
+                          125,
+                          129,
+                          124
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "段分别对芦沃美替尼和安罗替尼的剂量进行探索的设",
+                        "score": 0.999
+                      },
+                      {
+                        "score": 0.993,
+                        "type": "text",
+                        "position": [
+                          129,
+                          127,
+                          564,
+                          127,
+                          564,
+                          152,
+                          129,
+                          152
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "计,修改为通过safety run-in阶段确定合适剂量组合,"
+                      },
+                      {
+                        "position": [
+                          129,
+                          153,
+                          557,
+                          153,
+                          557,
+                          179,
+                          129,
+                          179
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "并且在可比的剂量组合设计为平行入组以增加速度;",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "在扩展阶段重点进行初步疗效和进一步安全性观察",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          131,
+                          180,
+                          551,
+                          180,
+                          551,
+                          205,
+                          131,
+                          205
+                        ]
+                      },
+                      {
+                        "text": "2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          129,
+                          208,
+                          573,
+                          208,
+                          573,
+                          233,
+                          129,
+                          233
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "position": [
+                          131,
+                          233,
+                          353,
+                          233,
+                          353,
+                          259,
+                          131,
+                          259
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "改为8mg、10mg两个剂量",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 1,
+                    "end_row": 1,
+                    "end_col": 1,
+                    "text": "1.将剂量探索集中在第一阶段:去除原版本中两个阶\n段分别对芦沃美替尼和安罗替尼的剂量进行探索的设\n计,修改为通过safety run-in阶段确定合适剂量组合,\n并且在可比的剂量组合设计为平行入组以增加速度;\n在扩展阶段重点进行初步疗效和进一步安全性观察\n2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量\n改为8mg、10mg两个剂量"
+                  },
+                  {
+                    "text": "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确\n度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的\n探索上:\n·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需\n要通过本研究快速获得一定的疗效数据,用于支持后续决策\n·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂\n量进行调整",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      584,
+                      52,
+                      1140,
+                      52,
+                      1140,
+                      267,
+                      584,
+                      267
+                    ],
+                    "lines": [
+                      {
+                        "text": "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          619,
+                          72,
+                          1132,
+                          72,
+                          1132,
+                          97,
+                          619,
+                          97
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "text": "度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          100,
+                          1124,
+                          100,
+                          1124,
+                          124,
+                          593,
+                          124
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "探索上:",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          127,
+                          663,
+                          127,
+                          663,
+                          151,
+                          593,
+                          151
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          595,
+                          153,
+                          1137,
+                          153,
+                          1137,
+                          179,
+                          595,
+                          179
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需",
+                        "score": 0.999
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          623,
+                          181,
+                          1119,
+                          181,
+                          1119,
+                          205,
+                          623,
+                          205
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "要通过本研究快速获得一定的疗效数据,用于支持后续决策",
+                        "score": 0.999
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          208,
+                          1135,
+                          208,
+                          1135,
+                          232,
+                          593,
+                          232
+                        ]
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "量进行调整",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          623,
+                          235,
+                          725,
+                          235,
+                          725,
+                          259,
+                          623,
+                          259
+                        ]
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 2,
+                    "end_row": 1,
+                    "end_col": 2
+                  },
+                  {
+                    "position": [
+                      8,
+                      267,
+                      120,
+                      267,
+                      120,
+                      515,
+                      8,
+                      515
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "目标人群",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          25,
+                          389,
+                          105,
+                          389,
+                          105,
+                          413,
+                          25,
+                          413
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 0,
+                    "end_row": 2,
+                    "end_col": 0,
+                    "text": "目标人群",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    }
+                  },
+                  {
+                    "text": "去除非G12C的限制,由KRAS非G12C突变NSCLC改\n为KRAS突变NSCLC",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      120,
+                      267,
+                      584,
+                      267,
+                      584,
+                      515,
+                      120,
+                      515
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "去除非G12C的限制,由KRAS非G12C突变NSCLC改",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          131,
+                          375,
+                          580,
+                          373,
+                          580,
+                          399,
+                          131,
+                          401
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "position": [
+                          131,
+                          401,
+                          311,
+                          401,
+                          311,
+                          425,
+                          131,
+                          425
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "为KRAS突变NSCLC",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 1,
+                    "end_row": 2,
+                    "end_col": 1
+                  },
+                  {
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      584,
+                      267,
+                      1140,
+                      267,
+                      1140,
+                      515,
+                      584,
+                      515
+                    ],
+                    "lines": [
+                      {
+                        "type": "text",
+                        "position": [
+                          619,
+                          280,
+                          1135,
+                          280,
+                          1135,
+                          305,
+                          619,
+                          305
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "在POC阶段略微放宽人群限制,有助于加快入组速度及探索更",
+                        "score": 0.999
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          308,
+                          852,
+                          308,
+                          852,
+                          332,
+                          593,
+                          332
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "多亚型,达到快速验证的目的:"
+                      },
+                      {
+                        "text": "·从机制上,MEK联用RTK,对G12C与非G12C并无区别;",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          595,
+                          335,
+                          1095,
+                          335,
+                          1095,
+                          360,
+                          595,
+                          360
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          595,
+                          361,
+                          1129,
+                          361,
+                          1129,
+                          387,
+                          595,
+                          387
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "position": [
+                          623,
+                          389,
+                          827,
+                          389,
+                          827,
+                          415,
+                          623,
+                          415
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "及预期(疾病进展快);",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "text": "·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          415,
+                          1137,
+                          416,
+                          1137,
+                          441,
+                          593,
+                          440
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          623,
+                          441,
+                          707,
+                          441,
+                          707,
+                          465,
+                          623,
+                          465
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "亚型疗效"
+                      },
+                      {
+                        "text": "·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          593,
+                          468,
+                          1121,
+                          468,
+                          1121,
+                          493,
+                          593,
+                          493
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          623,
+                          496,
+                          780,
+                          496,
+                          780,
+                          520,
+                          623,
+                          520
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "考量,持续跟进中"
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 2,
+                    "end_row": 2,
+                    "end_col": 2,
+                    "text": "在POC阶段略微放宽人群限制,有助于加快入组速度及探索更\n多亚型,达到快速验证的目的:\n·从机制上,MEK联用RTK,对G12C与非G12C并无区别;\n·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不\n及预期(疾病进展快);\n·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同\n亚型疗效\n·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的\n考量,持续跟进中"
+                  }
+                ],
+                "lines": [],
+                "type": "table_with_line",
+                "position": [
+                  8,
+                  8,
+                  1140,
+                  8,
+                  1140,
+                  515,
+                  8,
+                  515
+                ]
+              }
+            ]
+          },
+          "insight": "核心观点：临床研究方案的更新主要集中在剂量设计优化和目标人群的放宽，以提高研究效率和数据质量。整体结构显示，更新内容旨在减少不必要的探索环节并加快入组速度，同时兼顾安全性和疗效信号的观察。\n整体结构/趋势描述：更新内容分为两部分：剂量设计优化通过集中探索和微调剂量组合提高研究效率；目标人群放宽限制以加快入组速度并探索更多亚型，体现了POC研究阶段的灵活性和快速验证需求。",
+          "key_values": {
+            "剂量探索集中": "第一阶段通过safety run-in阶段确定合适剂量组合",
+            "安罗替尼剂量调整": "由8mg、12mg改为8mg、10mg",
+            "目标人群限制放宽": "由KRAS非G12C突变NSCLC改为KRAS突变NSCLC",
+            "研究定位": "POC研究阶段，重点在快速获得疗效数据",
+            "安全性调整": "基于研究者反馈对安罗替尼最高剂量进行调整"
+          },
+          "table_title": "临床研究方案更新内容及原因",
+          "external_texts": [],
+          "footnotes": [],
+          "notes": [],
+          "internal_headers": [
+            "更新内容",
+            "更新原因",
+            "整体设计",
+            "1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量",
+            "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整"
+          ]
+        },
+        "chart_data": null,
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "临床研究方案更新内容及原因",
+      "group_2": "21"
+    }
+  },
+  "final_json": {
+    "page_id": 20,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "table_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "tables": [
+            {
+              "element_id": "elem_000",
+              "markdown": "|  | 更新内容 | 更新原因 |\n| --- | --- | --- |\n| 整体设计 | 1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量 | 优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整 |\n| 目标人群 | 去除非G12C的限制,由KRAS非G12C突变NSCLC改 为KRAS突变NSCLC | 在POC阶段略微放宽人群限制,有助于加快入组速度及探索更 多亚型,达到快速验证的目的: ·从机制上,MEK联用RTK,对G12C与非G12C并无区别; ·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不 及预期(疾病进展快); ·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同 亚型疗效 ·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的 考量,持续跟进中 |",
+              "insight": "核心观点：临床研究方案的更新主要集中在剂量设计优化和目标人群的放宽，以提高研究效率和数据质量。整体结构显示，更新内容旨在减少不必要的探索环节并加快入组速度，同时兼顾安全性和疗效信号的观察。\n整体结构/趋势描述：更新内容分为两部分：剂量设计优化通过集中探索和微调剂量组合提高研究效率；目标人群放宽限制以加快入组速度并探索更多亚型，体现了POC研究阶段的灵活性和快速验证需求。",
+              "key_values": {
+                "剂量探索集中": "第一阶段通过safety run-in阶段确定合适剂量组合",
+                "安罗替尼剂量调整": "由8mg、12mg改为8mg、10mg",
+                "目标人群限制放宽": "由KRAS非G12C突变NSCLC改为KRAS突变NSCLC",
+                "研究定位": "POC研究阶段，重点在快速获得疗效数据",
+                "安全性调整": "基于研究者反馈对安罗替尼最高剂量进行调整"
+              },
+              "table_title": "临床研究方案更新内容及原因",
+              "external_texts": [],
+              "footnotes": [],
+              "notes": [],
+              "internal_headers": [
+                "更新内容",
+                "更新原因",
+                "整体设计",
+                "1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量",
+                "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整"
+              ],
+              "image_path": "roi_crops/elem_000_roi.png"
+            }
+          ],
+          "table_data": {
+            "markdown": "|  | 更新内容 | 更新原因 |\n| --- | --- | --- |\n| 整体设计 | 1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量 | 优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整 |\n| 目标人群 | 去除非G12C的限制,由KRAS非G12C突变NSCLC改 为KRAS突变NSCLC | 在POC阶段略微放宽人群限制,有助于加快入组速度及探索更 多亚型,达到快速验证的目的: ·从机制上,MEK联用RTK,对G12C与非G12C并无区别; ·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不 及预期(疾病进展快); ·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同 亚型疗效 ·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的 考量,持续跟进中 |",
+            "insight": "核心观点：临床研究方案的更新主要集中在剂量设计优化和目标人群的放宽，以提高研究效率和数据质量。整体结构显示，更新内容旨在减少不必要的探索环节并加快入组速度，同时兼顾安全性和疗效信号的观察。\n整体结构/趋势描述：更新内容分为两部分：剂量设计优化通过集中探索和微调剂量组合提高研究效率；目标人群放宽限制以加快入组速度并探索更多亚型，体现了POC研究阶段的灵活性和快速验证需求。",
+            "key_values": {
+              "剂量探索集中": "第一阶段通过safety run-in阶段确定合适剂量组合",
+              "安罗替尼剂量调整": "由8mg、12mg改为8mg、10mg",
+              "目标人群限制放宽": "由KRAS非G12C突变NSCLC改为KRAS突变NSCLC",
+              "研究定位": "POC研究阶段，重点在快速获得疗效数据",
+              "安全性调整": "基于研究者反馈对安罗替尼最高剂量进行调整"
+            },
+            "table_title": "临床研究方案更新内容及原因",
+            "external_texts": [],
+            "footnotes": [],
+            "notes": [],
+            "internal_headers": [
+              "更新内容",
+              "更新原因",
+              "整体设计",
+              "1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量",
+              "优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整"
+            ]
+          },
+          "image_path": "roi_crops/elem_000_roi.png",
+          "semantic_desc": "页面中央的临床研究方案更新内容表格，包含整体设计和目标人群的详细信息。"
+        },
+        "bbox_union": [
+          188,
+          53,
+          916,
+          952
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "21",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的编号图标，用于标记页面序号。"
+        },
+        "bbox_union": [
+          933,
+          14,
+          990,
+          50
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "临床研究方案更新内容及原因",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:55:34"
+    }
+  },
+  "final_markdown": {
+    "page_id": 20,
+    "title": "临床研究方案更新内容及原因",
+    "markdown_content": "# 临床研究方案更新内容及原因\n\n![table_group](roi_crops/elem_000_roi.png)\n\n> **洞察**: 核心观点：临床研究方案的更新主要集中在剂量设计优化和目标人群的放宽，以提高研究效率和数据质量。整体结构显示，更新内容旨在减少不必要的探索环节并加快入组速度，同时兼顾安全性和疗效信号的观察。\n整体结构/趋势描述：更新内容分为两部分：剂量设计优化通过集中探索和微调剂量组合提高研究效率；目标人群放宽限制以加快入组速度并探索更多亚型，体现了POC研究阶段的灵活性和快速验证需求。\n\n**关键数据:**\n- 剂量探索集中: 第一阶段通过safety run-in阶段确定合适剂量组合\n- 安罗替尼剂量调整: 由8mg、12mg改为8mg、10mg\n- 目标人群限制放宽: 由KRAS非G12C突变NSCLC改为KRAS突变NSCLC\n- 研究定位: POC研究阶段，重点在快速获得疗效数据\n- 安全性调整: 基于研究者反馈对安罗替尼最高剂量进行调整\n\n**表题/表头说明:** 临床研究方案更新内容及原因\n| 整体设计 (更新内容) | 1.将剂量探索集中在第一阶段:去除原版本中两个阶 段分别对芦沃美替尼和安罗替尼的剂量进行探索的设 计,修改为通过safety run-in阶段确定合适剂量组合, 并且在可比的剂量组合设计为平行入组以增加速度; 在扩展阶段重点进行初步疗效和进一步安全性观察 2.安罗替尼剂量微调:由原来的8mg、12mg两个剂量 改为8mg、10mg两个剂量 (更新内容) | 优化剂量设计,减少不必要的剂量探索,平衡剂量探索的准确 度和速度,同时尽可能将有限的样本量更多放在初步疗效信号的 探索上: ·匹配研究定位,作为POC研究,除了剂量确认,更重要的是需 要通过本研究快速获得一定的疗效数据,用于支持后续决策 ·与研究者沟通后,基于安全性考虑,对安罗替尼的最高预设剂 量进行调整 (更新原因) |\n| --- | --- | --- |\n| 目标人群 | 去除非G12C的限制,由KRAS非G12C突变NSCLC改 为KRAS突变NSCLC | 在POC阶段略微放宽人群限制,有助于加快入组速度及探索更 多亚型,达到快速验证的目的: ·从机制上,MEK联用RTK,对G12C与非G12C并无区别; ·当前G12C抑制剂均为附条件批准,且研究者反馈临床疗效不 及预期(疾病进展快); ·本研究为POC研究,考虑可以在本阶段先纳入进来,观察不同 亚型疗效 ·CDE已经关注到对于人群的限制,已经与CDE沟通对人群的 考量,持续跟进中 |\n\n---\n\n21\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_000_roi.png"
+    ],
+    "table_count": 1,
+    "chart_count": 0
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 7721,
+    "phase2_grouping": 7991,
+    "phase2_validation": 1,
+    "phase3": 10197,
+    "phase4": 0,
+    "total": 25913
+  }
+}

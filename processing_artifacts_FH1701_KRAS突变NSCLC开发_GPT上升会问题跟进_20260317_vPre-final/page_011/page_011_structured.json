@@ -1,0 +1,317 @@
+{
+  "page_id": 11,
+  "layout_confidence": "high",
+  "semantic_blocks": [
+    {
+      "block_id": "group_1",
+      "block_type": "chart_group",
+      "reading_order": 0,
+      "role": "primary_content",
+      "elements": {
+        "charts": [
+          {
+            "element_id": "elem_000",
+            "data": {
+              "panel_name": "",
+              "type": "bar_chart",
+              "x_axis": "年份",
+              "y_axis": "销售额（单位：万元人民币）",
+              "insight": "此图表展示了复迈宁在不同适应症下的销售额预测，峰值销售额预计在2038年达到9.67亿元。图表为堆叠柱状图，分为四个适应症类别（LCH、NF1、AVM+LGG、non-KRAS G12C NSCLC），并按年份展示各类别的销售额变化趋势。",
+              "key_values": {
+                "2025": {
+                  "LCH": "1,456",
+                  "NF1": "1,086",
+                  "AVM+LGG": "252",
+                  "non-KRAS G12C NSCLC": "0"
+                },
+                "2026": {
+                  "LCH": "3,384",
+                  "NF1": "12,634",
+                  "AVM+LGG": "424",
+                  "non-KRAS G12C NSCLC": "85"
+                },
+                "2027": {
+                  "LCH": "4,495",
+                  "NF1": "22,577",
+                  "AVM+LGG": "960",
+                  "non-KRAS G12C NSCLC": "325"
+                },
+                "2028": {
+                  "LCH": "7,269",
+                  "NF1": "45,550",
+                  "AVM+LGG": "734",
+                  "non-KRAS G12C NSCLC": "507"
+                },
+                "2029": {
+                  "LCH": "7,836",
+                  "NF1": "46,847",
+                  "AVM+LGG": "1,118",
+                  "non-KRAS G12C NSCLC": "325"
+                },
+                "2030": {
+                  "LCH": "8,097",
+                  "NF1": "45,465",
+                  "AVM+LGG": "1,592",
+                  "non-KRAS G12C NSCLC": "325"
+                },
+                "2031": {
+                  "LCH": "8,379",
+                  "NF1": "44,204",
+                  "AVM+LGG": "1,849",
+                  "non-KRAS G12C NSCLC": "325"
+                },
+                "2032": {
+                  "LCH": "8,267",
+                  "NF1": "43,782",
+                  "AVM+LGG": "1,849",
+                  "non-KRAS G12C NSCLC": "325"
+                },
+                "2033": {
+                  "LCH": "8,508",
+                  "NF1": "41,920",
+                  "AVM+LGG": "4,585",
+                  "non-KRAS G12C NSCLC": "10,376"
+                },
+                "2034": {
+                  "LCH": "8,634",
+                  "NF1": "40,381",
+                  "AVM+LGG": "4,798",
+                  "non-KRAS G12C NSCLC": "33,330"
+                },
+                "2035": {
+                  "LCH": "8,957",
+                  "NF1": "38,781",
+                  "AVM+LGG": "4,815",
+                  "non-KRAS G12C NSCLC": "41,717"
+                },
+                "2036": {
+                  "LCH": "9,004",
+                  "NF1": "38,154",
+                  "AVM+LGG": "4,761",
+                  "non-KRAS G12C NSCLC": "45,214"
+                },
+                "2037": {
+                  "LCH": "9,217",
+                  "NF1": "34,955",
+                  "AVM+LGG": "4,706",
+                  "non-KRAS G12C NSCLC": "49,000"
+                },
+                "2038": {
+                  "LCH": "9,167",
+                  "NF1": "33,799",
+                  "AVM+LGG": "4,575",
+                  "non-KRAS G12C NSCLC": "50,456"
+                },
+                "2039": {
+                  "LCH": "9,062",
+                  "NF1": "31,323",
+                  "AVM+LGG": "4,444",
+                  "non-KRAS G12C NSCLC": "50,798"
+                },
+                "2040": {
+                  "LCH": "8,457",
+                  "NF1": "29,586",
+                  "AVM+LGG": "4,389",
+                  "non-KRAS G12C NSCLC": "51,074"
+                },
+                "2041": {
+                  "LCH": "8,090",
+                  "NF1": "28,348",
+                  "AVM+LGG": "4,389",
+                  "non-KRAS G12C NSCLC": "51,074"
+                }
+              },
+              "chart_title": "复迈宁 全部适应症销售预估，2038年峰值销售9.67亿元",
+              "panel_titles": [],
+              "legend_items": [
+                "LCH",
+                "NF1",
+                "AVM+LGG",
+                "non-KRAS G12C NSCLC"
+              ],
+              "axis_labels": [
+                "2025",
+                "2026",
+                "2027",
+                "2028",
+                "2029",
+                "2030",
+                "2031",
+                "2032",
+                "2033",
+                "2034",
+                "2035",
+                "2036",
+                "2037",
+                "2038",
+                "2039",
+                "2040",
+                "2041"
+              ],
+              "annotation_texts": [
+                "单位：万元人民币"
+              ],
+              "footnotes": []
+            },
+            "image_path": "roi_crops/elem_000_roi.png"
+          }
+        ],
+        "chart_data": {
+          "panel_name": "",
+          "type": "bar_chart",
+          "x_axis": "年份",
+          "y_axis": "销售额（单位：万元人民币）",
+          "insight": "此图表展示了复迈宁在不同适应症下的销售额预测，峰值销售额预计在2038年达到9.67亿元。图表为堆叠柱状图，分为四个适应症类别（LCH、NF1、AVM+LGG、non-KRAS G12C NSCLC），并按年份展示各类别的销售额变化趋势。",
+          "key_values": {
+            "2025": {
+              "LCH": "1,456",
+              "NF1": "1,086",
+              "AVM+LGG": "252",
+              "non-KRAS G12C NSCLC": "0"
+            },
+            "2026": {
+              "LCH": "3,384",
+              "NF1": "12,634",
+              "AVM+LGG": "424",
+              "non-KRAS G12C NSCLC": "85"
+            },
+            "2027": {
+              "LCH": "4,495",
+              "NF1": "22,577",
+              "AVM+LGG": "960",
+              "non-KRAS G12C NSCLC": "325"
+            },
+            "2028": {
+              "LCH": "7,269",
+              "NF1": "45,550",
+              "AVM+LGG": "734",
+              "non-KRAS G12C NSCLC": "507"
+            },
+            "2029": {
+              "LCH": "7,836",
+              "NF1": "46,847",
+              "AVM+LGG": "1,118",
+              "non-KRAS G12C NSCLC": "325"
+            },
+            "2030": {
+              "LCH": "8,097",
+              "NF1": "45,465",
+              "AVM+LGG": "1,592",
+              "non-KRAS G12C NSCLC": "325"
+            },
+            "2031": {
+              "LCH": "8,379",
+              "NF1": "44,204",
+              "AVM+LGG": "1,849",
+              "non-KRAS G12C NSCLC": "325"
+            },
+            "2032": {
+              "LCH": "8,267",
+              "NF1": "43,782",
+              "AVM+LGG": "1,849",
+              "non-KRAS G12C NSCLC": "325"
+            },
+            "2033": {
+              "LCH": "8,508",
+              "NF1": "41,920",
+              "AVM+LGG": "4,585",
+              "non-KRAS G12C NSCLC": "10,376"
+            },
+            "2034": {
+              "LCH": "8,634",
+              "NF1": "40,381",
+              "AVM+LGG": "4,798",
+              "non-KRAS G12C NSCLC": "33,330"
+            },
+            "2035": {
+              "LCH": "8,957",
+              "NF1": "38,781",
+              "AVM+LGG": "4,815",
+              "non-KRAS G12C NSCLC": "41,717"
+            },
+            "2036": {
+              "LCH": "9,004",
+              "NF1": "38,154",
+              "AVM+LGG": "4,761",
+              "non-KRAS G12C NSCLC": "45,214"
+            },
+            "2037": {
+              "LCH": "9,217",
+              "NF1": "34,955",
+              "AVM+LGG": "4,706",
+              "non-KRAS G12C NSCLC": "49,000"
+            },
+            "2038": {
+              "LCH": "9,167",
+              "NF1": "33,799",
+              "AVM+LGG": "4,575",
+              "non-KRAS G12C NSCLC": "50,456"
+            },
+            "2039": {
+              "LCH": "9,062",
+              "NF1": "31,323",
+              "AVM+LGG": "4,444",
+              "non-KRAS G12C NSCLC": "50,798"
+            },
+            "2040": {
+              "LCH": "8,457",
+              "NF1": "29,586",
+              "AVM+LGG": "4,389",
+              "non-KRAS G12C NSCLC": "51,074"
+            },
+            "2041": {
+              "LCH": "8,090",
+              "NF1": "28,348",
+              "AVM+LGG": "4,389",
+              "non-KRAS G12C NSCLC": "51,074"
+            }
+          },
+          "chart_title": "复迈宁 全部适应症销售预估，2038年峰值销售9.67亿元",
+          "panel_titles": [],
+          "legend_items": [
+            "LCH",
+            "NF1",
+            "AVM+LGG",
+            "non-KRAS G12C NSCLC"
+          ],
+          "axis_labels": [
+            "2025",
+            "2026",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032",
+            "2033",
+            "2034",
+            "2035",
+            "2036",
+            "2037",
+            "2038",
+            "2039",
+            "2040",
+            "2041"
+          ],
+          "annotation_texts": [
+            "单位：万元人民币"
+          ],
+          "footnotes": []
+        },
+        "image_path": "roi_crops/elem_000_roi.png",
+        "semantic_desc": "柱状图展示复迈宁在多个适应症下的销售预估，分年度和适应症进行详细分解。"
+      },
+      "bbox_union": [
+        102,
+        26,
+        1000,
+        972
+      ]
+    }
+  ],
+  "metadata": {
+    "page_title": "复迈宁 全部适应症销售预估，2038年峰值销售9.67亿元",
+    "block_count": 1,
+    "generated_at": "2026-03-20 08:52:37"
+  }
+}

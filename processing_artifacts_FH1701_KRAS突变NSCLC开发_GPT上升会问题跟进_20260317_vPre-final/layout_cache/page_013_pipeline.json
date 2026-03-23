@@ -1,0 +1,31 @@
+{
+  "pending_elements": [
+    {
+      "element_id": "elem_001",
+      "type": "chart",
+      "description": "",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          241,
+          39,
+          1000,
+          560
+        ]
+      },
+      "medical_context": ""
+    }
+  ],
+  "element_insights": [
+    {
+      "element_id": "elem_001",
+      "element_type": "chart",
+      "key_insight": "图表洞察: 图表展示了KRAS非G12C NSCLC对复迈宁销售额的影响，分为两种情况：不开发KRAS非G12C NSCLC的销售额在2029年达到峰值后逐步下降；若开发KRAS非G12C非小获批，则销售额在2035年达到峰值93,689万人民币。图表结构清晰，包含两条趋势线和累计销售额区域。",
+      "data_evidence": "类型: line_chart, X轴: 年份, Y轴: 销售额（单位：万人民币）",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    }
+  ]
+}

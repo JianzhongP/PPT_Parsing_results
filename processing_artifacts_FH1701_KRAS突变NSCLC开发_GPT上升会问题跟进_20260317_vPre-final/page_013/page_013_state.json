@@ -1,0 +1,476 @@
+{
+  "page_id": 13,
+  "origin_image_path": "ppt_slides_temp/slide_013.png",
+  "global_analysis": {
+    "page_index": 13,
+    "section_title": "KRAS 非G12C NSCLC 对复迈宁整体销售的影响",
+    "core_summary": "本页通过数据图表展示 KRAS 非G12C NSCLC 对复迈宁整体销售的影响，比较两种情况（开发与不开发 KRAS 非G12C NSCLC）对销售峰值及生命周期的影响。",
+    "elements": [
+      {
+        "element_id": "chart_1",
+        "type": "data_chart",
+        "description": "复迈宁生命周期图，展示两种情况（开发与不开发 KRAS 非G12C NSCLC）对销售额的影响。"
+      },
+      {
+        "element_id": "annotation_1",
+        "type": "image",
+        "description": "标注“累计增量35.77亿元”，强调开发 KRAS 非G12C NSCLC 的经济效益。"
+      },
+      {
+        "element_id": "annotation_2",
+        "type": "image",
+        "description": "标注“情况一”和“情况二”，分别描述不开发与开发 KRAS 非G12C NSCLC 的销售峰值及生命周期变化。"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 13,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_013.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            93,
+            45,
+            151,
+            347
+          ]
+        },
+        "ocr_text": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "image",
+        "refined_type": "chart",
+        "bbox": {
+          "box_2d": [
+            241,
+            39,
+            1000,
+            560
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "数据图表"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            1000,
+            10,
+            1000,
+            36
+          ]
+        },
+        "ocr_text": "14 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_001",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_013/roi_crops/elem_001_roi.png",
+        "original_type": "image",
+        "refined_type": "chart",
+        "bbox": {
+          "box_2d": [
+            241,
+            39,
+            1000,
+            560
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 7824,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 13,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "chart_and_title",
+        "semantic_desc": "展示KRAS非G12C NSCLC对复迈宁整体销售影响的图表及标题",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+      "elem_001": "",
+      "elem_002": "14 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_013/som_images/page_013_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 13,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "chart_and_title",
+        "semantic_desc": "展示KRAS非G12C NSCLC对复迈宁整体销售影响的图表及标题",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            93,
+            45,
+            151,
+            347
+          ]
+        },
+        "ocr_text": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "image",
+        "refined_type": "chart",
+        "bbox": {
+          "box_2d": [
+            241,
+            39,
+            1000,
+            560
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "数据图表"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            1000,
+            10,
+            1000,
+            36
+          ]
+        },
+        "ocr_text": "14 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+      "elem_001": "",
+      "elem_002": "14 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 13,
+    "extractions": {
+      "elem_001": {
+        "element_id": "elem_001",
+        "element_type": "chart",
+        "table_data": null,
+        "chart_data": {
+          "chart_type": "line_chart",
+          "panel_name": "",
+          "x_axis": "年份",
+          "y_axis": "销售额（单位：万人民币）",
+          "key_values": {
+            "2025年销售额": "1,456",
+            "2026年销售额": "16,287",
+            "2027年销售额": "27,580",
+            "2028年销售额": "54,104",
+            "2029年销售额": "57,190（达峰）",
+            "2030年销售额": "57,171",
+            "2031年销售额": "58,286",
+            "2032年销售额": "56,200",
+            "2033年销售额": "55,012",
+            "2034年销售额": "53,814",
+            "2035年销售额": "52,567",
+            "2036年销售额": "51,973",
+            "KRAS非G12C非小获批销售额峰值": "93,689（预计2035年）",
+            "累计销售额": "灰色区域表示累计销售额"
+          },
+          "insight": "图表展示了KRAS非G12C NSCLC对复迈宁销售额的影响，分为两种情况：不开发KRAS非G12C NSCLC的销售额在2029年达到峰值后逐步下降；若开发KRAS非G12C非小获批，则销售额在2035年达到峰值93,689万人民币。图表结构清晰，包含两条趋势线和累计销售额区域。",
+          "context_title": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+          "chart_title": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+          "panel_titles": [],
+          "legend_items": [
+            "KRAS非G12C非小获批",
+            "情况一：不开发KRAS非G12C NSCLC"
+          ],
+          "axis_labels": [
+            "2025",
+            "2026",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032",
+            "2033",
+            "2034",
+            "2035",
+            "2036"
+          ],
+          "annotation_texts": [
+            "情况一：不开发KRAS非G12C NSCLC，预计2029年达峰后，即进入衰退期",
+            "KRAS非G12C非小获批",
+            "累计销售额"
+          ],
+          "footnotes": []
+        },
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+      "group_2": "14"
+    }
+  },
+  "final_json": {
+    "page_id": 13,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "chart_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "charts": [
+            {
+              "element_id": "elem_001",
+              "data": {
+                "panel_name": "",
+                "type": "line_chart",
+                "x_axis": "年份",
+                "y_axis": "销售额（单位：万人民币）",
+                "insight": "图表展示了KRAS非G12C NSCLC对复迈宁销售额的影响，分为两种情况：不开发KRAS非G12C NSCLC的销售额在2029年达到峰值后逐步下降；若开发KRAS非G12C非小获批，则销售额在2035年达到峰值93,689万人民币。图表结构清晰，包含两条趋势线和累计销售额区域。",
+                "key_values": {
+                  "2025年销售额": "1,456",
+                  "2026年销售额": "16,287",
+                  "2027年销售额": "27,580",
+                  "2028年销售额": "54,104",
+                  "2029年销售额": "57,190（达峰）",
+                  "2030年销售额": "57,171",
+                  "2031年销售额": "58,286",
+                  "2032年销售额": "56,200",
+                  "2033年销售额": "55,012",
+                  "2034年销售额": "53,814",
+                  "2035年销售额": "52,567",
+                  "2036年销售额": "51,973",
+                  "KRAS非G12C非小获批销售额峰值": "93,689（预计2035年）",
+                  "累计销售额": "灰色区域表示累计销售额"
+                },
+                "chart_title": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+                "panel_titles": [],
+                "legend_items": [
+                  "KRAS非G12C非小获批",
+                  "情况一：不开发KRAS非G12C NSCLC"
+                ],
+                "axis_labels": [
+                  "2025",
+                  "2026",
+                  "2027",
+                  "2028",
+                  "2029",
+                  "2030",
+                  "2031",
+                  "2032",
+                  "2033",
+                  "2034",
+                  "2035",
+                  "2036"
+                ],
+                "annotation_texts": [
+                  "情况一：不开发KRAS非G12C NSCLC，预计2029年达峰后，即进入衰退期",
+                  "KRAS非G12C非小获批",
+                  "累计销售额"
+                ],
+                "footnotes": []
+              },
+              "image_path": "roi_crops/elem_001_roi.png"
+            }
+          ],
+          "chart_data": {
+            "panel_name": "",
+            "type": "line_chart",
+            "x_axis": "年份",
+            "y_axis": "销售额（单位：万人民币）",
+            "insight": "图表展示了KRAS非G12C NSCLC对复迈宁销售额的影响，分为两种情况：不开发KRAS非G12C NSCLC的销售额在2029年达到峰值后逐步下降；若开发KRAS非G12C非小获批，则销售额在2035年达到峰值93,689万人民币。图表结构清晰，包含两条趋势线和累计销售额区域。",
+            "key_values": {
+              "2025年销售额": "1,456",
+              "2026年销售额": "16,287",
+              "2027年销售额": "27,580",
+              "2028年销售额": "54,104",
+              "2029年销售额": "57,190（达峰）",
+              "2030年销售额": "57,171",
+              "2031年销售额": "58,286",
+              "2032年销售额": "56,200",
+              "2033年销售额": "55,012",
+              "2034年销售额": "53,814",
+              "2035年销售额": "52,567",
+              "2036年销售额": "51,973",
+              "KRAS非G12C非小获批销售额峰值": "93,689（预计2035年）",
+              "累计销售额": "灰色区域表示累计销售额"
+            },
+            "chart_title": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+            "panel_titles": [],
+            "legend_items": [
+              "KRAS非G12C非小获批",
+              "情况一：不开发KRAS非G12C NSCLC"
+            ],
+            "axis_labels": [
+              "2025",
+              "2026",
+              "2027",
+              "2028",
+              "2029",
+              "2030",
+              "2031",
+              "2032",
+              "2033",
+              "2034",
+              "2035",
+              "2036"
+            ],
+            "annotation_texts": [
+              "情况一：不开发KRAS非G12C NSCLC，预计2029年达峰后，即进入衰退期",
+              "KRAS非G12C非小获批",
+              "累计销售额"
+            ],
+            "footnotes": []
+          },
+          "image_path": "roi_crops/elem_001_roi.png",
+          "title": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+          "semantic_desc": "展示KRAS非G12C NSCLC对复迈宁整体销售影响的图表及标题"
+        },
+        "bbox_union": [
+          93,
+          39,
+          1000,
+          560
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "14",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的图标"
+        },
+        "bbox_union": [
+          1000,
+          10,
+          1000,
+          36
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "KRAS 非G12C NSCLC 对复迈宁整体销售的影响",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:53:51"
+    }
+  },
+  "final_markdown": {
+    "page_id": 13,
+    "title": "KRAS 非G12C NSCLC 对复迈宁整体销售的影响",
+    "markdown_content": "# KRAS 非G12C NSCLC 对复迈宁整体销售的影响\n\n## KRAS非G12CNSCLC对复迈宁整体销售的影响\n\n![chart_group](roi_crops/elem_001_roi.png)\n\n> **洞察**: 图表展示了KRAS非G12C NSCLC对复迈宁销售额的影响，分为两种情况：不开发KRAS非G12C NSCLC的销售额在2029年达到峰值后逐步下降；若开发KRAS非G12C非小获批，则销售额在2035年达到峰值93,689万人民币。图表结构清晰，包含两条趋势线和累计销售额区域。\n\n**图标题/面板标题:**\n- KRAS非G12CNSCLC对复迈宁整体销售的影响\n\n**图例:**\n- KRAS非G12C非小获批\n- 情况一：不开发KRAS非G12C NSCLC\n\n**坐标与标签:**\n- 刻度范围：2025 - 2036\n\n**图中说明文字:**\n- 情况一：不开发KRAS非G12C NSCLC，预计2029年达峰后，即进入衰退期\n- KRAS非G12C非小获批\n- 累计销售额\n\n*图表类型: line_chart*\n*X轴: 年份*\n*Y轴: 销售额（单位：万人民币）*\n\n**关键数据:**\n- 2025年销售额: 1,456\n- 2026年销售额: 16,287\n- 2027年销售额: 27,580\n- 2028年销售额: 54,104\n- 2029年销售额: 57,190（达峰）\n- 2030年销售额: 57,171\n- 2031年销售额: 58,286\n- 2032年销售额: 56,200\n- 2033年销售额: 55,012\n- 2034年销售额: 53,814\n- 2035年销售额: 52,567\n- 2036年销售额: 51,973\n- KRAS非G12C非小获批销售额峰值: 93,689（预计2035年）\n- 累计销售额: 灰色区域表示累计销售额\n\n---\n\n14\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_001_roi.png"
+    ],
+    "table_count": 0,
+    "chart_count": 1
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 7824,
+    "phase2_grouping": 6442,
+    "phase2_validation": 0,
+    "phase3": 13779,
+    "phase4": 2,
+    "total": 28049
+  }
+}

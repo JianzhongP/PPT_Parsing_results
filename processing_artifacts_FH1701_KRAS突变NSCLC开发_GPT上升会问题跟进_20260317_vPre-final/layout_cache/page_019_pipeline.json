@@ -1,0 +1,76 @@
+{
+  "pending_elements": [
+    {
+      "element_id": "elem_003",
+      "type": "text",
+      "description": "18-70岁  \n基因检测确诊的KRAS突变的晚期  \nNSCLC（排除G12C突变）1.2.3，中  \n心实验室确认  \n既往系统治疗失败或不耐受（至少接  \n受过1线系统治疗）  \n有至少一个可测量病灶（RECIST  \nV1.1)  \n充分的器官和骨髓功能  \nECOGPS0或1注：1.曲美替尼vS多西他赛治疗KRAS突变NSCLC的2期研究纳入KRAS8种突变患者（G12A/C/D/F/RN和G13C/D），在G12C和其他KRAS突变亚型未观察到整体差异，其中在G12V观察到PFS获益趋势。  \n2.司美替尼联合多西他赛治疗KRAS突变的3期研究，纳入KRASG12/13/61患者。  \n3.EGFR突变和KRAS突变共存率≤0.3%Ia(3+3剂量递增） Ib剂量扩展(2个剂量组各入15例)  \nFH170112mg+安罗替尼8mg FH1701RP2D+安罗替尼8mgFH1701RP2D  \nFH17018mg+安罗替尼8mg FH1701RP2D+安罗替尼12mg持续治疗直至疾病进展、不可耐受的毒性或其他终止治疗标准",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          293,
+          39,
+          636,
+          282
+        ]
+      },
+      "medical_context": ""
+    },
+    {
+      "element_id": "elem_005",
+      "type": "chart",
+      "description": "",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          225,
+          292,
+          573,
+          992
+        ]
+      },
+      "medical_context": ""
+    }
+  ],
+  "element_insights": [
+    {
+      "element_id": "elem_002",
+      "element_type": "text",
+      "key_insight": "关键纳入标准 18-70岁  \n基因检测确诊的KRAS突变的晚期  \nNSCLC（排除G12C突变）1.2.3，中  \n心实验室确认  \n既往系统治疗失败或不耐受（至少接  \n受过1线系统治疗）  \n有至少一个可测量病灶（RECIST  \nV1.1)  \n充分的器官和骨髓功能  \nECOGPS0或1注：1.曲美替尼vS多西他赛治疗KRAS突变NSCLC的2期研究纳入KRAS8种突变患者（G12A/",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_000",
+      "element_type": "text",
+      "key_insight": "GT4版POC研究设计：≥2LKRAS非G12C突变的转移性NSCLC 一项多中心、开放标签、单臂、I期研究（N=39）",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_007",
+      "element_type": "text",
+      "key_insight": "研究终点： Ia： 主要研究终点：RP2D；次要研究终点：安全性，ORR，PFS，DCR，OS Ib: 主要研究终点：ORR；次要研究终点：PFS，DCR，OS，安全性探索性终点：不同KRAS非G12C的疗效亚组分析",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_005",
+      "element_type": "chart",
+      "key_insight": "图表洞察: 此图表展示了FH1701药物的剂量递增和扩展试验设计，分为Ia阶段的剂量递增和Ib阶段的剂量扩展，明确了不同剂量组合的试验方案。",
+      "data_evidence": "类型: process_diagram, X轴: 无, Y轴: 无",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    }
+  ]
+}

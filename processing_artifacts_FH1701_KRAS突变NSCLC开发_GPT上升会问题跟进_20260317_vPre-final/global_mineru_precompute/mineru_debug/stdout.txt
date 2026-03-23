@@ -1,0 +1,17 @@
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0
+Downloading Model from https://www.modelscope.cn to directory: /home/eccom/.cache/modelscope/hub/models/OpenDataLab/PDF-Extract-Kit-1.0

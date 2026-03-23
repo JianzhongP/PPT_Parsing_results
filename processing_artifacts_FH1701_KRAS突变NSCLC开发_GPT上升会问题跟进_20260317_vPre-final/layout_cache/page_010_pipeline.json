@@ -1,0 +1,31 @@
+{
+  "pending_elements": [
+    {
+      "element_id": "elem_001",
+      "type": "table",
+      "description": "",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          238,
+          64,
+          637,
+          946
+        ]
+      },
+      "medical_context": ""
+    }
+  ],
+  "element_insights": [
+    {
+      "element_id": "elem_001",
+      "element_type": "table",
+      "key_insight": "表格分析: 核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+      "data_evidence": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    }
+  ]
+}
