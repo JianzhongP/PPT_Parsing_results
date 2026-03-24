@@ -1,0 +1,1277 @@
+[
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCGPT上升会问题答复",
+        "text_level": 1,
+        "bbox": [
+            23,
+            294,
+            436,
+            441
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "GPL:徐炎GPM:陈磊磊2026年03月23日",
+        "bbox": [
+            83,
+            545,
+            215,
+            723
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7b21edf0eab226bd7116d6ba9216204a04bfc98e5a0c46ad768c76fee1ba8437.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            467,
+            59,
+            997,
+            952
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "FOSUNPHARMA复星医药",
+        "bbox": [
+            40,
+            54,
+            203,
+            133
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "背景：",
+        "text_level": 1,
+        "bbox": [
+            25,
+            151,
+            72,
+            191
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2026年1月23日召开临床及注册评审会FH1701-GPT上升会，审核和决策是否同意FH1701联合安罗替尼治疗KRAS突变NSCLCPOC研究变更临床研究设计、timeline和预算。",
+        "bbox": [
+            38,
+            206,
+            981,
+            281
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "-会后需项目组跟进以下事项：需要计算PoS调整后的NPV，再次召开小范围的GPT上升会进行最终决策。",
+        "bbox": [
+            42,
+            291,
+            739,
+            329
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "跟进事项summary：",
+        "text_level": 1,
+        "bbox": [
+            24,
+            355,
+            192,
+            395
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "－项目组细化了该适应症开发策略，并预估了KRAS突变NSCLC项目POC临床和Pivotal临床的成功率（PoS)",
+        "bbox": [
+            44,
+            411,
+            763,
+            448
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "√由POC（II期54例）+Pivotal（KRAS非G12C突变，I期，化疗对照，574例）；",
+        "bbox": [
+            86,
+            459,
+            624,
+            497
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "POC研究40%成功率、Pivotal研究75%成功率。",
+        "bbox": [
+            103,
+            509,
+            417,
+            544
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "商业评估根据PoS进行了更新：",
+        "bbox": [
+            44,
+            558,
+            269,
+            593
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "原来不考虑临床风险该适应症达峰销售收入约5.1亿元，IRR=23%，NPV=12.889万元；按临床成功率进行风险调整后IRR=15%，NPV=1,915万元。",
+        "bbox": [
+            97,
+            605,
+            933,
+            677
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "POC临床timeline和预算已更新：",
+        "bbox": [
+            44,
+            691,
+            279,
+            726
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "POC临床与1月23日版本相比FP时间推迟2个月；2026年预算由949万调整为684万元。",
+        "bbox": [
+            101,
+            738,
+            664,
+            776
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "会议决策：",
+        "text_level": 1,
+        "bbox": [
+            25,
+            813,
+            109,
+            854
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "是否同意FH1701联合安罗替尼治疗KRAS突变NSCLCPOC研究继续推进以及研究设计、timeline和预算的变更",
+        "bbox": [
+            56,
+            859,
+            775,
+            895
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "GPT上升会跟进事项summary ",
+        "bbox": [
+            41,
+            48,
+            428,
+            109
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "目录",
+        "text_level": 1,
+        "bbox": [
+            33,
+            63,
+            114,
+            138
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC开发策略细化",
+        "text_level": 1,
+        "bbox": [
+            176,
+            266,
+            635,
+            325
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC计算PoS后的商业评估更新",
+        "text_level": 1,
+        "bbox": [
+            174,
+            463,
+            782,
+            526
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCPOC研究timeline和预算更新",
+        "text_level": 1,
+        "bbox": [
+            176,
+            670,
+            809,
+            729
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "现行新的POC研究（FCN-159-011）设计",
+        "text_level": 1,
+        "bbox": [
+            39,
+            40,
+            671,
+            112
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "safetyrun-in阶段 扩展阶段（N=18） （N=30）关键纳入标准  \n18-75岁 A:FCN-1598mg+安罗替尼8mg  \n基因检测确诊的KRAS突变的晚期  \nNSCLC B1:FCN-15912mg+安罗替尼8mg FCN-159+安罗替尼  \n既往系统治疗失败或不耐受（至少接受  \n过1线系统治疗） B2:FCN-1598mg+安罗替尼10mg  \n有至少一个可测量病灶（RECISTV1.1） C:FCN-15912mg+安罗替尼10mg 根据安全性和/或疗效、PK、PD数据，1或2  \n充分的器官和骨髓功能 个剂量可能会被选择进入扩展阶段；  \nECOGPS0或1 ↓ 在同的样本量可每组6例，先开放A，若安全性可接受，则同时开放B1、B2；根据A、B1、B2的安全性结果考虑是否继续开放C",
+        "bbox": [
+            44,
+            175,
+            951,
+            643
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "主要研究目的：评价芦沃美替尼联合安罗替尼治疗KRAS突变的转移性非小细胞肺癌患者的ORR；",
+        "bbox": [
+            53,
+            681,
+            705,
+            718
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "次要研究目的：",
+        "bbox": [
+            51,
+            727,
+            153,
+            759
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "其他有效性指标；安全性和耐受性；人体药代动力学（Pharmacokinetics，PK）特征。",
+        "bbox": [
+            59,
+            761,
+            662,
+            795
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "探索性研究目的：",
+        "text_level": 1,
+        "bbox": [
+            51,
+            802,
+            168,
+            836
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "·各KRAS突变亚型与抗肿瘤疗效的相关性。cfDNA中MAPK通路及其他相关通路中基因突变负荷的变化与疗效的关系。",
+        "bbox": [
+            51,
+            837,
+            572,
+            902
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 ",
+        "bbox": [
+            15,
+            934,
+            50,
+            990
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+        "text_level": 1,
+        "bbox": [
+            56,
+            50,
+            613,
+            112
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/be0f1bd3444bafbad289ffb7d833becf21aeec7dff5e758cd346e553ebe58d7b.jpg",
+        "table_caption": [
+            "总体上，除G12C突变患者的二线治疗1级推荐为G12C抑制剂，其余基本参照无驱动基因NSCLC"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>非鳞NSCLC</td><td rowspan=1 colspan=1>鳞癌</td></tr><tr><td rowspan=2 colspan=1>一线治疗</td><td rowspan=1 colspan=1>级推荐</td><td rowspan=1 colspan=1>1.帕博利珠单抗单药（限PD-L1TPS≥50%，PD-L1TPS1%~49%）[2A类]2.阿替利珠单抗（限PD-L1TC≥50%或IC≥10%）3培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗4培美曲塞联合铂类+培美曲塞单药维持治疗5贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗6.含顺铂或卡铂双药方案：顺铂/卡铂联合吉西他滨或多西他赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞或紫杉醇聚合物胶束</td><td rowspan=1 colspan=1>1.帕博利珠单抗单药[限PD-L1TPS≥50%，PD-L1TPS1%~49%[2A类]]2.阿替利珠单抗[限PD-L1TC≥50%或IC≥10%]3紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派安普利单抗4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗5.白蛋白紫杉醇+铂类联合斯鲁利单抗6吉西他滨+铂类联合信迪利单抗7.含顺铂或卡铂双药方案：顺铂/卡铂联合吉西他滨或多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶束8.含奈达铂双药方案：奈达铂+多西他赛[1B类]</td></tr><tr><td rowspan=1 colspan=1>级推荐</td><td rowspan=1 colspan=1>1.紫杉/卡铂/贝伐+阿替利珠单抗2.白紫/卡铂+阿替利珠单抗3.恩度+长春瑞滨/顺铂+恩度维持【2B类】4.依沃西单抗（限PD-L1TPS≥1%）</td><td rowspan=1 colspan=1>依沃西单抗（限PD-L1TPS≥1%）</td></tr><tr><td rowspan=1 colspan=1>后线治疗【对于存在G12C突变的，级推荐是氟</td><td rowspan=1 colspan=1>级推荐</td><td rowspan=1 colspan=1>纳武利尤单抗替雷利珠单抗多西他赛或培美曲塞（如一线未使用）安罗替尼（三线）</td><td rowspan=1 colspan=1>纳武利尤单抗替雷利珠单抗多西他赛（如一线未使用）</td></tr><tr><td rowspan=1 colspan=1>泽雷塞、格索雷塞【3类】，其他均作为级推荐】</td><td rowspan=1 colspan=1>级推荐</td><td rowspan=1 colspan=1>帕博利珠单抗（限PD-L1TPS≥1%）阿替利珠单抗参加临床研究（三线）</td><td rowspan=1 colspan=1>帕博利珠单抗（限PD-L1TPS≥1%）阿替利珠单抗吉西他滨【2A类】或长春瑞滨【2A类】（如一线未使用）阿法替尼【1B类】安罗替尼（三线） （限外周型鳞癌）</td></tr></table>",
+        "bbox": [
+            53,
+            183,
+            941,
+            947
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "3 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/4b09b256656bd09f516df49bacebb002e7cf28ac80d76af9046cc25665251e27.jpg",
+        "table_caption": [
+            "国内NSCLC适应症在研药物相似设计I期临床试验的样本量"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>编号</td><td rowspan=1 colspan=1>治疗方案</td><td rowspan=1 colspan=1>适应症/治疗线数</td><td rowspan=1 colspan=1>样本量</td><td rowspan=1 colspan=1>主要研究终点</td><td rowspan=1 colspan=1>首次公示时间</td></tr><tr><td rowspan=1 colspan=1>CTR20253956</td><td rowspan=1 colspan=1>IBI363vs多西他赛</td><td rowspan=1 colspan=1>经含铂化疗及抗PD-1/PD-L1治疗失败的局部晚期或转移性鳞癌NSCLC</td><td rowspan=1 colspan=1>国内：180国际：600</td><td rowspan=1 colspan=1>OS（评价时间：37个月）</td><td rowspan=1 colspan=1>2025-10-11</td></tr><tr><td rowspan=1 colspan=1>CTR20253854</td><td rowspan=1 colspan=1>PF-08046054vs多西他赛</td><td rowspan=1 colspan=1>PD-L1≥1%，且PD-[LJ1、含铂化疗和靶向治疗方案（对于具有已知可靶向基因组改变（AGA)的研究参与者）治疗期间或治疗后出现疾病进展的局部晚期、不可切除或转移性NSCLC</td><td rowspan=1 colspan=1>国内：102国际：680</td><td rowspan=1 colspan=1>OS；BICR评估的PFS</td><td rowspan=1 colspan=1>2025-09-24</td></tr><tr><td rowspan=1 colspan=1>CTR20251831</td><td rowspan=1 colspan=1>AK112+多西他赛VS安慰剂+多西他赛</td><td rowspan=1 colspan=1>经PD-1/L1、含铂化疗治疗失败的局部晚期或转移性NSCLC</td><td rowspan=1 colspan=1>国内：536</td><td rowspan=1 colspan=1>OS</td><td rowspan=1 colspan=1>2025-05-13</td></tr><tr><td rowspan=1 colspan=1>CTR20250763</td><td rowspan=1 colspan=1>A部分：olomorasib+K药VS安慰剂+K药B部分：olomorasib+度伐利尤单抗vs安慰剂+度伐利尤单抗</td><td rowspan=1 colspan=1>A部分：已切除KRASG12C突变的NSCLCB部分：不可切除KRASG12C突变的NSCLC</td><td rowspan=1 colspan=1>国内：67国际：700</td><td rowspan=1 colspan=1>DFS/PFS</td><td rowspan=1 colspan=1>2025-03-21</td></tr><tr><td rowspan=1 colspan=1>CTR20244723</td><td rowspan=1 colspan=1>PF-08046047vs多西他赛</td><td rowspan=1 colspan=1>既往接受过治疗的非小细胞肺癌</td><td rowspan=1 colspan=1>国内：100；国际：670</td><td rowspan=1 colspan=1>OS;BICR评估的PFS</td><td rowspan=1 colspan=1>2024-12-13</td></tr></table>",
+        "bbox": [
+            50,
+            165,
+            901,
+            890
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "I期临床设计：2L+ KRAS非G12C突变NSCLC vs 多西他赛 (OS主要终点)",
+        "text_level": 1,
+        "bbox": [
+            31,
+            43,
+            986,
+            106
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "KEY ELIGIBILITY  \n18-75岁 FCN-159+安罗替尼 Primary endpoint:经组织学或病理学确诊的 os非G12C的KRAS突变晚 R=1:1 Secondaryendpins and ORECOGPS0-1 INV-assessedPFSand ORR既往含铂化疗、PD-(L)1 safety治疗失败 Pharmacokinetics至少一个可测量病灶 多西他赛 HRQoL充分的器官和骨髓功能Stratification factors:CNS metastasis(Yes vs.No)·既往治疗线数（1or2+）HR Drop-out, Look 分析时间 #Evt #pt Efficacy Sundary Power % 入组时间a0.72 15% IA 27月 236 574 0.074 0.7281 53.5 \\~23月",
+        "bbox": [
+            63,
+            159,
+            930,
+            765
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "关键假设 ",
+        "text_level": 1,
+        "bbox": [
+            96,
+            794,
+            166,
+            831
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "·HR=0.72，对照组中位OS=12m.Alpha=0.025(单侧)，power=85%；·假设入组速率为25例/月，3个月达到入组速率峰值",
+        "bbox": [
+            95,
+            841,
+            652,
+            926
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 ",
+        "bbox": [
+            15,
+            931,
+            50,
+            990
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "目录",
+        "text_level": 1,
+        "bbox": [
+            33,
+            63,
+            114,
+            138
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC开发策略细化",
+        "text_level": 1,
+        "bbox": [
+            176,
+            266,
+            635,
+            325
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC计算PoS后的商业评估更新",
+        "text_level": 1,
+        "bbox": [
+            175,
+            465,
+            782,
+            526
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCPOC研究timeline和预算更新",
+        "text_level": 1,
+        "bbox": [
+            176,
+            670,
+            809,
+            729
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "未来降价情况假设：2033年KRAS非G12CNSCLC获批，2034年复迈宁即转为常规医保目录",
+        "text_level": 1,
+        "bbox": [
+            71,
+            73,
+            937,
+            125
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a60ee7afb849f9b9a60711537d88969028d6b2ba3ccbb09860f60c533f19a29.jpg",
+        "image_caption": [
+            "注：成人适应症用法用量为4mg\\*2QD，月费用均按照30天计算"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            21,
+            225,
+            983,
+            666
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "销售预测：2033年之前是自费用药，销售额保持2000万元以下的规模正式获批及医保后，预测峰值销售5.1亿元",
+        "text_level": 1,
+        "bbox": [
+            17,
+            16,
+            606,
+            111
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/4d7ccf2feaadeb6874340512d48fcb07f50bbd0731c0d9f5501cfecde317f8d7.jpg",
+        "image_caption": [
+            "销售预测万人民币"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            12,
+            206,
+            451,
+            912
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/79bb493e03c6698ec28852bfe2bcbcc341b578f81cc6dc53c416131b1d8dc61c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            467,
+            131,
+            980,
+            934
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+        "text_level": 1,
+        "bbox": [
+            58,
+            50,
+            939,
+            111
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/76cc2042c5e43c32ffa12d080580362860dadce52d875103935bd01da3d532b3.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"3\">适应症人群 2L+KRAS非G12C非小细胞肺癌患者</td></tr><tr><td>获批时间</td><td colspan=\"2\">2033年</td></tr><tr><td>峰值销售</td><td colspan=\"2\">5.1亿元</td></tr><tr><td>研发中心提供的临床成功率</td><td colspan=\"2\">成功率30%（POC阶段40%，Pivotal阶段75%）*</td></tr><tr><td rowspan=\"2\">NPV/IRR</td><td>如果不考虑临床风险的情况下</td><td>成功率30% (POC40%，Pivotal75%)</td></tr><tr><td>12,889万元/23%</td><td>1,915万元/15%</td></tr></table>",
+        "bbox": [
+            64,
+            238,
+            946,
+            637
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/301b3be39260b4081507bc55bd92ff919369ea12dc2db5ed742c7f3a3720028d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            26,
+            102,
+            972,
+            1000
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "是否考虑临床风险系数情况下的复迈宁整体投资回报对比",
+        "text_level": 1,
+        "bbox": [
+            57,
+            50,
+            700,
+            111
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "table",
+        "img_path": "images/9053f96e11fc993e2ca13092b7c63d0b60ca646f777f03c7c8cbb19505b6b4fc.jpg",
+        "table_caption": [
+            "复迈宁整体销售及投资回报 "
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>假设前提</td><td>情况一 如果不考虑临床风险</td><td>情况二 LGG70%成功；AVM60%成功；KRAS30%成功</td></tr><tr><td>峰值销售</td><td>9.67亿元</td><td>6.28亿元</td></tr><tr><td>NPV/IRR</td><td>IRR=20%，NPV=28,079万元</td><td>IRR=19%，NPV=19,586万元</td></tr></table>",
+        "bbox": [
+            61,
+            362,
+            939,
+            584
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "13 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "KRAS非G12CNSCLC对复迈宁整体销售的影响",
+        "text_level": 1,
+        "bbox": [
+            63,
+            73,
+            480,
+            118
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/6eb4b1ee6c42d03fdd5d070d10e92eafaf66af260df3092b5e5da4c5525ef283.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            54,
+            188,
+            775,
+            863
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "14 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "目录",
+        "text_level": 1,
+        "bbox": [
+            33,
+            63,
+            114,
+            138
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC开发策略细化",
+        "text_level": 1,
+        "bbox": [
+            175,
+            266,
+            642,
+            325
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC计算PoS后的商业评估更新",
+        "text_level": 1,
+        "bbox": [
+            173,
+            463,
+            791,
+            526
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCPOC研究timeline和预算更新",
+        "text_level": 1,
+        "bbox": [
+            176,
+            670,
+            811,
+            727
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLC POC研究timeline更新",
+        "text_level": 1,
+        "bbox": [
+            42,
+            27,
+            678,
+            86
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "较2026.01.23GPT上升会版推迟2个月",
+        "bbox": [
+            39,
+            88,
+            400,
+            134
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "2025 2026 2027 2028 2029 2030Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 H1 H2 H1 H2IND ★ 2026批 2Enrollment，爬坡9例+扩展30例 Treatment15m 12m4版本 2028.122026.4 2027.5 2027.7 2027.11FPI 扩展20例 Lpl CDE沟通关键临床",
+        "bbox": [
+            26,
+            154,
+            971,
+            490
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "\\*以扩展入组20例后2个月cut-off的疗效数据作为决策点。如决策停止，预计2028年1月关闭临床，比正常结束提前11个月，预估节约29%的费用（约594万）。",
+        "bbox": [
+            212,
+            508,
+            698,
+            568
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/91a63b88550b9cd488af4983054f39787e56f30d6ae6910a8d7ea33e129dfbb7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            0,
+            618,
+            896,
+            854
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "\\*扩展阶段入组10例后观察2个月cut-of作为决策点。如决策停止，预计2028年4月关闭临床，比正常结束提前19个月，预估节约40%的费用（约903万）。  \n整体时间计划可能视安全导入情况进行调整",
+        "bbox": [
+            225,
+            877,
+            851,
+            963
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "16 ",
+        "bbox": [
+            14,
+            931,
+            50,
+            990
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCPOC研究预算更新",
+        "text_level": 1,
+        "bbox": [
+            46,
+            44,
+            642,
+            106
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "table",
+        "img_path": "images/f98cc79f9b7971f85e116bd355a70311f6190cbac7604e9ddb2d1bc9526cbba2.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "注：2026.01.23版2026年预算：临床支出839.7万元，药品支出110万元。若安全导入期只入组18例，临床支出总体概算降低为1650万。"
+        ],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>预算大类</td><td rowspan=1 colspan=1>GT4版本概算（39例）</td><td rowspan=1 colspan=1>变更后概算（54例）</td><td rowspan=1 colspan=1>变更后2026年预算</td><td rowspan=1 colspan=1>变更后2026年以后预算</td><td rowspan=1 colspan=1>备注</td></tr><tr><td rowspan=1 colspan=1>临床支出</td><td rowspan=1 colspan=1>1377.2万（不含工时费）</td><td rowspan=1 colspan=1>1882.4万（不含工时费）</td><td rowspan=1 colspan=1>604万</td><td rowspan=1 colspan=1>1278.4万</td><td rowspan=1 colspan=1>GT4版本：研究中心费用697万，供应商费用551万，平均35.3万／例。变更版本：研究中心费用936万，供应商费用769万，平均34.8万／例。</td></tr><tr><td rowspan=1 colspan=1>药品支出</td><td rowspan=1 colspan=1>302万</td><td rowspan=1 colspan=1>383万</td><td rowspan=1 colspan=1>80万</td><td rowspan=1 colspan=1>303万</td><td rowspan=1 colspan=1>较GT4:联合治疗药物采购费增加81万。</td></tr></table>",
+        "bbox": [
+            46,
+            170,
+            941,
+            705
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "17 ",
+        "bbox": [
+            14,
+            931,
+            50,
+            990
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "关键决策事项 ",
+        "text_level": 1,
+        "bbox": [
+            57,
+            44,
+            264,
+            115
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "table",
+        "img_path": "images/a2275b2a464865bf57406cc147a4174018c2adc75f836b6ed146dd13fd68c5dc.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>会议产出（关键决策事项）</td><td>会议意见</td></tr><tr><td>是否同意FH1701联合安罗替尼治疗KRAS突变NSCLCPOC研究继 续推进，以及研究设计、timeline和预算的变更？</td><td></td></tr></table>",
+        "bbox": [
+            25,
+            198,
+            932,
+            445
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "18 ",
+        "bbox": [
+            14,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "FOSUNPHARMA 复星医药 持续创新乐享健康 ",
+        "text_level": 1,
+        "bbox": [
+            394,
+            377,
+            600,
+            508
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "复星医药微信公众号 www.fosunpharma.com ",
+        "bbox": [
+            439,
+            700,
+            560,
+            901
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "GT4版POC研究设计：≥2LKRAS非G12C突变的转移性NSCLC",
+        "text_level": 1,
+        "bbox": [
+            54,
+            19,
+            783,
+            134
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "一项多中心、开放标签、单臂、I期研究（N=39）",
+        "bbox": [
+            44,
+            165,
+            407,
+            204
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "关键纳入标准",
+        "text_level": 1,
+        "bbox": [
+            41,
+            248,
+            133,
+            280
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "18-70岁  \n基因检测确诊的KRAS突变的晚期  \nNSCLC（排除G12C突变）1.2.3，中  \n心实验室确认  \n既往系统治疗失败或不耐受（至少接  \n受过1线系统治疗）  \n有至少一个可测量病灶（RECIST  \nV1.1)  \n充分的器官和骨髓功能  \nECOGPS0或1注：1.曲美替尼vS多西他赛治疗KRAS突变NSCLC的2期研究纳入KRAS8种突变患者（G12A/C/D/F/RN和G13C/D），在G12C和其他KRAS突变亚型未观察到整体差异，其中在G12V观察到PFS获益趋势。  \n2.司美替尼联合多西他赛治疗KRAS突变的3期研究，纳入KRASG12/13/61患者。  \n3.EGFR突变和KRAS突变共存率≤0.3%Ia(3+3剂量递增） Ib剂量扩展(2个剂量组各入15例)  \nFH170112mg+安罗替尼8mg FH1701RP2D+安罗替尼8mgFH1701RP2D  \nFH17018mg+安罗替尼8mg FH1701RP2D+安罗替尼12mg持续治疗直至疾病进展、不可耐受的毒性或其他终止治疗标准",
+        "bbox": [
+            39,
+            293,
+            282,
+            636
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            39,
+            663,
+            289,
+            808
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            292,
+            225,
+            992,
+            573
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "FH17018mg作为起始剂量，如不耐受下降至6mg",
+        "bbox": [
+            321,
+            570,
+            578,
+            601
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "研究终点：",
+        "text_level": 1,
+        "bbox": [
+            383,
+            641,
+            442,
+            672
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Ia：",
+        "text_level": 1,
+        "bbox": [
+            386,
+            686,
+            411,
+            711
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "主要研究终点：RP2D；次要研究终点：安全性，ORR，PFS，DCR，OS",
+        "bbox": [
+            383,
+            723,
+            683,
+            794
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Ib: ",
+        "text_level": 1,
+        "bbox": [
+            386,
+            806,
+            412,
+            831
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "主要研究终点：ORR；次要研究终点：PFS，DCR，OS，安全性探索性终点：不同KRAS非G12C的疗效亚组分析",
+        "bbox": [
+            382,
+            843,
+            682,
+            956
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "1.BlumenscheinGRJr,etal.AnnOncol.2015;26(5):894-901. 2.PasiA.Janne,etal.JAMA.2017;317(18):1844-1853. 20 3.ZhaoJ,XiongJ.ZhongguoFeiAiZaZhi.2015;18(1):42-47. ",
+        "bbox": [
+            24,
+            905,
+            332,
+            986
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "table",
+        "img_path": "images/ef809f3ea0e89ae8d0698ef4619a423686a3d904b259096b2bff3be9f63b23c3.jpg",
+        "table_caption": [
+            "临床研究方案更新内容及原因"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>更新内容</td><td rowspan=3 colspan=2>更新原因优化剂量设计，减少不必要的剂量探索，平衡剂量探索的准确度和速度，同时尽可能将有限的样本量更多放在初步疗效信号的探索上：匹配研究定位，作为POC研究，除了剂量确认，更重要的是需要通过本研究快速获得一定的疗效数据，用于支持后续决策与研究者沟通后，基于安全性考虑，对安罗替尼的最高预设剂量进行调整在POC阶段略微放宽人群限制，有助于加快入组速度及探索更多亚型，达到快速验证的目的：从机制上，MEK联用RTK，对G12C与非G12C并无区别；当前G12C抑制剂均为附条件批准，且研究者反馈临床疗效不及预期（疾病进展快）；本研究为POC研究，考虑可以在本阶段先纳入进来，观察不同亚型疗效CDE已经关注到对于人群的限制，已经与CDE沟通对人群的考量，持续跟进中</td><td rowspan=1 colspan=1>更新原因</td></tr><tr><td></td><td rowspan=1 colspan=1>整体设计</td><td rowspan=1 colspan=1>1.将剂量探索集中在第一阶段：去除原版本中两个阶段分别对芦沃美替尼和安罗替尼的剂量进行探索的设计，修改为通过safetyrun-in阶段确定合适剂量组合，并且在可比的剂量组合设计为平行入组以增加速度；在扩展阶段重点进行初步疗效和进一步安全性观察2.安罗替尼剂量微调：由原来的8mg、12mg两个剂量改为8mg、10mg两个剂量</td><td rowspan=1 colspan=2>优化剂量设计，减少不必要的剂量探索，平衡剂量探索的准确度和速度，同时尽可能将有限的样本量更多放在初步疗效信号的探索上：匹配研究定位，作为POC研究，除了剂量确认，更重要的是需要通过本研究快速获得一定的疗效数据，用于支持后续决策与研究者沟通后，基于安全性考虑，对安罗替尼的最高预设剂量进行调整</td></tr><tr><td rowspan=1 colspan=2>目标人群</td><td rowspan=1 colspan=1>去除非G12C的限制，由KRAS非G12C突变NSCLC改为KRAS突变NSCLC</td></tr></table>",
+        "bbox": [
+            53,
+            188,
+            952,
+            916
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "21 ",
+        "bbox": [
+            14,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "FH1701 KRAS突变NSCLC POC研究timeline更新(2026.01.23 GPT上升会)",
+        "text_level": 1,
+        "bbox": [
+            57,
+            20,
+            697,
+            141
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "table",
+        "img_path": "images/0d95462c48fb4a6e18b9091a9f1847f626ba763cf2fc409ce77da042132a2a90.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=2 colspan=1>节点</td><td rowspan=2 colspan=1>变更前</td><td rowspan=2 colspan=1>工期</td><td rowspan=2 colspan=1>变更后</td><td rowspan=2 colspan=1>工期</td><td rowspan=2 colspan=1>延期/延长时间</td><td rowspan=2 colspan=1>延期原因</td></tr><tr></tr><tr><td rowspan=1 colspan=1>IND</td><td rowspan=1 colspan=1>2025/10~2026/01</td><td rowspan=1 colspan=1>3个月</td><td rowspan=1 colspan=1>2025/12~2026/03</td><td rowspan=1 colspan=1>3个月</td><td rowspan=1 colspan=1>2个月</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>安全导入阶段入组</td><td rowspan=1 colspan=1>2026/4~2026/11</td><td rowspan=1 colspan=1>7.5个月</td><td rowspan=1 colspan=1>2026/06~2027/07</td><td rowspan=1 colspan=1>13个月</td><td rowspan=1 colspan=1>5.5个月</td><td rowspan=1 colspan=1>变更前：入组例数9例，3个剂量组变更后：入组例数18~24例，3-4个剂量组备注：如18例3个剂量组，延期3个月；如24例4个剂量组，延期5.5个月</td></tr><tr><td rowspan=1 colspan=1>SMC会议</td><td rowspan=1 colspan=1>2026/11~2026/12</td><td rowspan=1 colspan=1>1个月</td><td rowspan=1 colspan=1>2027/07~2027/10</td><td rowspan=1 colspan=1>3个月</td><td rowspan=1 colspan=1>2个月</td><td rowspan=1 colspan=1>观察期由21天变为2个月扩展阶段首例筛选1个月</td></tr><tr><td rowspan=1 colspan=1>扩展阶段入组</td><td rowspan=1 colspan=1>2026/12~2027/7</td><td rowspan=1 colspan=1>7个月</td><td rowspan=1 colspan=1>2027/10~2028/05</td><td rowspan=1 colspan=1>7个月</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>随访</td><td rowspan=1 colspan=1>2027/7~2028/7</td><td rowspan=1 colspan=1>12个月</td><td rowspan=1 colspan=1>2028/05~2029/05</td><td rowspan=1 colspan=1>12个月</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>CSR</td><td rowspan=1 colspan=1>2028/7~2028/12</td><td rowspan=1 colspan=1>5个月</td><td rowspan=1 colspan=1>2029/05~2029/10</td><td rowspan=1 colspan=1>5个月</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>合计</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>9.5个月</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            56,
+            183,
+            963,
+            759
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "加中心数压缩入组时间的风险：中心数量过多，较难控制入组人数，可能出现筛选成功人数多于预期",
+        "bbox": [
+            73,
+            827,
+            807,
+            870
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "22 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "FH1701KRAS突变NSCLCPOC研究timeline更新(2026.01.23 GPT上升会)",
+        "text_level": 1,
+        "bbox": [
+            36,
+            30,
+            678,
+            150
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "2025 2026 2027 2028 2029 2030Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 H1 H2 H1 H2IND ★ 2026批 27Enrolmnt，爬坡9例+扩展30例 TreatmentT4版本 2028122026.4 2027.5 2027.7 2027.11FPI 扩展20例 lpi CDE沟通关键临床",
+        "bbox": [
+            21,
+            163,
+            972,
+            504
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "\\*以扩展入组20例后2个月cut-off的疗效数据作为决策点。如决策停止，预计2028年1月关闭临床，比正常结束提前11个月，预估节约29%的费用（约594万）。",
+        "bbox": [
+            211,
+            565,
+            698,
+            625
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/992e1d15cb0548565f93b83e17bd7ce1f42112012bda8fae7b7810047a300a17.jpg",
+        "image_caption": [
+            "\\*扩展阶段入组10例后观察2个月cut-of作为决策点。如决策停止，预计2028年2月关闭临床，比正常结束提前19个月，预估节约40%的费用（约903万）。整体时间计划可能视安全导入情况进行调整"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            0,
+            633,
+            909,
+            866
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "23 ",
+        "bbox": [
+            15,
+            933,
+            50,
+            990
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "FH1701项目KRAS非G12C突变NSCLC临床研究timeline",
+        "text_level": 1,
+        "bbox": [
+            39,
+            43,
+            777,
+            106
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/c27d28c60dd756bf1b932ff305d4d89d0f9a15b44c2ddada6b39b51ee43fe3c4.jpg",
+        "image_caption": [
+            "项目预算：20198万"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            3,
+            168,
+            949,
+            763
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "241 ",
+        "bbox": [
+            14,
+            931,
+            50,
+            991
+        ],
+        "page_idx": 23
+    }
+]

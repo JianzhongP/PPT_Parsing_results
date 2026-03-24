@@ -1,0 +1,1042 @@
+{
+  "page_id": 10,
+  "origin_image_path": "ppt_slides_temp/slide_010.png",
+  "global_analysis": {
+    "page_index": 10,
+    "section_title": "是否考虑临床风险系数情况下的 KRAS 非G12C NSCLC单适应症 投资回报对比",
+    "core_summary": "本页对比了在考虑和不考虑临床风险系数情况下，KRAS 非G12C NSCLC单适应症的投资回报（NPV/IRR），并提供了相关关键参数。",
+    "elements": [
+      {
+        "element_id": "element_1",
+        "type": "table",
+        "description": "对比临床风险系数对投资回报影响的表格"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 10,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_010.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            50,
+            58,
+            111,
+            939
+          ]
+        },
+        "ocr_text": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            238,
+            64,
+            637,
+            946
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            15,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "11 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_001",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_010/roi_crops/elem_001_roi.png",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            238,
+            64,
+            637,
+            946
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 7670,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 10,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "表格及其标题，展示是否考虑临床风险系数情况下的投资回报对比",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标，可能用于装饰或补充信息",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+      "elem_001": "",
+      "elem_002": "11 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_010/som_images/page_010_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 10,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "表格及其标题，展示是否考虑临床风险系数情况下的投资回报对比",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标，可能用于装饰或补充信息",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            50,
+            58,
+            111,
+            939
+          ]
+        },
+        "ocr_text": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            238,
+            64,
+            637,
+            946
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            15,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "11 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+      "elem_001": "",
+      "elem_002": "11 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 10,
+    "extractions": {
+      "elem_001": {
+        "element_id": "elem_001",
+        "element_type": "table",
+        "table_data": {
+          "markdown_table": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+          "json_structure": {
+            "table": {
+              "lines": [],
+              "type": "table_without_line",
+              "position": [
+                20,
+                50,
+                971,
+                50,
+                971,
+                126,
+                20,
+                126
+              ],
+              "table_rows": 2,
+              "table_cols": 2,
+              "height_of_rows": [
+                38,
+                38
+              ],
+              "width_of_cols": [
+                421,
+                530
+              ],
+              "table_cells": [
+                {
+                  "start_col": 0,
+                  "end_row": 0,
+                  "end_col": 0,
+                  "text": "获批时间",
+                  "borders": {
+                    "left": 0,
+                    "right": 0,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    20,
+                    50,
+                    441,
+                    50,
+                    441,
+                    88,
+                    20,
+                    88
+                  ],
+                  "lines": [
+                    {
+                      "type": "text",
+                      "position": [
+                        124,
+                        57,
+                        205,
+                        57,
+                        205,
+                        81,
+                        124,
+                        81
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "获批时间",
+                      "score": 0.999
+                    }
+                  ],
+                  "start_row": 0
+                },
+                {
+                  "start_row": 0,
+                  "start_col": 1,
+                  "end_row": 0,
+                  "end_col": 1,
+                  "text": "2033年",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 0,
+                    "right": 0
+                  },
+                  "position": [
+                    441,
+                    50,
+                    971,
+                    50,
+                    971,
+                    88,
+                    441,
+                    88
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "2033年",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        688,
+                        57,
+                        763,
+                        57,
+                        763,
+                        81,
+                        688,
+                        81
+                      ],
+                      "angle": 0
+                    }
+                  ]
+                },
+                {
+                  "text": "峰值销售",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0
+                  },
+                  "position": [
+                    20,
+                    88,
+                    441,
+                    88,
+                    441,
+                    126,
+                    20,
+                    126
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        124,
+                        105,
+                        205,
+                        105,
+                        205,
+                        129,
+                        124,
+                        129
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "峰值销售",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 0,
+                  "end_row": 1,
+                  "end_col": 0
+                },
+                {
+                  "end_col": 1,
+                  "text": "5.1亿元",
+                  "borders": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 1
+                  },
+                  "position": [
+                    441,
+                    88,
+                    971,
+                    88,
+                    971,
+                    126,
+                    441,
+                    126
+                  ],
+                  "lines": [
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "5.1亿元",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        689,
+                        105,
+                        763,
+                        105,
+                        763,
+                        129,
+                        689,
+                        129
+                      ]
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 1,
+                  "end_row": 1
+                }
+              ]
+            },
+            "tables": [
+              {
+                "lines": [],
+                "type": "table_without_line",
+                "position": [
+                  20,
+                  50,
+                  971,
+                  50,
+                  971,
+                  126,
+                  20,
+                  126
+                ],
+                "table_rows": 2,
+                "table_cols": 2,
+                "height_of_rows": [
+                  38,
+                  38
+                ],
+                "width_of_cols": [
+                  421,
+                  530
+                ],
+                "table_cells": [
+                  {
+                    "start_col": 0,
+                    "end_row": 0,
+                    "end_col": 0,
+                    "text": "获批时间",
+                    "borders": {
+                      "left": 0,
+                      "right": 0,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      20,
+                      50,
+                      441,
+                      50,
+                      441,
+                      88,
+                      20,
+                      88
+                    ],
+                    "lines": [
+                      {
+                        "type": "text",
+                        "position": [
+                          124,
+                          57,
+                          205,
+                          57,
+                          205,
+                          81,
+                          124,
+                          81
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "获批时间",
+                        "score": 0.999
+                      }
+                    ],
+                    "start_row": 0
+                  },
+                  {
+                    "start_row": 0,
+                    "start_col": 1,
+                    "end_row": 0,
+                    "end_col": 1,
+                    "text": "2033年",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 0,
+                      "right": 0
+                    },
+                    "position": [
+                      441,
+                      50,
+                      971,
+                      50,
+                      971,
+                      88,
+                      441,
+                      88
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "2033年",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          688,
+                          57,
+                          763,
+                          57,
+                          763,
+                          81,
+                          688,
+                          81
+                        ],
+                        "angle": 0
+                      }
+                    ]
+                  },
+                  {
+                    "text": "峰值销售",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0
+                    },
+                    "position": [
+                      20,
+                      88,
+                      441,
+                      88,
+                      441,
+                      126,
+                      20,
+                      126
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          124,
+                          105,
+                          205,
+                          105,
+                          205,
+                          129,
+                          124,
+                          129
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "峰值销售",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 0,
+                    "end_row": 1,
+                    "end_col": 0
+                  },
+                  {
+                    "end_col": 1,
+                    "text": "5.1亿元",
+                    "borders": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 1
+                    },
+                    "position": [
+                      441,
+                      88,
+                      971,
+                      88,
+                      971,
+                      126,
+                      441,
+                      126
+                    ],
+                    "lines": [
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "5.1亿元",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          689,
+                          105,
+                          763,
+                          105,
+                          763,
+                          129,
+                          689,
+                          129
+                        ]
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 1,
+                    "end_row": 1
+                  }
+                ]
+              },
+              {
+                "table_cells": [
+                  {
+                    "start_col": 0,
+                    "end_row": 1,
+                    "end_col": 0,
+                    "text": "NPV/IRR",
+                    "borders": {
+                      "top": 0,
+                      "bottom": 1,
+                      "left": 0,
+                      "right": 0
+                    },
+                    "position": [
+                      111,
+                      198,
+                      308,
+                      198,
+                      308,
+                      271,
+                      111,
+                      271
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "NPV/IRR",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          121,
+                          225,
+                          211,
+                          225,
+                          211,
+                          249,
+                          121,
+                          249
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 0
+                  },
+                  {
+                    "end_col": 1,
+                    "text": "如果不考虑临床风险的情况下",
+                    "borders": {
+                      "top": 0,
+                      "bottom": 1,
+                      "left": 0,
+                      "right": 0
+                    },
+                    "position": [
+                      308,
+                      198,
+                      712,
+                      198,
+                      712,
+                      233,
+                      308,
+                      233
+                    ],
+                    "lines": [
+                      {
+                        "text": "如果不考虑临床风险的情况下",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          400,
+                          200,
+                          653,
+                          200,
+                          653,
+                          225,
+                          400,
+                          225
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 1,
+                    "end_row": 0
+                  },
+                  {
+                    "position": [
+                      712,
+                      198,
+                      1109,
+                      198,
+                      1109,
+                      233,
+                      712,
+                      233
+                    ],
+                    "lines": [
+                      {
+                        "type": "text",
+                        "position": [
+                          744,
+                          200,
+                          1091,
+                          200,
+                          1091,
+                          227,
+                          744,
+                          227
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "成功率30%(POC40%, Pivotal 75%)",
+                        "score": 0.972
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 2,
+                    "end_row": 0,
+                    "end_col": 2,
+                    "text": "成功率30%(POC40%, Pivotal 75%)",
+                    "borders": {
+                      "top": 0,
+                      "bottom": 1,
+                      "left": 0,
+                      "right": 0
+                    }
+                  },
+                  {
+                    "start_col": 1,
+                    "end_row": 1,
+                    "end_col": 1,
+                    "text": "12,889万元/23%",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      308,
+                      233,
+                      712,
+                      233,
+                      712,
+                      271,
+                      308,
+                      271
+                    ],
+                    "lines": [
+                      {
+                        "text": "12,889万元/23%",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          442,
+                          249,
+                          613,
+                          247,
+                          614,
+                          273,
+                          443,
+                          275
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 1
+                  },
+                  {
+                    "start_row": 1,
+                    "start_col": 2,
+                    "end_row": 1,
+                    "end_col": 2,
+                    "text": "1,915万元/15%",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 0,
+                      "top": 1
+                    },
+                    "position": [
+                      712,
+                      233,
+                      1109,
+                      233,
+                      1109,
+                      271,
+                      712,
+                      271
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1,915万元/15%",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          844,
+                          249,
+                          1005,
+                          247,
+                          1005,
+                          273,
+                          844,
+                          275
+                        ],
+                        "angle": 0
+                      }
+                    ]
+                  }
+                ],
+                "lines": [],
+                "type": "table_without_line",
+                "position": [
+                  111,
+                  198,
+                  1109,
+                  198,
+                  1109,
+                  271,
+                  111,
+                  271
+                ],
+                "table_rows": 2,
+                "table_cols": 3,
+                "height_of_rows": [
+                  35,
+                  38
+                ],
+                "width_of_cols": [
+                  197,
+                  404,
+                  397
+                ]
+              }
+            ]
+          },
+          "insight": "核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+          "key_values": {
+            "适应症人群": "2L+ KRAS非G12C非小细胞肺癌患者",
+            "获批时间": "2033年",
+            "峰值销售": "5.1亿元",
+            "如果不考虑临床风险的情况下NPV/IRR": "12,889万元 / 23%",
+            "成功率30%情况下NPV/IRR": "1,915万元 / 15%"
+          },
+          "table_title": "适应症人群、获批时间、峰值销售及临床风险对比",
+          "external_texts": [],
+          "footnotes": [
+            "成功率30%（POC阶段40%，Pivotal阶段75%）"
+          ],
+          "notes": [
+            "单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。"
+          ],
+          "internal_headers": [
+            "获批时间",
+            "2033年",
+            "峰值销售",
+            "5.1亿元",
+            "适应症人群",
+            "研发中心提供的临床成功率",
+            "NPV/IRR"
+          ]
+        },
+        "chart_data": null,
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+      "group_2": "11"
+    }
+  },
+  "final_json": {
+    "page_id": 10,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "table_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "tables": [
+            {
+              "element_id": "elem_001",
+              "markdown": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+              "insight": "核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+              "key_values": {
+                "适应症人群": "2L+ KRAS非G12C非小细胞肺癌患者",
+                "获批时间": "2033年",
+                "峰值销售": "5.1亿元",
+                "如果不考虑临床风险的情况下NPV/IRR": "12,889万元 / 23%",
+                "成功率30%情况下NPV/IRR": "1,915万元 / 15%"
+              },
+              "table_title": "适应症人群、获批时间、峰值销售及临床风险对比",
+              "external_texts": [],
+              "footnotes": [
+                "成功率30%（POC阶段40%，Pivotal阶段75%）"
+              ],
+              "notes": [
+                "单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。"
+              ],
+              "internal_headers": [
+                "获批时间",
+                "2033年",
+                "峰值销售",
+                "5.1亿元",
+                "适应症人群",
+                "研发中心提供的临床成功率",
+                "NPV/IRR"
+              ],
+              "image_path": "roi_crops/elem_001_roi.png"
+            }
+          ],
+          "table_data": {
+            "markdown": "| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |",
+            "insight": "核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。",
+            "key_values": {
+              "适应症人群": "2L+ KRAS非G12C非小细胞肺癌患者",
+              "获批时间": "2033年",
+              "峰值销售": "5.1亿元",
+              "如果不考虑临床风险的情况下NPV/IRR": "12,889万元 / 23%",
+              "成功率30%情况下NPV/IRR": "1,915万元 / 15%"
+            },
+            "table_title": "适应症人群、获批时间、峰值销售及临床风险对比",
+            "external_texts": [],
+            "footnotes": [
+              "成功率30%（POC阶段40%，Pivotal阶段75%）"
+            ],
+            "notes": [
+              "单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。"
+            ],
+            "internal_headers": [
+              "获批时间",
+              "2033年",
+              "峰值销售",
+              "5.1亿元",
+              "适应症人群",
+              "研发中心提供的临床成功率",
+              "NPV/IRR"
+            ]
+          },
+          "title": "是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比",
+          "image_path": "roi_crops/elem_001_roi.png",
+          "semantic_desc": "表格及其标题，展示是否考虑临床风险系数情况下的投资回报对比"
+        },
+        "bbox_union": [
+          50,
+          58,
+          637,
+          946
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "11",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的图标，可能用于装饰或补充信息"
+        },
+        "bbox_union": [
+          933,
+          15,
+          990,
+          50
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "是否考虑临床风险系数情况下的 KRAS 非G12C NSCLC单适应症 投资回报对比",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:52:18"
+    }
+  },
+  "final_markdown": {
+    "page_id": 10,
+    "title": "是否考虑临床风险系数情况下的 KRAS 非G12C NSCLC单适应症 投资回报对比",
+    "markdown_content": "# 是否考虑临床风险系数情况下的 KRAS 非G12C NSCLC单适应症 投资回报对比\n\n## 是否考虑临床风险系数情况下的KRAS非G12CNSCLC单适应症投资回报对比\n\n![table_group](roi_crops/elem_001_roi.png)\n\n> **洞察**: 核心观点：在不考虑临床风险的情况下，投资回报（NPV/IRR）显著高于考虑临床风险的情境，表明临床风险对投资回报有较大影响。\n整体结构/趋势描述：表格展示了适应症人群、获批时间、峰值销售额以及不同临床风险情境下的成功率和投资回报对比。成功率和投资回报在考虑临床风险时显著降低，体现了风险对项目收益的压制作用。\n\n**关键数据:**\n- 适应症人群: 2L+ KRAS非G12C非小细胞肺癌患者\n- 获批时间: 2033年\n- 峰值销售: 5.1亿元\n- 如果不考虑临床风险的情况下NPV/IRR: 12,889万元 / 23%\n- 成功率30%情况下NPV/IRR: 1,915万元 / 15%\n\n**表注/脚注:**\n- 成功率30%（POC阶段40%，Pivotal阶段75%）\n\n**表格补充说明:**\n- 单位：峰值销售额以人民币亿元计，NPV以人民币万元计，IRR为百分比。\n\n| 获批时间 | 2033年 |\n| --- | --- |\n| 峰值销售 | 5.1亿元 |\n\n---\n\n11\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_001_roi.png"
+    ],
+    "table_count": 1,
+    "chart_count": 0
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 7670,
+    "phase2_grouping": 12411,
+    "phase2_validation": 0,
+    "phase3": 9271,
+    "phase4": 0,
+    "total": 29354
+  }
+}

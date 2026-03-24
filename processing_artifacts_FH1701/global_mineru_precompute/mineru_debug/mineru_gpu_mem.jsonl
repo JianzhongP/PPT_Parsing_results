@@ -1,0 +1,1 @@
+{"timestamp": "2026-03-20 08:38:46", "page": "merged_slides", "gpu_index": 0, "pid": 1845204, "baseline_proc_mb": 0, "peak_proc_mb": 2780, "delta_proc_mb": 2780, "baseline_total_mb": 0, "peak_total_mb": 2789, "delta_total_mb": 2789, "total_mb": 143771, "samples": 219, "note": "pid-scope snapshot (root+children), with whole-gpu reference"}

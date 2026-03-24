@@ -1,0 +1,76 @@
+{
+  "pending_elements": [
+    {
+      "element_id": "elem_001",
+      "type": "chart",
+      "description": "safetyrun-in阶段 扩展阶段（N=18） （N=30）关键纳入标准  \n18-75岁 A:FCN-1598mg+安罗替尼8mg  \n基因检测确诊的KRAS突变的晚期  \nNSCLC B1:FCN-15912mg+安罗替尼8mg FCN-159+安罗替尼  \n既往系统治疗失败或不耐受（至少接受  \n过1线系统治疗） B2:FCN-1598mg+安罗替尼10mg  \n有至少一个可测量病灶（RECISTV1.1） C:FCN-15912mg+安罗替尼10mg 根据安全性和/或疗效、PK、PD数据，1或2  \n充分的器官和骨髓功能 个剂量可能会被选择进入扩展阶段；  \nECOGPS0或1 ↓ 在同的样本量可每组6例，先开放A，若安全性可接受，则同时开放B1、B2；根据A、B1、B2的安全性结果考虑是否继续开放C",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          175,
+          44,
+          643,
+          951
+        ]
+      },
+      "medical_context": ""
+    },
+    {
+      "element_id": "elem_006",
+      "type": "text",
+      "description": "·各KRAS突变亚型与抗肿瘤疗效的相关性。cfDNA中MAPK通路及其他相关通路中基因突变负荷的变化与疗效的关系。",
+      "legend_text": null,
+      "bbox": {
+        "box_2d": [
+          837,
+          51,
+          902,
+          572
+        ]
+      },
+      "medical_context": ""
+    }
+  ],
+  "element_insights": [
+    {
+      "element_id": "elem_002",
+      "element_type": "text",
+      "key_insight": "主要研究目的：评价芦沃美替尼联合安罗替尼治疗KRAS突变的转移性非小细胞肺癌患者的ORR；",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_003",
+      "element_type": "text",
+      "key_insight": "次要研究目的： 其他有效性指标；安全性和耐受性；人体药代动力学（Pharmacokinetics，PK）特征。",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_005",
+      "element_type": "text",
+      "key_insight": "探索性研究目的： ·各KRAS突变亚型与抗肿瘤疗效的相关性。cfDNA中MAPK通路及其他相关通路中基因突变负荷的变化与疗效的关系。",
+      "data_evidence": "",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    },
+    {
+      "element_id": "elem_001",
+      "element_type": "chart",
+      "key_insight": "图表洞察: 此图表展示了POC研究（FCN-159-011）的设计流程，分为safety run-in阶段和扩展阶段。safety run-in阶段包含4个治疗组，分别测试不同剂量组合的安全性，扩展阶段则根据安全性和药代动力学数据选择合适剂量进行进一步研究。",
+      "data_evidence": "类型: process_diagram, X轴: 无, Y轴: 无",
+      "confidence": 1.0,
+      "status": "pass",
+      "hypothesis_verification": "",
+      "crop_path": null
+    }
+  ]
+}

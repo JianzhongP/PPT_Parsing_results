@@ -1,0 +1,2464 @@
+{
+  "page_id": 16,
+  "origin_image_path": "ppt_slides_temp/slide_016.png",
+  "global_analysis": {
+    "page_index": 16,
+    "section_title": "FH1701 KRAS突变NSCLC POC研究预算更新",
+    "core_summary": "本页展示了FH1701 KRAS突变NSCLC POC研究的预算更新，包括临床支出和药品支出的详细数据对比，以及相关备注说明。",
+    "elements": [
+      {
+        "element_id": "table_1",
+        "type": "table",
+        "description": "展示不同版本及时间段的临床支出和药品支出对比表。"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 16,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_016.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            44,
+            46,
+            106,
+            642
+          ]
+        },
+        "ocr_text": "FH1701KRAS突变NSCLCPOC研究预算更新",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            170,
+            46,
+            705,
+            941
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            931,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "17 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_001",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_016/roi_crops/elem_001_roi.png",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            170,
+            46,
+            705,
+            941
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 6421,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 16,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "标题和预算更新表格",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "FH1701KRAS突变NSCLCPOC研究预算更新",
+      "elem_001": "",
+      "elem_002": "17 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_016/som_images/page_016_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 16,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "标题和预算更新表格",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            44,
+            46,
+            106,
+            642
+          ]
+        },
+        "ocr_text": "FH1701KRAS突变NSCLCPOC研究预算更新",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            170,
+            46,
+            705,
+            941
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            931,
+            14,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "17 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "FH1701KRAS突变NSCLCPOC研究预算更新",
+      "elem_001": "",
+      "elem_002": "17 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 16,
+    "extractions": {
+      "elem_001": {
+        "element_id": "elem_001",
+        "element_type": "table",
+        "table_data": {
+          "markdown_table": "| 预算大类 | GT4版本概算 (39例) | 变更后概算 (54例) | 变更后2026年 预算 | 变更后2026年 以后预算 | 备注 |\n| --- | --- | --- | --- | --- | --- |\n| 临床支出 | 1377.2万 (不含工时费) | 1882.4万 (不含工时费) | 604万 | 1278.4万 | GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。 |\n| 药品支出 | 302万 | 383万 | 80万 | 303万 | 较GT4:联合治疗药物采购 费增加81万。 |",
+          "json_structure": {
+            "table": {
+              "type": "table_without_line",
+              "position": [
+                10,
+                8,
+                1137,
+                8,
+                1137,
+                364,
+                10,
+                364
+              ],
+              "table_rows": 3,
+              "table_cols": 6,
+              "height_of_rows": [
+                72,
+                200,
+                84
+              ],
+              "width_of_cols": [
+                152,
+                172,
+                172,
+                172,
+                173,
+                286
+              ],
+              "table_cells": [
+                {
+                  "lines": [
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        31,
+                        29,
+                        121,
+                        29,
+                        121,
+                        56,
+                        31,
+                        56
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "预算大类"
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 0,
+                  "end_row": 0,
+                  "end_col": 0,
+                  "text": "预算大类",
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    10,
+                    8,
+                    162,
+                    8,
+                    162,
+                    80,
+                    10,
+                    80
+                  ]
+                },
+                {
+                  "start_row": 0,
+                  "start_col": 1,
+                  "end_row": 0,
+                  "end_col": 1,
+                  "text": "GT4版本概算\n(39例)",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    162,
+                    8,
+                    334,
+                    8,
+                    334,
+                    80,
+                    162,
+                    80
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        184,
+                        16,
+                        313,
+                        16,
+                        313,
+                        41,
+                        184,
+                        41
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "GT4版本概算",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "(39例)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        215,
+                        43,
+                        283,
+                        43,
+                        283,
+                        69,
+                        215,
+                        69
+                      ],
+                      "angle": 0
+                    }
+                  ]
+                },
+                {
+                  "start_col": 2,
+                  "end_row": 0,
+                  "end_col": 2,
+                  "text": "变更后概算\n(54例)",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    334,
+                    8,
+                    506,
+                    8,
+                    506,
+                    80,
+                    334,
+                    80
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "变更后概算",
+                      "score": 0.996,
+                      "type": "text",
+                      "position": [
+                        365,
+                        17,
+                        476,
+                        16,
+                        476,
+                        42,
+                        365,
+                        44
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "(54例)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        387,
+                        43,
+                        455,
+                        43,
+                        455,
+                        68,
+                        387,
+                        68
+                      ],
+                      "angle": 0
+                    }
+                  ],
+                  "start_row": 0
+                },
+                {
+                  "end_col": 3,
+                  "text": "变更后2026年\n预算",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    506,
+                    8,
+                    679,
+                    8,
+                    679,
+                    80,
+                    506,
+                    80
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        523,
+                        17,
+                        660,
+                        17,
+                        660,
+                        43,
+                        523,
+                        43
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "变更后2026年",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "预算",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        567,
+                        43,
+                        616,
+                        41,
+                        617,
+                        67,
+                        568,
+                        69
+                      ],
+                      "angle": 0
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 3,
+                  "end_row": 0
+                },
+                {
+                  "position": [
+                    679,
+                    8,
+                    851,
+                    8,
+                    851,
+                    80,
+                    679,
+                    80
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "变更后2026年",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        695,
+                        17,
+                        832,
+                        17,
+                        832,
+                        43,
+                        695,
+                        43
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "text": "以后预算",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        719,
+                        41,
+                        809,
+                        41,
+                        809,
+                        68,
+                        719,
+                        68
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 4,
+                  "end_row": 0,
+                  "end_col": 4,
+                  "text": "变更后2026年\n以后预算",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  }
+                },
+                {
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    851,
+                    8,
+                    1137,
+                    8,
+                    1137,
+                    80,
+                    851,
+                    80
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        972,
+                        31,
+                        1020,
+                        31,
+                        1020,
+                        55,
+                        972,
+                        55
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "备注",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 5,
+                  "end_row": 0,
+                  "end_col": 5,
+                  "text": "备注"
+                },
+                {
+                  "position": [
+                    10,
+                    80,
+                    162,
+                    80,
+                    162,
+                    280,
+                    10,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        32,
+                        168,
+                        120,
+                        168,
+                        120,
+                        193,
+                        32,
+                        193
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "临床支出"
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 0,
+                  "end_row": 1,
+                  "end_col": 0,
+                  "text": "临床支出",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  }
+                },
+                {
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    162,
+                    80,
+                    334,
+                    80,
+                    334,
+                    280,
+                    162,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        204,
+                        155,
+                        293,
+                        155,
+                        293,
+                        179,
+                        204,
+                        179
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "1377.2万"
+                    },
+                    {
+                      "text": "(不含工时费)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        185,
+                        180,
+                        312,
+                        180,
+                        312,
+                        205,
+                        185,
+                        205
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 1,
+                  "end_row": 1,
+                  "end_col": 1,
+                  "text": "1377.2万\n(不含工时费)"
+                },
+                {
+                  "start_row": 1,
+                  "start_col": 2,
+                  "end_row": 1,
+                  "end_col": 2,
+                  "text": "1882.4万\n(不含工时费)",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    334,
+                    80,
+                    506,
+                    80,
+                    506,
+                    280,
+                    334,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        376,
+                        156,
+                        465,
+                        156,
+                        465,
+                        179,
+                        376,
+                        179
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "1882.4万",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "(不含工时费)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        357,
+                        180,
+                        483,
+                        180,
+                        483,
+                        205,
+                        357,
+                        205
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ]
+                },
+                {
+                  "position": [
+                    506,
+                    80,
+                    679,
+                    80,
+                    679,
+                    280,
+                    506,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "text": "604万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        561,
+                        169,
+                        623,
+                        169,
+                        623,
+                        192,
+                        561,
+                        192
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 3,
+                  "end_row": 1,
+                  "end_col": 3,
+                  "text": "604万",
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  }
+                },
+                {
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    677,
+                    80,
+                    851,
+                    80,
+                    851,
+                    280,
+                    677,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "text": "1278.4万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        720,
+                        168,
+                        809,
+                        168,
+                        809,
+                        192,
+                        720,
+                        192
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 4,
+                  "end_row": 1,
+                  "end_col": 4,
+                  "text": "1278.4万"
+                },
+                {
+                  "start_col": 5,
+                  "end_row": 1,
+                  "end_col": 5,
+                  "text": "GT4版本:研究中心费用697\n万,供应商费用551万,平均\n35.3万/例。\n变更版本:研究中心费用936\n万,供应商费用769万,平均\n34.8万/例。",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    851,
+                    80,
+                    1137,
+                    80,
+                    1137,
+                    280,
+                    851,
+                    280
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        859,
+                        104,
+                        1128,
+                        104,
+                        1128,
+                        129,
+                        859,
+                        129
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "GT4版本:研究中心费用697",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "text": "万,供应商费用551万,平均",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        857,
+                        129,
+                        1129,
+                        129,
+                        1129,
+                        155,
+                        857,
+                        155
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "35.3万/例。",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        857,
+                        156,
+                        960,
+                        156,
+                        960,
+                        180,
+                        857,
+                        180
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "变更版本:研究中心费用936",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        857,
+                        180,
+                        1129,
+                        180,
+                        1129,
+                        205,
+                        857,
+                        205
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        857,
+                        207,
+                        1129,
+                        207,
+                        1129,
+                        232,
+                        857,
+                        232
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "万,供应商费用769万,平均",
+                      "score": 0.999
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        859,
+                        232,
+                        960,
+                        232,
+                        960,
+                        257,
+                        859,
+                        257
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "34.8万/例。",
+                      "score": 0.999
+                    }
+                  ],
+                  "start_row": 1
+                },
+                {
+                  "end_row": 2,
+                  "end_col": 0,
+                  "text": "药品支出",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    10,
+                    280,
+                    162,
+                    280,
+                    162,
+                    364,
+                    10,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        31,
+                        320,
+                        120,
+                        320,
+                        120,
+                        345,
+                        31,
+                        345
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "药品支出",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 0
+                },
+                {
+                  "start_row": 2,
+                  "start_col": 1,
+                  "end_row": 2,
+                  "end_col": 1,
+                  "text": "302万",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    162,
+                    280,
+                    334,
+                    280,
+                    334,
+                    364,
+                    162,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "text": "302万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        217,
+                        321,
+                        279,
+                        321,
+                        279,
+                        344,
+                        217,
+                        344
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ]
+                },
+                {
+                  "position": [
+                    334,
+                    280,
+                    506,
+                    280,
+                    506,
+                    364,
+                    334,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "383万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        389,
+                        321,
+                        451,
+                        321,
+                        451,
+                        344,
+                        389,
+                        344
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 2,
+                  "end_row": 2,
+                  "end_col": 2,
+                  "text": "383万",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  }
+                },
+                {
+                  "start_col": 3,
+                  "end_row": 2,
+                  "end_col": 3,
+                  "text": "80万",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    506,
+                    280,
+                    679,
+                    280,
+                    679,
+                    364,
+                    506,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "80万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        567,
+                        320,
+                        617,
+                        320,
+                        617,
+                        344,
+                        567,
+                        344
+                      ],
+                      "angle": 0
+                    }
+                  ],
+                  "start_row": 2
+                },
+                {
+                  "start_col": 4,
+                  "end_row": 2,
+                  "end_col": 4,
+                  "text": "303万",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    677,
+                    280,
+                    851,
+                    280,
+                    851,
+                    364,
+                    677,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "text": "303万",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        733,
+                        320,
+                        795,
+                        320,
+                        795,
+                        344,
+                        733,
+                        344
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 2
+                },
+                {
+                  "end_row": 2,
+                  "end_col": 5,
+                  "text": "较GT4:联合治疗药物采购\n费增加81万。",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    851,
+                    280,
+                    1137,
+                    280,
+                    1137,
+                    364,
+                    851,
+                    364
+                  ],
+                  "lines": [
+                    {
+                      "type": "text",
+                      "position": [
+                        857,
+                        307,
+                        1112,
+                        308,
+                        1112,
+                        334,
+                        857,
+                        333
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "较GT4:联合治疗药物采购",
+                      "score": 0.999
+                    },
+                    {
+                      "position": [
+                        859,
+                        333,
+                        977,
+                        333,
+                        977,
+                        359,
+                        859,
+                        359
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "费增加81万。",
+                      "score": 0.993,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 5
+                }
+              ],
+              "lines": []
+            },
+            "tables": [
+              {
+                "type": "table_without_line",
+                "position": [
+                  10,
+                  8,
+                  1137,
+                  8,
+                  1137,
+                  364,
+                  10,
+                  364
+                ],
+                "table_rows": 3,
+                "table_cols": 6,
+                "height_of_rows": [
+                  72,
+                  200,
+                  84
+                ],
+                "width_of_cols": [
+                  152,
+                  172,
+                  172,
+                  172,
+                  173,
+                  286
+                ],
+                "table_cells": [
+                  {
+                    "lines": [
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          31,
+                          29,
+                          121,
+                          29,
+                          121,
+                          56,
+                          31,
+                          56
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "预算大类"
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 0,
+                    "end_row": 0,
+                    "end_col": 0,
+                    "text": "预算大类",
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      10,
+                      8,
+                      162,
+                      8,
+                      162,
+                      80,
+                      10,
+                      80
+                    ]
+                  },
+                  {
+                    "start_row": 0,
+                    "start_col": 1,
+                    "end_row": 0,
+                    "end_col": 1,
+                    "text": "GT4版本概算\n(39例)",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      162,
+                      8,
+                      334,
+                      8,
+                      334,
+                      80,
+                      162,
+                      80
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          184,
+                          16,
+                          313,
+                          16,
+                          313,
+                          41,
+                          184,
+                          41
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "GT4版本概算",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "(39例)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          215,
+                          43,
+                          283,
+                          43,
+                          283,
+                          69,
+                          215,
+                          69
+                        ],
+                        "angle": 0
+                      }
+                    ]
+                  },
+                  {
+                    "start_col": 2,
+                    "end_row": 0,
+                    "end_col": 2,
+                    "text": "变更后概算\n(54例)",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      334,
+                      8,
+                      506,
+                      8,
+                      506,
+                      80,
+                      334,
+                      80
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "变更后概算",
+                        "score": 0.996,
+                        "type": "text",
+                        "position": [
+                          365,
+                          17,
+                          476,
+                          16,
+                          476,
+                          42,
+                          365,
+                          44
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "(54例)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          387,
+                          43,
+                          455,
+                          43,
+                          455,
+                          68,
+                          387,
+                          68
+                        ],
+                        "angle": 0
+                      }
+                    ],
+                    "start_row": 0
+                  },
+                  {
+                    "end_col": 3,
+                    "text": "变更后2026年\n预算",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      506,
+                      8,
+                      679,
+                      8,
+                      679,
+                      80,
+                      506,
+                      80
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          523,
+                          17,
+                          660,
+                          17,
+                          660,
+                          43,
+                          523,
+                          43
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "变更后2026年",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "预算",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          567,
+                          43,
+                          616,
+                          41,
+                          617,
+                          67,
+                          568,
+                          69
+                        ],
+                        "angle": 0
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 3,
+                    "end_row": 0
+                  },
+                  {
+                    "position": [
+                      679,
+                      8,
+                      851,
+                      8,
+                      851,
+                      80,
+                      679,
+                      80
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "变更后2026年",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          695,
+                          17,
+                          832,
+                          17,
+                          832,
+                          43,
+                          695,
+                          43
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "text": "以后预算",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          719,
+                          41,
+                          809,
+                          41,
+                          809,
+                          68,
+                          719,
+                          68
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 4,
+                    "end_row": 0,
+                    "end_col": 4,
+                    "text": "变更后2026年\n以后预算",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    }
+                  },
+                  {
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      851,
+                      8,
+                      1137,
+                      8,
+                      1137,
+                      80,
+                      851,
+                      80
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          972,
+                          31,
+                          1020,
+                          31,
+                          1020,
+                          55,
+                          972,
+                          55
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "备注",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 5,
+                    "end_row": 0,
+                    "end_col": 5,
+                    "text": "备注"
+                  },
+                  {
+                    "position": [
+                      10,
+                      80,
+                      162,
+                      80,
+                      162,
+                      280,
+                      10,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          32,
+                          168,
+                          120,
+                          168,
+                          120,
+                          193,
+                          32,
+                          193
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "临床支出"
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 0,
+                    "end_row": 1,
+                    "end_col": 0,
+                    "text": "临床支出",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    }
+                  },
+                  {
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      162,
+                      80,
+                      334,
+                      80,
+                      334,
+                      280,
+                      162,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          204,
+                          155,
+                          293,
+                          155,
+                          293,
+                          179,
+                          204,
+                          179
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1377.2万"
+                      },
+                      {
+                        "text": "(不含工时费)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          185,
+                          180,
+                          312,
+                          180,
+                          312,
+                          205,
+                          185,
+                          205
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 1,
+                    "end_row": 1,
+                    "end_col": 1,
+                    "text": "1377.2万\n(不含工时费)"
+                  },
+                  {
+                    "start_row": 1,
+                    "start_col": 2,
+                    "end_row": 1,
+                    "end_col": 2,
+                    "text": "1882.4万\n(不含工时费)",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      334,
+                      80,
+                      506,
+                      80,
+                      506,
+                      280,
+                      334,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          376,
+                          156,
+                          465,
+                          156,
+                          465,
+                          179,
+                          376,
+                          179
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1882.4万",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "(不含工时费)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          357,
+                          180,
+                          483,
+                          180,
+                          483,
+                          205,
+                          357,
+                          205
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ]
+                  },
+                  {
+                    "position": [
+                      506,
+                      80,
+                      679,
+                      80,
+                      679,
+                      280,
+                      506,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "text": "604万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          561,
+                          169,
+                          623,
+                          169,
+                          623,
+                          192,
+                          561,
+                          192
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 3,
+                    "end_row": 1,
+                    "end_col": 3,
+                    "text": "604万",
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    }
+                  },
+                  {
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      677,
+                      80,
+                      851,
+                      80,
+                      851,
+                      280,
+                      677,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "text": "1278.4万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          720,
+                          168,
+                          809,
+                          168,
+                          809,
+                          192,
+                          720,
+                          192
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 4,
+                    "end_row": 1,
+                    "end_col": 4,
+                    "text": "1278.4万"
+                  },
+                  {
+                    "start_col": 5,
+                    "end_row": 1,
+                    "end_col": 5,
+                    "text": "GT4版本:研究中心费用697\n万,供应商费用551万,平均\n35.3万/例。\n变更版本:研究中心费用936\n万,供应商费用769万,平均\n34.8万/例。",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      851,
+                      80,
+                      1137,
+                      80,
+                      1137,
+                      280,
+                      851,
+                      280
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          859,
+                          104,
+                          1128,
+                          104,
+                          1128,
+                          129,
+                          859,
+                          129
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "GT4版本:研究中心费用697",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "text": "万,供应商费用551万,平均",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          857,
+                          129,
+                          1129,
+                          129,
+                          1129,
+                          155,
+                          857,
+                          155
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "35.3万/例。",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          857,
+                          156,
+                          960,
+                          156,
+                          960,
+                          180,
+                          857,
+                          180
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "变更版本:研究中心费用936",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          857,
+                          180,
+                          1129,
+                          180,
+                          1129,
+                          205,
+                          857,
+                          205
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          857,
+                          207,
+                          1129,
+                          207,
+                          1129,
+                          232,
+                          857,
+                          232
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "万,供应商费用769万,平均",
+                        "score": 0.999
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          859,
+                          232,
+                          960,
+                          232,
+                          960,
+                          257,
+                          859,
+                          257
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "34.8万/例。",
+                        "score": 0.999
+                      }
+                    ],
+                    "start_row": 1
+                  },
+                  {
+                    "end_row": 2,
+                    "end_col": 0,
+                    "text": "药品支出",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      10,
+                      280,
+                      162,
+                      280,
+                      162,
+                      364,
+                      10,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          31,
+                          320,
+                          120,
+                          320,
+                          120,
+                          345,
+                          31,
+                          345
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "药品支出",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 0
+                  },
+                  {
+                    "start_row": 2,
+                    "start_col": 1,
+                    "end_row": 2,
+                    "end_col": 1,
+                    "text": "302万",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      162,
+                      280,
+                      334,
+                      280,
+                      334,
+                      364,
+                      162,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "text": "302万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          217,
+                          321,
+                          279,
+                          321,
+                          279,
+                          344,
+                          217,
+                          344
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ]
+                  },
+                  {
+                    "position": [
+                      334,
+                      280,
+                      506,
+                      280,
+                      506,
+                      364,
+                      334,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "383万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          389,
+                          321,
+                          451,
+                          321,
+                          451,
+                          344,
+                          389,
+                          344
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 2,
+                    "end_row": 2,
+                    "end_col": 2,
+                    "text": "383万",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    }
+                  },
+                  {
+                    "start_col": 3,
+                    "end_row": 2,
+                    "end_col": 3,
+                    "text": "80万",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      506,
+                      280,
+                      679,
+                      280,
+                      679,
+                      364,
+                      506,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "80万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          567,
+                          320,
+                          617,
+                          320,
+                          617,
+                          344,
+                          567,
+                          344
+                        ],
+                        "angle": 0
+                      }
+                    ],
+                    "start_row": 2
+                  },
+                  {
+                    "start_col": 4,
+                    "end_row": 2,
+                    "end_col": 4,
+                    "text": "303万",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      677,
+                      280,
+                      851,
+                      280,
+                      851,
+                      364,
+                      677,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "text": "303万",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          733,
+                          320,
+                          795,
+                          320,
+                          795,
+                          344,
+                          733,
+                          344
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 2
+                  },
+                  {
+                    "end_row": 2,
+                    "end_col": 5,
+                    "text": "较GT4:联合治疗药物采购\n费增加81万。",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      851,
+                      280,
+                      1137,
+                      280,
+                      1137,
+                      364,
+                      851,
+                      364
+                    ],
+                    "lines": [
+                      {
+                        "type": "text",
+                        "position": [
+                          857,
+                          307,
+                          1112,
+                          308,
+                          1112,
+                          334,
+                          857,
+                          333
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "较GT4:联合治疗药物采购",
+                        "score": 0.999
+                      },
+                      {
+                        "position": [
+                          859,
+                          333,
+                          977,
+                          333,
+                          977,
+                          359,
+                          859,
+                          359
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "费增加81万。",
+                        "score": 0.993,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 5
+                  }
+                ],
+                "lines": []
+              }
+            ]
+          },
+          "insight": "预算变更后，临床支出和药品支出均有所增加，且单例平均成本略有下降。整体趋势显示研究规模扩大导致总预算增加，但单例成本优化。",
+          "key_values": {
+            "GT4版本临床支出": "1377.2万",
+            "变更后临床支出": "1882.4万",
+            "GT4版本药品支出": "302万",
+            "变更后药品支出": "383万",
+            "变更后单例平均成本": "34.8万/例"
+          },
+          "table_title": "FH1701KRAS突变NSCLCPOC研究预算更新",
+          "external_texts": [],
+          "footnotes": [
+            "较GT4:联合治疗药物采购费增加81万。"
+          ],
+          "notes": [
+            "单位为万元。",
+            "预算不含工时费。"
+          ],
+          "internal_headers": [
+            "预算大类",
+            "GT4版本概算 (39例)",
+            "变更后概算 (54例)",
+            "变更后2026年 预算",
+            "变更后2026年 以后预算",
+            "备注",
+            "临床支出",
+            "1377.2万 (不含工时费)",
+            "1882.4万 (不含工时费)",
+            "604万",
+            "1278.4万",
+            "GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。"
+          ]
+        },
+        "chart_data": null,
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "FH1701KRAS突变NSCLCPOC研究预算更新",
+      "group_2": "17"
+    }
+  },
+  "final_json": {
+    "page_id": 16,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "table_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "tables": [
+            {
+              "element_id": "elem_001",
+              "markdown": "| 预算大类 | GT4版本概算 (39例) | 变更后概算 (54例) | 变更后2026年 预算 | 变更后2026年 以后预算 | 备注 |\n| --- | --- | --- | --- | --- | --- |\n| 临床支出 | 1377.2万 (不含工时费) | 1882.4万 (不含工时费) | 604万 | 1278.4万 | GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。 |\n| 药品支出 | 302万 | 383万 | 80万 | 303万 | 较GT4:联合治疗药物采购 费增加81万。 |",
+              "insight": "预算变更后，临床支出和药品支出均有所增加，且单例平均成本略有下降。整体趋势显示研究规模扩大导致总预算增加，但单例成本优化。",
+              "key_values": {
+                "GT4版本临床支出": "1377.2万",
+                "变更后临床支出": "1882.4万",
+                "GT4版本药品支出": "302万",
+                "变更后药品支出": "383万",
+                "变更后单例平均成本": "34.8万/例"
+              },
+              "table_title": "FH1701KRAS突变NSCLCPOC研究预算更新",
+              "external_texts": [],
+              "footnotes": [
+                "较GT4:联合治疗药物采购费增加81万。"
+              ],
+              "notes": [
+                "单位为万元。",
+                "预算不含工时费。"
+              ],
+              "internal_headers": [
+                "预算大类",
+                "GT4版本概算 (39例)",
+                "变更后概算 (54例)",
+                "变更后2026年 预算",
+                "变更后2026年 以后预算",
+                "备注",
+                "临床支出",
+                "1377.2万 (不含工时费)",
+                "1882.4万 (不含工时费)",
+                "604万",
+                "1278.4万",
+                "GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。"
+              ],
+              "image_path": "roi_crops/elem_001_roi.png"
+            }
+          ],
+          "table_data": {
+            "markdown": "| 预算大类 | GT4版本概算 (39例) | 变更后概算 (54例) | 变更后2026年 预算 | 变更后2026年 以后预算 | 备注 |\n| --- | --- | --- | --- | --- | --- |\n| 临床支出 | 1377.2万 (不含工时费) | 1882.4万 (不含工时费) | 604万 | 1278.4万 | GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。 |\n| 药品支出 | 302万 | 383万 | 80万 | 303万 | 较GT4:联合治疗药物采购 费增加81万。 |",
+            "insight": "预算变更后，临床支出和药品支出均有所增加，且单例平均成本略有下降。整体趋势显示研究规模扩大导致总预算增加，但单例成本优化。",
+            "key_values": {
+              "GT4版本临床支出": "1377.2万",
+              "变更后临床支出": "1882.4万",
+              "GT4版本药品支出": "302万",
+              "变更后药品支出": "383万",
+              "变更后单例平均成本": "34.8万/例"
+            },
+            "table_title": "FH1701KRAS突变NSCLCPOC研究预算更新",
+            "external_texts": [],
+            "footnotes": [
+              "较GT4:联合治疗药物采购费增加81万。"
+            ],
+            "notes": [
+              "单位为万元。",
+              "预算不含工时费。"
+            ],
+            "internal_headers": [
+              "预算大类",
+              "GT4版本概算 (39例)",
+              "变更后概算 (54例)",
+              "变更后2026年 预算",
+              "变更后2026年 以后预算",
+              "备注",
+              "临床支出",
+              "1377.2万 (不含工时费)",
+              "1882.4万 (不含工时费)",
+              "604万",
+              "1278.4万",
+              "GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。"
+            ]
+          },
+          "title": "FH1701KRAS突变NSCLCPOC研究预算更新",
+          "image_path": "roi_crops/elem_001_roi.png",
+          "semantic_desc": "标题和预算更新表格"
+        },
+        "bbox_union": [
+          44,
+          46,
+          705,
+          941
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "17",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的图标"
+        },
+        "bbox_union": [
+          931,
+          14,
+          990,
+          50
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "FH1701 KRAS突变NSCLC POC研究预算更新",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:54:25"
+    }
+  },
+  "final_markdown": {
+    "page_id": 16,
+    "title": "FH1701 KRAS突变NSCLC POC研究预算更新",
+    "markdown_content": "# FH1701 KRAS突变NSCLC POC研究预算更新\n\n## FH1701KRAS突变NSCLCPOC研究预算更新\n\n![table_group](roi_crops/elem_001_roi.png)\n\n> **洞察**: 预算变更后，临床支出和药品支出均有所增加，且单例平均成本略有下降。整体趋势显示研究规模扩大导致总预算增加，但单例成本优化。\n\n**关键数据:**\n- GT4版本临床支出: 1377.2万\n- 变更后临床支出: 1882.4万\n- GT4版本药品支出: 302万\n- 变更后药品支出: 383万\n- 变更后单例平均成本: 34.8万/例\n\n**表题/表头说明:** FH1701KRAS突变NSCLCPOC研究预算更新\n**表注/脚注:**\n- 较GT4:联合治疗药物采购费增加81万。\n\n**表格补充说明:**\n- 单位为万元。\n- 预算不含工时费。\n\n| 预算大类 | GT4版本概算 (39例) | 变更后概算 (54例) | 变更后2026年 预算 | 变更后2026年 以后预算 | 备注 |\n| --- | --- | --- | --- | --- | --- |\n| 临床支出 | 1377.2万 (不含工时费) | 1882.4万 (不含工时费) | 604万 | 1278.4万 | GT4版本:研究中心费用697 万,供应商费用551万,平均 35.3万/例。 变更版本:研究中心费用936 万,供应商费用769万,平均 34.8万/例。 |\n| 药品支出 | 302万 | 383万 | 80万 | 303万 | 较GT4:联合治疗药物采购 费增加81万。 |\n\n---\n\n17\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_001_roi.png"
+    ],
+    "table_count": 1,
+    "chart_count": 0
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 6421,
+    "phase2_grouping": 7795,
+    "phase2_validation": 0,
+    "phase3": 8722,
+    "phase4": 1,
+    "total": 22940
+  }
+}

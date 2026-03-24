@@ -1,0 +1,3542 @@
+{
+  "page_id": 4,
+  "origin_image_path": "ppt_slides_temp/slide_004.png",
+  "global_analysis": {
+    "page_index": 4,
+    "section_title": "KRAS突变NSCLC治疗指南（2025 CSCO）",
+    "core_summary": "本页展示了2025 CSCO指南中针对KRAS突变非小细胞肺癌（NSCLC）的治疗推荐，分为非鳞NSCLC和鳞癌两种类型，并详细列出了不同治疗阶段（如一线治疗、二线治疗、后线治疗）的具体推荐方案。",
+    "elements": [
+      {
+        "element_id": "element_1",
+        "type": "table",
+        "description": "展示KRAS突变NSCLC治疗指南的详细推荐内容，包括非鳞NSCLC和鳞癌的治疗方案。"
+      }
+    ]
+  },
+  "phase1_output": {
+    "page_id": 4,
+    "image_path": "/home/eccom/projects/PPT_Parsing/ppt_slides_temp/slide_004.png",
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            50,
+            56,
+            112,
+            613
+          ]
+        },
+        "ocr_text": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            183,
+            53,
+            947,
+            941
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            15,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "3 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "roi_images": [
+      {
+        "element_id": "elem_001",
+        "roi_path": "/home/eccom/projects/PPT_Parsing/processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_004/roi_crops/elem_001_roi.png",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            183,
+            53,
+            947,
+            941
+          ]
+        }
+      }
+    ],
+    "detection_source": "mineru_std",
+    "processing_time_ms": 8499,
+    "mineru_debug_dir": null,
+    "mineru_output_dir": null,
+    "mineru_cmd": null,
+    "mineru_returncode": null,
+    "mineru_stdout_path": null,
+    "mineru_stderr_path": null,
+    "mineru_used_fallback": false
+  },
+  "phase2_draft": {
+    "page_id": 4,
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "标题和治疗推荐表格，展示KRAS突变NSCLC治疗指南的核心内容",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标，可能用于装饰或标记",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "ungrouped_element_ids": [],
+    "id_to_text_map": {
+      "elem_000": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+      "elem_001": "",
+      "elem_002": "3 "
+    },
+    "som_image_path": "processing_artifacts_FH1701_KRAS突变NSCLC开发_GPT上升会问题跟进_20260317_vPre-final/page_004/som_images/page_004_som.png"
+  },
+  "phase2_validated": {
+    "page_id": 4,
+    "layout_confidence": "high",
+    "groups": [
+      {
+        "group_id": "group_1",
+        "member_ids": [
+          "elem_000",
+          "elem_001"
+        ],
+        "group_type": "table_group",
+        "semantic_desc": "标题和治疗推荐表格，展示KRAS突变NSCLC治疗指南的核心内容",
+        "reading_order": 0,
+        "primary_element_id": "elem_001",
+        "secondary_element_ids": [
+          "elem_000"
+        ]
+      },
+      {
+        "group_id": "group_2",
+        "member_ids": [
+          "elem_002"
+        ],
+        "group_type": "standalone_image",
+        "semantic_desc": "页面左下角的图标，可能用于装饰或标记",
+        "reading_order": 1,
+        "primary_element_id": "elem_002",
+        "secondary_element_ids": []
+      }
+    ],
+    "validation_result": {
+      "status": "pass",
+      "issues": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "fallback_used": false,
+      "validation_notes": "所有检查通过"
+    },
+    "elements": [
+      {
+        "element_id": "elem_000",
+        "original_type": "text",
+        "refined_type": "text",
+        "bbox": {
+          "box_2d": [
+            50,
+            56,
+            112,
+            613
+          ]
+        },
+        "ocr_text": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      },
+      {
+        "element_id": "elem_001",
+        "original_type": "table",
+        "refined_type": "table",
+        "bbox": {
+          "box_2d": [
+            183,
+            53,
+            947,
+            941
+          ]
+        },
+        "ocr_text": "",
+        "confidence": 0.9,
+        "vlm_refinement_response": "表格"
+      },
+      {
+        "element_id": "elem_002",
+        "original_type": "discarded",
+        "refined_type": "image",
+        "bbox": {
+          "box_2d": [
+            933,
+            15,
+            990,
+            50
+          ]
+        },
+        "ocr_text": "3 ",
+        "confidence": 0.9,
+        "vlm_refinement_response": null
+      }
+    ],
+    "id_to_text_map": {
+      "elem_000": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+      "elem_001": "",
+      "elem_002": "3 "
+    }
+  },
+  "phase3_output": {
+    "page_id": 4,
+    "extractions": {
+      "elem_001": {
+        "element_id": "elem_001",
+        "element_type": "table",
+        "table_data": {
+          "markdown_table": "|  |  | 非鳞NSCLC | 鳞癌 |\n| --- | --- | --- | --- |\n| 一线治疗 | I级推荐 | 1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束 | 1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类] |\n| 一线治疗 | II级推荐 | 1.紫杉/卡铂/贝伐+阿替利珠单抗 2.白紫/卡铂+阿替利珠单抗 3.恩度+长春瑞滨/顺铂+恩度维持【2B类】 4.依沃西单抗(限PD-L1 TPS≥1%) | 依沃西单抗(限PD-L1 TPS≥1%) |\n| 后线治疗 【对于存在 G12C突变的, 级推荐是氟 | 级推荐 | 纳武利尤单抗 替雷利珠单抗 多西他赛或培美曲塞(如一线未使用) 安罗替尼(三线) | 纳武利尤单抗 替雷利珠单抗 多西他赛(如一线未使用) |\n| 泽雷塞、格 索雷塞【3 类】,其他 均作为II级推 荐】 | II级推荐 | 帕博利珠单抗(限PD-L1 TPS≥1%) 阿替利珠单抗 参加临床研究(三线) | 帕博利珠单抗(限PD-L1TPS≥1%) 阿替利珠单抗 吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用) 阿法替尼【1B类】 安罗替尼(三线) (限外周型鳞癌) |",
+          "json_structure": {
+            "table": {
+              "table_rows": 5,
+              "table_cols": 4,
+              "height_of_rows": [
+                25,
+                238,
+                87,
+                84,
+                105
+              ],
+              "width_of_cols": [
+                111,
+                134,
+                456,
+                411
+              ],
+              "table_cells": [
+                {
+                  "end_col": 0,
+                  "text": "",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    5,
+                    3,
+                    116,
+                    3,
+                    116,
+                    28,
+                    5,
+                    28
+                  ],
+                  "lines": [],
+                  "start_row": 0,
+                  "start_col": 0,
+                  "end_row": 0
+                },
+                {
+                  "lines": [],
+                  "start_row": 0,
+                  "start_col": 1,
+                  "end_row": 0,
+                  "end_col": 1,
+                  "text": "",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    116,
+                    3,
+                    250,
+                    3,
+                    250,
+                    28,
+                    116,
+                    28
+                  ]
+                },
+                {
+                  "end_row": 0,
+                  "end_col": 2,
+                  "text": "非鳞NSCLC",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    250,
+                    3,
+                    706,
+                    3,
+                    706,
+                    28,
+                    250,
+                    28
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        432,
+                        4,
+                        527,
+                        4,
+                        527,
+                        27,
+                        432,
+                        27
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "非鳞NSCLC",
+                      "score": 0.999,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 2
+                },
+                {
+                  "lines": [
+                    {
+                      "text": "鳞癌",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        900,
+                        5,
+                        939,
+                        5,
+                        939,
+                        27,
+                        900,
+                        27
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 0,
+                  "start_col": 3,
+                  "end_row": 0,
+                  "end_col": 3,
+                  "text": "鳞癌",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    706,
+                    3,
+                    1117,
+                    3,
+                    1117,
+                    28,
+                    706,
+                    28
+                  ]
+                },
+                {
+                  "end_col": 0,
+                  "text": "一线治疗",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    5,
+                    28,
+                    117,
+                    28,
+                    117,
+                    353,
+                    5,
+                    353
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        13,
+                        35,
+                        83,
+                        35,
+                        83,
+                        56,
+                        13,
+                        56
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "一线治疗",
+                      "score": 0.991,
+                      "type": "text"
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 0,
+                  "end_row": 2
+                },
+                {
+                  "lines": [
+                    {
+                      "text": "I级推荐",
+                      "score": 0.878,
+                      "type": "text",
+                      "position": [
+                        124,
+                        33,
+                        183,
+                        33,
+                        183,
+                        56,
+                        124,
+                        56
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 1,
+                  "end_row": 1,
+                  "end_col": 1,
+                  "text": "I级推荐",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    116,
+                    28,
+                    250,
+                    28,
+                    250,
+                    266,
+                    116,
+                    266
+                  ]
+                },
+                {
+                  "lines": [
+                    {
+                      "score": 0.978,
+                      "type": "text",
+                      "position": [
+                        261,
+                        35,
+                        672,
+                        33,
+                        672,
+                        56,
+                        261,
+                        57
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS"
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        285,
+                        55,
+                        417,
+                        55,
+                        417,
+                        76,
+                        285,
+                        76
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "1%~49%)[2A类]"
+                    },
+                    {
+                      "text": "2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%)",
+                      "score": 0.993,
+                      "type": "text",
+                      "position": [
+                        260,
+                        73,
+                        621,
+                        73,
+                        621,
+                        95,
+                        260,
+                        95
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        92,
+                        692,
+                        92,
+                        692,
+                        113,
+                        260,
+                        113
+                      ]
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        283,
+                        112,
+                        675,
+                        112,
+                        675,
+                        133,
+                        283,
+                        133
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗"
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        131,
+                        596,
+                        131,
+                        596,
+                        152,
+                        260,
+                        152
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "4.培美曲塞联合铂类+培美曲塞单药维持治疗"
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        151,
+                        660,
+                        151,
+                        660,
+                        172,
+                        260,
+                        172
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "text": "6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        169,
+                        695,
+                        169,
+                        695,
+                        191,
+                        260,
+                        191
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞",
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        284,
+                        188,
+                        695,
+                        188,
+                        695,
+                        211,
+                        284,
+                        211
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "或紫杉醇聚合物胶束",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        284,
+                        208,
+                        435,
+                        208,
+                        435,
+                        229,
+                        284,
+                        229
+                      ],
+                      "angle": 0
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 2,
+                  "end_row": 1,
+                  "end_col": 2,
+                  "text": "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS\n1%~49%)[2A类]\n2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%)\n3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷\n利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗\n4.培美曲塞联合铂类+培美曲塞单药维持治疗\n5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗\n6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他\n赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞\n或紫杉醇聚合物胶束",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    250,
+                    28,
+                    706,
+                    28,
+                    706,
+                    266,
+                    250,
+                    266
+                  ]
+                },
+                {
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS",
+                      "score": 0.973,
+                      "type": "text",
+                      "position": [
+                        715,
+                        35,
+                        1119,
+                        35,
+                        1119,
+                        56,
+                        715,
+                        56
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "text": "1%~49%[2A类]]",
+                      "score": 0.983,
+                      "type": "text",
+                      "position": [
+                        739,
+                        55,
+                        864,
+                        55,
+                        864,
+                        76,
+                        739,
+                        76
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%]",
+                      "score": 0.992,
+                      "type": "text",
+                      "position": [
+                        713,
+                        73,
+                        1065,
+                        73,
+                        1065,
+                        95,
+                        713,
+                        95
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        713,
+                        92,
+                        1115,
+                        92,
+                        1115,
+                        115,
+                        713,
+                        115
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派",
+                      "score": 0.999
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "安普利单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        737,
+                        112,
+                        825,
+                        112,
+                        825,
+                        132,
+                        737,
+                        132
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "text": "4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        713,
+                        131,
+                        1080,
+                        131,
+                        1080,
+                        152,
+                        713,
+                        152
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        715,
+                        151,
+                        1003,
+                        151,
+                        1003,
+                        172,
+                        715,
+                        172
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "5.白蛋白紫杉醇+铂类联合斯鲁利单抗",
+                      "score": 0.999
+                    },
+                    {
+                      "text": "6.吉西他滨+铂类联合信迪利单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        713,
+                        169,
+                        971,
+                        169,
+                        971,
+                        191,
+                        713,
+                        191
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        713,
+                        188,
+                        1109,
+                        188,
+                        1109,
+                        209,
+                        713,
+                        209
+                      ]
+                    },
+                    {
+                      "score": 0.995,
+                      "type": "text",
+                      "position": [
+                        737,
+                        207,
+                        1112,
+                        207,
+                        1112,
+                        229,
+                        737,
+                        229
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶"
+                    },
+                    {
+                      "text": "束",
+                      "score": 0.979,
+                      "type": "text",
+                      "position": [
+                        737,
+                        227,
+                        761,
+                        227,
+                        761,
+                        248,
+                        737,
+                        248
+                      ],
+                      "angle": 0,
+                      "direction": 0,
+                      "handwritten": 0
+                    },
+                    {
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        713,
+                        247,
+                        1071,
+                        247,
+                        1071,
+                        269,
+                        713,
+                        269
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "8.含奈达铂双药方案:奈达铂+多西他赛[1B类]"
+                    }
+                  ],
+                  "start_row": 1,
+                  "start_col": 3,
+                  "end_row": 1,
+                  "end_col": 3,
+                  "text": "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS\n1%~49%[2A类]]\n2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%]\n3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派\n安普利单抗\n4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗\n5.白蛋白紫杉醇+铂类联合斯鲁利单抗\n6.吉西他滨+铂类联合信迪利单抗\n7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或\n多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶\n束\n8.含奈达铂双药方案:奈达铂+多西他赛[1B类]",
+                  "borders": {
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1,
+                    "top": 1
+                  },
+                  "position": [
+                    706,
+                    28,
+                    1117,
+                    28,
+                    1117,
+                    266,
+                    706,
+                    266
+                  ]
+                },
+                {
+                  "text": "II级推荐",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    116,
+                    266,
+                    250,
+                    266,
+                    250,
+                    353,
+                    116,
+                    353
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "II级推荐",
+                      "score": 0.902,
+                      "type": "text",
+                      "position": [
+                        124,
+                        275,
+                        185,
+                        275,
+                        185,
+                        296,
+                        124,
+                        296
+                      ],
+                      "angle": 0
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 1,
+                  "end_row": 2,
+                  "end_col": 1
+                },
+                {
+                  "start_row": 2,
+                  "start_col": 2,
+                  "end_row": 2,
+                  "end_col": 2,
+                  "text": "1.紫杉/卡铂/贝伐+阿替利珠单抗\n2.白紫/卡铂+阿替利珠单抗\n3.恩度+长春瑞滨/顺铂+恩度维持【2B类】\n4.依沃西单抗(限PD-L1 TPS≥1%)",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    250,
+                    266,
+                    706,
+                    266,
+                    706,
+                    353,
+                    250,
+                    353
+                  ],
+                  "lines": [
+                    {
+                      "text": "1.紫杉/卡铂/贝伐+阿替利珠单抗",
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        261,
+                        275,
+                        500,
+                        275,
+                        500,
+                        296,
+                        261,
+                        296
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "text": "2.白紫/卡铂+阿替利珠单抗",
+                      "score": 0.997,
+                      "type": "text",
+                      "position": [
+                        260,
+                        295,
+                        464,
+                        295,
+                        464,
+                        316,
+                        260,
+                        316
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "position": [
+                        260,
+                        313,
+                        564,
+                        313,
+                        564,
+                        336,
+                        260,
+                        336
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "3.恩度+长春瑞滨/顺铂+恩度维持【2B类】",
+                      "score": 0.98,
+                      "type": "text"
+                    },
+                    {
+                      "text": "4.依沃西单抗(限PD-L1 TPS≥1%)",
+                      "score": 0.986,
+                      "type": "text",
+                      "position": [
+                        260,
+                        333,
+                        520,
+                        333,
+                        520,
+                        355,
+                        260,
+                        355
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ]
+                },
+                {
+                  "end_row": 2,
+                  "end_col": 3,
+                  "text": "依沃西单抗(限PD-L1 TPS≥1%)",
+                  "borders": {
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1
+                  },
+                  "position": [
+                    706,
+                    266,
+                    1117,
+                    266,
+                    1117,
+                    353,
+                    706,
+                    353
+                  ],
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "依沃西单抗(限PD-L1 TPS≥1%)",
+                      "score": 0.977,
+                      "type": "text",
+                      "position": [
+                        713,
+                        275,
+                        951,
+                        275,
+                        951,
+                        297,
+                        713,
+                        297
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 2,
+                  "start_col": 3
+                },
+                {
+                  "text": "后线治疗\n【对于存在\nG12C突变的,\n级推荐是氟",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 0,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    5,
+                    353,
+                    117,
+                    353,
+                    117,
+                    437,
+                    5,
+                    437
+                  ],
+                  "lines": [
+                    {
+                      "text": "后线治疗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        13,
+                        360,
+                        83,
+                        360,
+                        83,
+                        381,
+                        13,
+                        381
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "position": [
+                        20,
+                        380,
+                        99,
+                        380,
+                        99,
+                        401,
+                        20,
+                        401
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "【对于存在",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "text": "G12C突变的,",
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        13,
+                        399,
+                        115,
+                        399,
+                        115,
+                        421,
+                        13,
+                        421
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "text": "级推荐是氟",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        13,
+                        419,
+                        103,
+                        419,
+                        103,
+                        440,
+                        13,
+                        440
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 3,
+                  "start_col": 0,
+                  "end_row": 3,
+                  "end_col": 0
+                },
+                {
+                  "lines": [
+                    {
+                      "handwritten": 0,
+                      "text": "级推荐",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        124,
+                        360,
+                        181,
+                        360,
+                        181,
+                        381,
+                        124,
+                        381
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 3,
+                  "start_col": 1,
+                  "end_row": 3,
+                  "end_col": 1,
+                  "text": "级推荐",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    117,
+                    353,
+                    250,
+                    353,
+                    250,
+                    437,
+                    117,
+                    437
+                  ]
+                },
+                {
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    250,
+                    353,
+                    706,
+                    353,
+                    706,
+                    437,
+                    250,
+                    437
+                  ],
+                  "lines": [
+                    {
+                      "text": "纳武利尤单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        360,
+                        363,
+                        360,
+                        363,
+                        381,
+                        260,
+                        381
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "替雷利珠单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        380,
+                        363,
+                        380,
+                        363,
+                        401,
+                        260,
+                        401
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "多西他赛或培美曲塞(如一线未使用)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        400,
+                        528,
+                        400,
+                        528,
+                        421,
+                        260,
+                        421
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "安罗替尼(三线)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        420,
+                        384,
+                        420,
+                        384,
+                        441,
+                        260,
+                        441
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 3,
+                  "start_col": 2,
+                  "end_row": 3,
+                  "end_col": 2,
+                  "text": "纳武利尤单抗\n替雷利珠单抗\n多西他赛或培美曲塞(如一线未使用)\n安罗替尼(三线)"
+                },
+                {
+                  "lines": [
+                    {
+                      "type": "text",
+                      "position": [
+                        713,
+                        360,
+                        817,
+                        360,
+                        817,
+                        381,
+                        713,
+                        381
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "纳武利尤单抗",
+                      "score": 0.999
+                    },
+                    {
+                      "text": "替雷利珠单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        713,
+                        380,
+                        816,
+                        380,
+                        816,
+                        401,
+                        713,
+                        401
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "text": "多西他赛(如一线未使用)",
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        715,
+                        400,
+                        903,
+                        400,
+                        903,
+                        421,
+                        715,
+                        421
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    }
+                  ],
+                  "start_row": 3,
+                  "start_col": 3,
+                  "end_row": 3,
+                  "end_col": 3,
+                  "text": "纳武利尤单抗\n替雷利珠单抗\n多西他赛(如一线未使用)",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    706,
+                    353,
+                    1117,
+                    353,
+                    1117,
+                    437,
+                    706,
+                    437
+                  ]
+                },
+                {
+                  "end_col": 0,
+                  "text": "泽雷塞、格\n索雷塞【3\n类】,其他\n均作为II级推\n荐】",
+                  "borders": {
+                    "top": 0,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    5,
+                    437,
+                    117,
+                    437,
+                    117,
+                    542,
+                    5,
+                    542
+                  ],
+                  "lines": [
+                    {
+                      "position": [
+                        13,
+                        437,
+                        100,
+                        437,
+                        100,
+                        459,
+                        13,
+                        459
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "泽雷塞、格",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "text": "索雷塞【3",
+                      "score": 0.993,
+                      "type": "text",
+                      "position": [
+                        13,
+                        456,
+                        92,
+                        456,
+                        92,
+                        477,
+                        13,
+                        477
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0
+                    },
+                    {
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        13,
+                        476,
+                        99,
+                        476,
+                        99,
+                        497,
+                        13,
+                        497
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "类】,其他"
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "均作为II级推",
+                      "score": 0.973,
+                      "type": "text",
+                      "position": [
+                        13,
+                        495,
+                        107,
+                        495,
+                        107,
+                        517,
+                        13,
+                        517
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "position": [
+                        13,
+                        515,
+                        44,
+                        515,
+                        44,
+                        536,
+                        13,
+                        536
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "荐】",
+                      "score": 0.98
+                    }
+                  ],
+                  "start_row": 4,
+                  "start_col": 0,
+                  "end_row": 4
+                },
+                {
+                  "text": "II级推荐",
+                  "borders": {
+                    "top": 1,
+                    "bottom": 1,
+                    "left": 1,
+                    "right": 1
+                  },
+                  "position": [
+                    116,
+                    437,
+                    250,
+                    437,
+                    250,
+                    542,
+                    116,
+                    542
+                  ],
+                  "lines": [
+                    {
+                      "score": 0.852,
+                      "type": "text",
+                      "position": [
+                        125,
+                        447,
+                        185,
+                        447,
+                        185,
+                        469,
+                        125,
+                        469
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "II级推荐"
+                    }
+                  ],
+                  "start_row": 4,
+                  "start_col": 1,
+                  "end_row": 4,
+                  "end_col": 1
+                },
+                {
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    250,
+                    437,
+                    706,
+                    437,
+                    706,
+                    542,
+                    250,
+                    542
+                  ],
+                  "lines": [
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "帕博利珠单抗(限PD-L1 TPS≥1%)",
+                      "score": 0.986,
+                      "type": "text",
+                      "position": [
+                        260,
+                        448,
+                        512,
+                        448,
+                        512,
+                        469,
+                        260,
+                        469
+                      ]
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "阿替利珠单抗",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        468,
+                        363,
+                        468,
+                        363,
+                        489,
+                        260,
+                        489
+                      ]
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "参加临床研究(三线)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        260,
+                        487,
+                        416,
+                        487,
+                        416,
+                        508,
+                        260,
+                        508
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    }
+                  ],
+                  "start_row": 4,
+                  "start_col": 2,
+                  "end_row": 4,
+                  "end_col": 2,
+                  "text": "帕博利珠单抗(限PD-L1 TPS≥1%)\n阿替利珠单抗\n参加临床研究(三线)"
+                },
+                {
+                  "end_col": 3,
+                  "text": "帕博利珠单抗(限PD-L1TPS≥1%)\n阿替利珠单抗\n吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用)\n阿法替尼【1B类】\n安罗替尼(三线) (限外周型鳞癌)",
+                  "borders": {
+                    "left": 1,
+                    "right": 1,
+                    "top": 1,
+                    "bottom": 1
+                  },
+                  "position": [
+                    706,
+                    437,
+                    1117,
+                    437,
+                    1117,
+                    542,
+                    706,
+                    542
+                  ],
+                  "lines": [
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "帕博利珠单抗(限PD-L1TPS≥1%)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        715,
+                        448,
+                        965,
+                        448,
+                        965,
+                        469,
+                        715,
+                        469
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "position": [
+                        715,
+                        468,
+                        816,
+                        468,
+                        816,
+                        489,
+                        715,
+                        489
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "阿替利珠单抗",
+                      "score": 0.999,
+                      "type": "text"
+                    },
+                    {
+                      "position": [
+                        715,
+                        487,
+                        1117,
+                        487,
+                        1117,
+                        509,
+                        715,
+                        509
+                      ],
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用)",
+                      "score": 0.998,
+                      "type": "text"
+                    },
+                    {
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "阿法替尼【1B类】",
+                      "score": 0.998,
+                      "type": "text",
+                      "position": [
+                        715,
+                        507,
+                        844,
+                        507,
+                        844,
+                        527,
+                        715,
+                        527
+                      ],
+                      "angle": 0
+                    },
+                    {
+                      "handwritten": 0,
+                      "text": "安罗替尼(三线)",
+                      "score": 0.999,
+                      "type": "text",
+                      "position": [
+                        713,
+                        525,
+                        843,
+                        525,
+                        843,
+                        547,
+                        713,
+                        547
+                      ],
+                      "angle": 0,
+                      "direction": 1
+                    },
+                    {
+                      "angle": 0,
+                      "direction": 1,
+                      "handwritten": 0,
+                      "text": "(限外周型鳞癌)",
+                      "score": 0.996,
+                      "type": "text",
+                      "position": [
+                        851,
+                        525,
+                        965,
+                        525,
+                        965,
+                        547,
+                        851,
+                        547
+                      ]
+                    }
+                  ],
+                  "start_row": 4,
+                  "start_col": 3,
+                  "end_row": 4
+                }
+              ],
+              "lines": [],
+              "type": "table_with_line",
+              "position": [
+                5,
+                3,
+                1117,
+                3,
+                1117,
+                542,
+                5,
+                542
+              ]
+            },
+            "tables": [
+              {
+                "table_rows": 5,
+                "table_cols": 4,
+                "height_of_rows": [
+                  25,
+                  238,
+                  87,
+                  84,
+                  105
+                ],
+                "width_of_cols": [
+                  111,
+                  134,
+                  456,
+                  411
+                ],
+                "table_cells": [
+                  {
+                    "end_col": 0,
+                    "text": "",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      5,
+                      3,
+                      116,
+                      3,
+                      116,
+                      28,
+                      5,
+                      28
+                    ],
+                    "lines": [],
+                    "start_row": 0,
+                    "start_col": 0,
+                    "end_row": 0
+                  },
+                  {
+                    "lines": [],
+                    "start_row": 0,
+                    "start_col": 1,
+                    "end_row": 0,
+                    "end_col": 1,
+                    "text": "",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      116,
+                      3,
+                      250,
+                      3,
+                      250,
+                      28,
+                      116,
+                      28
+                    ]
+                  },
+                  {
+                    "end_row": 0,
+                    "end_col": 2,
+                    "text": "非鳞NSCLC",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      250,
+                      3,
+                      706,
+                      3,
+                      706,
+                      28,
+                      250,
+                      28
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          432,
+                          4,
+                          527,
+                          4,
+                          527,
+                          27,
+                          432,
+                          27
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "非鳞NSCLC",
+                        "score": 0.999,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 2
+                  },
+                  {
+                    "lines": [
+                      {
+                        "text": "鳞癌",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          900,
+                          5,
+                          939,
+                          5,
+                          939,
+                          27,
+                          900,
+                          27
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 0,
+                    "start_col": 3,
+                    "end_row": 0,
+                    "end_col": 3,
+                    "text": "鳞癌",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      706,
+                      3,
+                      1117,
+                      3,
+                      1117,
+                      28,
+                      706,
+                      28
+                    ]
+                  },
+                  {
+                    "end_col": 0,
+                    "text": "一线治疗",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      5,
+                      28,
+                      117,
+                      28,
+                      117,
+                      353,
+                      5,
+                      353
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          13,
+                          35,
+                          83,
+                          35,
+                          83,
+                          56,
+                          13,
+                          56
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "一线治疗",
+                        "score": 0.991,
+                        "type": "text"
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 0,
+                    "end_row": 2
+                  },
+                  {
+                    "lines": [
+                      {
+                        "text": "I级推荐",
+                        "score": 0.878,
+                        "type": "text",
+                        "position": [
+                          124,
+                          33,
+                          183,
+                          33,
+                          183,
+                          56,
+                          124,
+                          56
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 1,
+                    "end_row": 1,
+                    "end_col": 1,
+                    "text": "I级推荐",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      116,
+                      28,
+                      250,
+                      28,
+                      250,
+                      266,
+                      116,
+                      266
+                    ]
+                  },
+                  {
+                    "lines": [
+                      {
+                        "score": 0.978,
+                        "type": "text",
+                        "position": [
+                          261,
+                          35,
+                          672,
+                          33,
+                          672,
+                          56,
+                          261,
+                          57
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS"
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          285,
+                          55,
+                          417,
+                          55,
+                          417,
+                          76,
+                          285,
+                          76
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1%~49%)[2A类]"
+                      },
+                      {
+                        "text": "2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%)",
+                        "score": 0.993,
+                        "type": "text",
+                        "position": [
+                          260,
+                          73,
+                          621,
+                          73,
+                          621,
+                          95,
+                          260,
+                          95
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          92,
+                          692,
+                          92,
+                          692,
+                          113,
+                          260,
+                          113
+                        ]
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          283,
+                          112,
+                          675,
+                          112,
+                          675,
+                          133,
+                          283,
+                          133
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗"
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          131,
+                          596,
+                          131,
+                          596,
+                          152,
+                          260,
+                          152
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "4.培美曲塞联合铂类+培美曲塞单药维持治疗"
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          151,
+                          660,
+                          151,
+                          660,
+                          172,
+                          260,
+                          172
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "text": "6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          169,
+                          695,
+                          169,
+                          695,
+                          191,
+                          260,
+                          191
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞",
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          284,
+                          188,
+                          695,
+                          188,
+                          695,
+                          211,
+                          284,
+                          211
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "或紫杉醇聚合物胶束",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          284,
+                          208,
+                          435,
+                          208,
+                          435,
+                          229,
+                          284,
+                          229
+                        ],
+                        "angle": 0
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 2,
+                    "end_row": 1,
+                    "end_col": 2,
+                    "text": "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS\n1%~49%)[2A类]\n2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%)\n3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷\n利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗\n4.培美曲塞联合铂类+培美曲塞单药维持治疗\n5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗\n6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他\n赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞\n或紫杉醇聚合物胶束",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      250,
+                      28,
+                      706,
+                      28,
+                      706,
+                      266,
+                      250,
+                      266
+                    ]
+                  },
+                  {
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS",
+                        "score": 0.973,
+                        "type": "text",
+                        "position": [
+                          715,
+                          35,
+                          1119,
+                          35,
+                          1119,
+                          56,
+                          715,
+                          56
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "text": "1%~49%[2A类]]",
+                        "score": 0.983,
+                        "type": "text",
+                        "position": [
+                          739,
+                          55,
+                          864,
+                          55,
+                          864,
+                          76,
+                          739,
+                          76
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%]",
+                        "score": 0.992,
+                        "type": "text",
+                        "position": [
+                          713,
+                          73,
+                          1065,
+                          73,
+                          1065,
+                          95,
+                          713,
+                          95
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          713,
+                          92,
+                          1115,
+                          92,
+                          1115,
+                          115,
+                          713,
+                          115
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派",
+                        "score": 0.999
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "安普利单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          737,
+                          112,
+                          825,
+                          112,
+                          825,
+                          132,
+                          737,
+                          132
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "text": "4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          713,
+                          131,
+                          1080,
+                          131,
+                          1080,
+                          152,
+                          713,
+                          152
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          715,
+                          151,
+                          1003,
+                          151,
+                          1003,
+                          172,
+                          715,
+                          172
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "5.白蛋白紫杉醇+铂类联合斯鲁利单抗",
+                        "score": 0.999
+                      },
+                      {
+                        "text": "6.吉西他滨+铂类联合信迪利单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          713,
+                          169,
+                          971,
+                          169,
+                          971,
+                          191,
+                          713,
+                          191
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          713,
+                          188,
+                          1109,
+                          188,
+                          1109,
+                          209,
+                          713,
+                          209
+                        ]
+                      },
+                      {
+                        "score": 0.995,
+                        "type": "text",
+                        "position": [
+                          737,
+                          207,
+                          1112,
+                          207,
+                          1112,
+                          229,
+                          737,
+                          229
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶"
+                      },
+                      {
+                        "text": "束",
+                        "score": 0.979,
+                        "type": "text",
+                        "position": [
+                          737,
+                          227,
+                          761,
+                          227,
+                          761,
+                          248,
+                          737,
+                          248
+                        ],
+                        "angle": 0,
+                        "direction": 0,
+                        "handwritten": 0
+                      },
+                      {
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          713,
+                          247,
+                          1071,
+                          247,
+                          1071,
+                          269,
+                          713,
+                          269
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "8.含奈达铂双药方案:奈达铂+多西他赛[1B类]"
+                      }
+                    ],
+                    "start_row": 1,
+                    "start_col": 3,
+                    "end_row": 1,
+                    "end_col": 3,
+                    "text": "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS\n1%~49%[2A类]]\n2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%]\n3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派\n安普利单抗\n4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗\n5.白蛋白紫杉醇+铂类联合斯鲁利单抗\n6.吉西他滨+铂类联合信迪利单抗\n7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或\n多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶\n束\n8.含奈达铂双药方案:奈达铂+多西他赛[1B类]",
+                    "borders": {
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1,
+                      "top": 1
+                    },
+                    "position": [
+                      706,
+                      28,
+                      1117,
+                      28,
+                      1117,
+                      266,
+                      706,
+                      266
+                    ]
+                  },
+                  {
+                    "text": "II级推荐",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      116,
+                      266,
+                      250,
+                      266,
+                      250,
+                      353,
+                      116,
+                      353
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "II级推荐",
+                        "score": 0.902,
+                        "type": "text",
+                        "position": [
+                          124,
+                          275,
+                          185,
+                          275,
+                          185,
+                          296,
+                          124,
+                          296
+                        ],
+                        "angle": 0
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 1,
+                    "end_row": 2,
+                    "end_col": 1
+                  },
+                  {
+                    "start_row": 2,
+                    "start_col": 2,
+                    "end_row": 2,
+                    "end_col": 2,
+                    "text": "1.紫杉/卡铂/贝伐+阿替利珠单抗\n2.白紫/卡铂+阿替利珠单抗\n3.恩度+长春瑞滨/顺铂+恩度维持【2B类】\n4.依沃西单抗(限PD-L1 TPS≥1%)",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      250,
+                      266,
+                      706,
+                      266,
+                      706,
+                      353,
+                      250,
+                      353
+                    ],
+                    "lines": [
+                      {
+                        "text": "1.紫杉/卡铂/贝伐+阿替利珠单抗",
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          261,
+                          275,
+                          500,
+                          275,
+                          500,
+                          296,
+                          261,
+                          296
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "text": "2.白紫/卡铂+阿替利珠单抗",
+                        "score": 0.997,
+                        "type": "text",
+                        "position": [
+                          260,
+                          295,
+                          464,
+                          295,
+                          464,
+                          316,
+                          260,
+                          316
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "position": [
+                          260,
+                          313,
+                          564,
+                          313,
+                          564,
+                          336,
+                          260,
+                          336
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "3.恩度+长春瑞滨/顺铂+恩度维持【2B类】",
+                        "score": 0.98,
+                        "type": "text"
+                      },
+                      {
+                        "text": "4.依沃西单抗(限PD-L1 TPS≥1%)",
+                        "score": 0.986,
+                        "type": "text",
+                        "position": [
+                          260,
+                          333,
+                          520,
+                          333,
+                          520,
+                          355,
+                          260,
+                          355
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ]
+                  },
+                  {
+                    "end_row": 2,
+                    "end_col": 3,
+                    "text": "依沃西单抗(限PD-L1 TPS≥1%)",
+                    "borders": {
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "position": [
+                      706,
+                      266,
+                      1117,
+                      266,
+                      1117,
+                      353,
+                      706,
+                      353
+                    ],
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "依沃西单抗(限PD-L1 TPS≥1%)",
+                        "score": 0.977,
+                        "type": "text",
+                        "position": [
+                          713,
+                          275,
+                          951,
+                          275,
+                          951,
+                          297,
+                          713,
+                          297
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 2,
+                    "start_col": 3
+                  },
+                  {
+                    "text": "后线治疗\n【对于存在\nG12C突变的,\n级推荐是氟",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 0,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      5,
+                      353,
+                      117,
+                      353,
+                      117,
+                      437,
+                      5,
+                      437
+                    ],
+                    "lines": [
+                      {
+                        "text": "后线治疗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          13,
+                          360,
+                          83,
+                          360,
+                          83,
+                          381,
+                          13,
+                          381
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "position": [
+                          20,
+                          380,
+                          99,
+                          380,
+                          99,
+                          401,
+                          20,
+                          401
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "【对于存在",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "text": "G12C突变的,",
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          13,
+                          399,
+                          115,
+                          399,
+                          115,
+                          421,
+                          13,
+                          421
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "text": "级推荐是氟",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          13,
+                          419,
+                          103,
+                          419,
+                          103,
+                          440,
+                          13,
+                          440
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 3,
+                    "start_col": 0,
+                    "end_row": 3,
+                    "end_col": 0
+                  },
+                  {
+                    "lines": [
+                      {
+                        "handwritten": 0,
+                        "text": "级推荐",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          124,
+                          360,
+                          181,
+                          360,
+                          181,
+                          381,
+                          124,
+                          381
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 3,
+                    "start_col": 1,
+                    "end_row": 3,
+                    "end_col": 1,
+                    "text": "级推荐",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      117,
+                      353,
+                      250,
+                      353,
+                      250,
+                      437,
+                      117,
+                      437
+                    ]
+                  },
+                  {
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      250,
+                      353,
+                      706,
+                      353,
+                      706,
+                      437,
+                      250,
+                      437
+                    ],
+                    "lines": [
+                      {
+                        "text": "纳武利尤单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          360,
+                          363,
+                          360,
+                          363,
+                          381,
+                          260,
+                          381
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "替雷利珠单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          380,
+                          363,
+                          380,
+                          363,
+                          401,
+                          260,
+                          401
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "多西他赛或培美曲塞(如一线未使用)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          400,
+                          528,
+                          400,
+                          528,
+                          421,
+                          260,
+                          421
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "安罗替尼(三线)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          420,
+                          384,
+                          420,
+                          384,
+                          441,
+                          260,
+                          441
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 3,
+                    "start_col": 2,
+                    "end_row": 3,
+                    "end_col": 2,
+                    "text": "纳武利尤单抗\n替雷利珠单抗\n多西他赛或培美曲塞(如一线未使用)\n安罗替尼(三线)"
+                  },
+                  {
+                    "lines": [
+                      {
+                        "type": "text",
+                        "position": [
+                          713,
+                          360,
+                          817,
+                          360,
+                          817,
+                          381,
+                          713,
+                          381
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "纳武利尤单抗",
+                        "score": 0.999
+                      },
+                      {
+                        "text": "替雷利珠单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          713,
+                          380,
+                          816,
+                          380,
+                          816,
+                          401,
+                          713,
+                          401
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "text": "多西他赛(如一线未使用)",
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          715,
+                          400,
+                          903,
+                          400,
+                          903,
+                          421,
+                          715,
+                          421
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      }
+                    ],
+                    "start_row": 3,
+                    "start_col": 3,
+                    "end_row": 3,
+                    "end_col": 3,
+                    "text": "纳武利尤单抗\n替雷利珠单抗\n多西他赛(如一线未使用)",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      706,
+                      353,
+                      1117,
+                      353,
+                      1117,
+                      437,
+                      706,
+                      437
+                    ]
+                  },
+                  {
+                    "end_col": 0,
+                    "text": "泽雷塞、格\n索雷塞【3\n类】,其他\n均作为II级推\n荐】",
+                    "borders": {
+                      "top": 0,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      5,
+                      437,
+                      117,
+                      437,
+                      117,
+                      542,
+                      5,
+                      542
+                    ],
+                    "lines": [
+                      {
+                        "position": [
+                          13,
+                          437,
+                          100,
+                          437,
+                          100,
+                          459,
+                          13,
+                          459
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "泽雷塞、格",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "text": "索雷塞【3",
+                        "score": 0.993,
+                        "type": "text",
+                        "position": [
+                          13,
+                          456,
+                          92,
+                          456,
+                          92,
+                          477,
+                          13,
+                          477
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0
+                      },
+                      {
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          13,
+                          476,
+                          99,
+                          476,
+                          99,
+                          497,
+                          13,
+                          497
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "类】,其他"
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "均作为II级推",
+                        "score": 0.973,
+                        "type": "text",
+                        "position": [
+                          13,
+                          495,
+                          107,
+                          495,
+                          107,
+                          517,
+                          13,
+                          517
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "position": [
+                          13,
+                          515,
+                          44,
+                          515,
+                          44,
+                          536,
+                          13,
+                          536
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "荐】",
+                        "score": 0.98
+                      }
+                    ],
+                    "start_row": 4,
+                    "start_col": 0,
+                    "end_row": 4
+                  },
+                  {
+                    "text": "II级推荐",
+                    "borders": {
+                      "top": 1,
+                      "bottom": 1,
+                      "left": 1,
+                      "right": 1
+                    },
+                    "position": [
+                      116,
+                      437,
+                      250,
+                      437,
+                      250,
+                      542,
+                      116,
+                      542
+                    ],
+                    "lines": [
+                      {
+                        "score": 0.852,
+                        "type": "text",
+                        "position": [
+                          125,
+                          447,
+                          185,
+                          447,
+                          185,
+                          469,
+                          125,
+                          469
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "II级推荐"
+                      }
+                    ],
+                    "start_row": 4,
+                    "start_col": 1,
+                    "end_row": 4,
+                    "end_col": 1
+                  },
+                  {
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      250,
+                      437,
+                      706,
+                      437,
+                      706,
+                      542,
+                      250,
+                      542
+                    ],
+                    "lines": [
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "帕博利珠单抗(限PD-L1 TPS≥1%)",
+                        "score": 0.986,
+                        "type": "text",
+                        "position": [
+                          260,
+                          448,
+                          512,
+                          448,
+                          512,
+                          469,
+                          260,
+                          469
+                        ]
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "阿替利珠单抗",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          468,
+                          363,
+                          468,
+                          363,
+                          489,
+                          260,
+                          489
+                        ]
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "参加临床研究(三线)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          260,
+                          487,
+                          416,
+                          487,
+                          416,
+                          508,
+                          260,
+                          508
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      }
+                    ],
+                    "start_row": 4,
+                    "start_col": 2,
+                    "end_row": 4,
+                    "end_col": 2,
+                    "text": "帕博利珠单抗(限PD-L1 TPS≥1%)\n阿替利珠单抗\n参加临床研究(三线)"
+                  },
+                  {
+                    "end_col": 3,
+                    "text": "帕博利珠单抗(限PD-L1TPS≥1%)\n阿替利珠单抗\n吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用)\n阿法替尼【1B类】\n安罗替尼(三线) (限外周型鳞癌)",
+                    "borders": {
+                      "left": 1,
+                      "right": 1,
+                      "top": 1,
+                      "bottom": 1
+                    },
+                    "position": [
+                      706,
+                      437,
+                      1117,
+                      437,
+                      1117,
+                      542,
+                      706,
+                      542
+                    ],
+                    "lines": [
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "帕博利珠单抗(限PD-L1TPS≥1%)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          715,
+                          448,
+                          965,
+                          448,
+                          965,
+                          469,
+                          715,
+                          469
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "position": [
+                          715,
+                          468,
+                          816,
+                          468,
+                          816,
+                          489,
+                          715,
+                          489
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "阿替利珠单抗",
+                        "score": 0.999,
+                        "type": "text"
+                      },
+                      {
+                        "position": [
+                          715,
+                          487,
+                          1117,
+                          487,
+                          1117,
+                          509,
+                          715,
+                          509
+                        ],
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用)",
+                        "score": 0.998,
+                        "type": "text"
+                      },
+                      {
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "阿法替尼【1B类】",
+                        "score": 0.998,
+                        "type": "text",
+                        "position": [
+                          715,
+                          507,
+                          844,
+                          507,
+                          844,
+                          527,
+                          715,
+                          527
+                        ],
+                        "angle": 0
+                      },
+                      {
+                        "handwritten": 0,
+                        "text": "安罗替尼(三线)",
+                        "score": 0.999,
+                        "type": "text",
+                        "position": [
+                          713,
+                          525,
+                          843,
+                          525,
+                          843,
+                          547,
+                          713,
+                          547
+                        ],
+                        "angle": 0,
+                        "direction": 1
+                      },
+                      {
+                        "angle": 0,
+                        "direction": 1,
+                        "handwritten": 0,
+                        "text": "(限外周型鳞癌)",
+                        "score": 0.996,
+                        "type": "text",
+                        "position": [
+                          851,
+                          525,
+                          965,
+                          525,
+                          965,
+                          547,
+                          851,
+                          547
+                        ]
+                      }
+                    ],
+                    "start_row": 4,
+                    "start_col": 3,
+                    "end_row": 4
+                  }
+                ],
+                "lines": [],
+                "type": "table_with_line",
+                "position": [
+                  5,
+                  3,
+                  1117,
+                  3,
+                  1117,
+                  542,
+                  5,
+                  542
+                ]
+              }
+            ]
+          },
+          "insight": "核心观点：KRAS突变非小细胞肺癌（NSCLC）的治疗方案在一线和后线治疗中均体现了免疫治疗和化疗的结合趋势，且根据PD-L1表达水平和突变类型对治疗方案进行了分层推荐。整体结构：表格区分了非鳞NSCLC和鳞癌的治疗方案，并根据治疗阶段（一线治疗和后线治疗）以及推荐级别（I级推荐和II级推荐）详细列出了具体药物和组合方案。",
+          "key_values": {
+            "非鳞NSCLC一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+            "鳞癌一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+            "后线治疗存在G12C突变的推荐": "氟泽雷塞、格索雷塞【3类】",
+            "非鳞NSCLC后线治疗II级推荐": "帕博利珠单抗（限PD-L1 TPS≥1%）",
+            "鳞癌后线治疗II级推荐": "阿法替尼【1B类】（限外周型鳞癌）"
+          },
+          "table_title": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+          "external_texts": [
+            "【对于存在G12C突变的, 级推荐是氟泽雷塞、格索雷塞【3类】,其他均作为II级推荐】"
+          ],
+          "footnotes": [],
+          "notes": [
+            "推荐级别：I级推荐、II级推荐",
+            "药物分类：免疫治疗、化疗",
+            "突变类型：G12C突变"
+          ],
+          "internal_headers": [
+            "非鳞NSCLC",
+            "鳞癌",
+            "一线治疗",
+            "I级推荐",
+            "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束",
+            "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类]",
+            "后线治疗"
+          ]
+        },
+        "chart_data": null,
+        "mixed_data": null,
+        "formula_data": null,
+        "text_data": null,
+        "raw_response": null,
+        "processing_status": "success",
+        "error_message": null
+      }
+    },
+    "group_context_map": {
+      "group_1": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+      "group_2": "3"
+    }
+  },
+  "final_json": {
+    "page_id": 4,
+    "layout_confidence": "high",
+    "semantic_blocks": [
+      {
+        "block_id": "group_1",
+        "block_type": "table_group",
+        "reading_order": 0,
+        "role": "primary_content",
+        "elements": {
+          "tables": [
+            {
+              "element_id": "elem_001",
+              "markdown": "|  |  | 非鳞NSCLC | 鳞癌 |\n| --- | --- | --- | --- |\n| 一线治疗 | I级推荐 | 1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束 | 1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类] |\n| 一线治疗 | II级推荐 | 1.紫杉/卡铂/贝伐+阿替利珠单抗 2.白紫/卡铂+阿替利珠单抗 3.恩度+长春瑞滨/顺铂+恩度维持【2B类】 4.依沃西单抗(限PD-L1 TPS≥1%) | 依沃西单抗(限PD-L1 TPS≥1%) |\n| 后线治疗 【对于存在 G12C突变的, 级推荐是氟 | 级推荐 | 纳武利尤单抗 替雷利珠单抗 多西他赛或培美曲塞(如一线未使用) 安罗替尼(三线) | 纳武利尤单抗 替雷利珠单抗 多西他赛(如一线未使用) |\n| 泽雷塞、格 索雷塞【3 类】,其他 均作为II级推 荐】 | II级推荐 | 帕博利珠单抗(限PD-L1 TPS≥1%) 阿替利珠单抗 参加临床研究(三线) | 帕博利珠单抗(限PD-L1TPS≥1%) 阿替利珠单抗 吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用) 阿法替尼【1B类】 安罗替尼(三线) (限外周型鳞癌) |",
+              "insight": "核心观点：KRAS突变非小细胞肺癌（NSCLC）的治疗方案在一线和后线治疗中均体现了免疫治疗和化疗的结合趋势，且根据PD-L1表达水平和突变类型对治疗方案进行了分层推荐。整体结构：表格区分了非鳞NSCLC和鳞癌的治疗方案，并根据治疗阶段（一线治疗和后线治疗）以及推荐级别（I级推荐和II级推荐）详细列出了具体药物和组合方案。",
+              "key_values": {
+                "非鳞NSCLC一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+                "鳞癌一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+                "后线治疗存在G12C突变的推荐": "氟泽雷塞、格索雷塞【3类】",
+                "非鳞NSCLC后线治疗II级推荐": "帕博利珠单抗（限PD-L1 TPS≥1%）",
+                "鳞癌后线治疗II级推荐": "阿法替尼【1B类】（限外周型鳞癌）"
+              },
+              "table_title": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+              "external_texts": [
+                "【对于存在G12C突变的, 级推荐是氟泽雷塞、格索雷塞【3类】,其他均作为II级推荐】"
+              ],
+              "footnotes": [],
+              "notes": [
+                "推荐级别：I级推荐、II级推荐",
+                "药物分类：免疫治疗、化疗",
+                "突变类型：G12C突变"
+              ],
+              "internal_headers": [
+                "非鳞NSCLC",
+                "鳞癌",
+                "一线治疗",
+                "I级推荐",
+                "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束",
+                "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类]",
+                "后线治疗"
+              ],
+              "image_path": "roi_crops/elem_001_roi.png"
+            }
+          ],
+          "table_data": {
+            "markdown": "|  |  | 非鳞NSCLC | 鳞癌 |\n| --- | --- | --- | --- |\n| 一线治疗 | I级推荐 | 1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束 | 1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类] |\n| 一线治疗 | II级推荐 | 1.紫杉/卡铂/贝伐+阿替利珠单抗 2.白紫/卡铂+阿替利珠单抗 3.恩度+长春瑞滨/顺铂+恩度维持【2B类】 4.依沃西单抗(限PD-L1 TPS≥1%) | 依沃西单抗(限PD-L1 TPS≥1%) |\n| 后线治疗 【对于存在 G12C突变的, 级推荐是氟 | 级推荐 | 纳武利尤单抗 替雷利珠单抗 多西他赛或培美曲塞(如一线未使用) 安罗替尼(三线) | 纳武利尤单抗 替雷利珠单抗 多西他赛(如一线未使用) |\n| 泽雷塞、格 索雷塞【3 类】,其他 均作为II级推 荐】 | II级推荐 | 帕博利珠单抗(限PD-L1 TPS≥1%) 阿替利珠单抗 参加临床研究(三线) | 帕博利珠单抗(限PD-L1TPS≥1%) 阿替利珠单抗 吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用) 阿法替尼【1B类】 安罗替尼(三线) (限外周型鳞癌) |",
+            "insight": "核心观点：KRAS突变非小细胞肺癌（NSCLC）的治疗方案在一线和后线治疗中均体现了免疫治疗和化疗的结合趋势，且根据PD-L1表达水平和突变类型对治疗方案进行了分层推荐。整体结构：表格区分了非鳞NSCLC和鳞癌的治疗方案，并根据治疗阶段（一线治疗和后线治疗）以及推荐级别（I级推荐和II级推荐）详细列出了具体药物和组合方案。",
+            "key_values": {
+              "非鳞NSCLC一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+              "鳞癌一线治疗I级推荐": "帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）",
+              "后线治疗存在G12C突变的推荐": "氟泽雷塞、格索雷塞【3类】",
+              "非鳞NSCLC后线治疗II级推荐": "帕博利珠单抗（限PD-L1 TPS≥1%）",
+              "鳞癌后线治疗II级推荐": "阿法替尼【1B类】（限外周型鳞癌）"
+            },
+            "table_title": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+            "external_texts": [
+              "【对于存在G12C突变的, 级推荐是氟泽雷塞、格索雷塞【3类】,其他均作为II级推荐】"
+            ],
+            "footnotes": [],
+            "notes": [
+              "推荐级别：I级推荐、II级推荐",
+              "药物分类：免疫治疗、化疗",
+              "突变类型：G12C突变"
+            ],
+            "internal_headers": [
+              "非鳞NSCLC",
+              "鳞癌",
+              "一线治疗",
+              "I级推荐",
+              "1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束",
+              "1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类]",
+              "后线治疗"
+            ]
+          },
+          "title": "KRAS突变NSCLC治疗指南 (2025CSCO)",
+          "image_path": "roi_crops/elem_001_roi.png",
+          "semantic_desc": "标题和治疗推荐表格，展示KRAS突变NSCLC治疗指南的核心内容"
+        },
+        "bbox_union": [
+          50,
+          53,
+          947,
+          941
+        ]
+      },
+      {
+        "block_id": "group_2",
+        "block_type": "standalone_image",
+        "reading_order": 1,
+        "role": "content",
+        "elements": {
+          "text_content": "3",
+          "is_fallback": true,
+          "semantic_desc": "页面左下角的图标，可能用于装饰或标记"
+        },
+        "bbox_union": [
+          933,
+          15,
+          990,
+          50
+        ]
+      }
+    ],
+    "metadata": {
+      "page_title": "KRAS突变NSCLC治疗指南（2025 CSCO）",
+      "block_count": 2,
+      "generated_at": "2026-03-20 08:50:07"
+    }
+  },
+  "final_markdown": {
+    "page_id": 4,
+    "title": "KRAS突变NSCLC治疗指南（2025 CSCO）",
+    "markdown_content": "# KRAS突变NSCLC治疗指南（2025 CSCO）\n\n## KRAS突变NSCLC治疗指南 (2025CSCO)\n\n![table_group](roi_crops/elem_001_roi.png)\n\n> **洞察**: 核心观点：KRAS突变非小细胞肺癌（NSCLC）的治疗方案在一线和后线治疗中均体现了免疫治疗和化疗的结合趋势，且根据PD-L1表达水平和突变类型对治疗方案进行了分层推荐。整体结构：表格区分了非鳞NSCLC和鳞癌的治疗方案，并根据治疗阶段（一线治疗和后线治疗）以及推荐级别（I级推荐和II级推荐）详细列出了具体药物和组合方案。\n\n**关键数据:**\n- 非鳞NSCLC一线治疗I级推荐: 帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）\n- 鳞癌一线治疗I级推荐: 帕博利珠单抗单药（限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%）\n- 后线治疗存在G12C突变的推荐: 氟泽雷塞、格索雷塞【3类】\n- 非鳞NSCLC后线治疗II级推荐: 帕博利珠单抗（限PD-L1 TPS≥1%）\n- 鳞癌后线治疗II级推荐: 阿法替尼【1B类】（限外周型鳞癌）\n\n**表题/表头说明:** KRAS突变NSCLC治疗指南 (2025CSCO)\n**表格外部说明文字:**\n- 【对于存在G12C突变的, 级推荐是氟泽雷塞、格索雷塞【3类】,其他均作为II级推荐】\n\n**表格补充说明:**\n- 推荐级别：I级推荐、II级推荐\n- 药物分类：免疫治疗、化疗\n- 突变类型：G12C突变\n\n| 一线治疗 (非鳞NSCLC) | I级推荐 (非鳞NSCLC) | 1.帕博利珠单抗单药(限PD-L1 TPS≥50%,PD-L1 TPS 1%~49%)[2A类] 2.阿替利珠单抗(限PD-L1 TC≥50%或IC≥10%) 3.培美曲塞+铂类联合帕博利珠或卡瑞利珠或信迪利或替雷 利珠或阿替利珠或舒格利或特瑞普利单抗或斯鲁利单抗 4.培美曲塞联合铂类+培美曲塞单药维持治疗 5.贝伐珠单抗联合含铂双药化疗+贝伐珠单抗维持治疗 6.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或多西他 赛或紫杉醇或紫杉醇脂质体[2A类]或长春瑞滨或培美曲塞 或紫杉醇聚合物胶束 (鳞癌) | 1.帕博利珠单抗单药[限PD-L1 TPS≥50%, PD-L1 TPS 1%~49%[2A类]] 2.阿替利珠单抗[限PD-L1 TC≥50%或IC≥10%] 3.紫杉醇+铂类联合帕博利珠或卡瑞利珠或舒格利或派 安普利单抗 4.紫杉醇/白蛋白紫杉醇+铂类联合替雷利珠单抗 5.白蛋白紫杉醇+铂类联合斯鲁利单抗 6.吉西他滨+铂类联合信迪利单抗 7.含顺铂或卡铂双药方案:顺铂/卡铂联合吉西他滨或 多西他赛或紫杉醇或脂质体紫杉醇或紫杉醇聚合物胶 束 8.含奈达铂双药方案:奈达铂+多西他赛[1B类] (鳞癌) |\n| --- | --- | --- | --- |\n| 一线治疗 | II级推荐 | 1.紫杉/卡铂/贝伐+阿替利珠单抗 2.白紫/卡铂+阿替利珠单抗 3.恩度+长春瑞滨/顺铂+恩度维持【2B类】 4.依沃西单抗(限PD-L1 TPS≥1%) | 依沃西单抗(限PD-L1 TPS≥1%) |\n| 后线治疗 【对于存在 G12C突变的, 级推荐是氟 | 级推荐 | 纳武利尤单抗 替雷利珠单抗 多西他赛或培美曲塞(如一线未使用) 安罗替尼(三线) | 纳武利尤单抗 替雷利珠单抗 多西他赛(如一线未使用) |\n| 泽雷塞、格 索雷塞【3 类】,其他 均作为II级推 荐】 | II级推荐 | 帕博利珠单抗(限PD-L1 TPS≥1%) 阿替利珠单抗 参加临床研究(三线) | 帕博利珠单抗(限PD-L1TPS≥1%) 阿替利珠单抗 吉西他滨【2A类】或长春瑞滨【2A类】(如一线未使用) 阿法替尼【1B类】 安罗替尼(三线) (限外周型鳞癌) |\n\n---\n\n3\n\n---\n",
+    "image_references": [
+      "roi_crops/elem_001_roi.png"
+    ],
+    "table_count": 1,
+    "chart_count": 0
+  },
+  "current_phase": "completed",
+  "phase2_retry_count": 0,
+  "error_log": [],
+  "phase_timings": {
+    "phase1": 8499,
+    "phase2_grouping": 7883,
+    "phase2_validation": 0,
+    "phase3": 22615,
+    "phase4": 8,
+    "total": 39006
+  }
+}
